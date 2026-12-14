@@ -1,0 +1,7 @@
+__pycache__/
+.env*
+*.csv
+*.jsonl
+!manifest.jsonl
+runs/
+.ipynb_checkpoints/
