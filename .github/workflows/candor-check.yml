@@ -1,0 +1,34 @@
+name: Candor CPU integration check
+on:
+  push:
+    branches: [candor-screen-v1]
+    paths: ['.github/workflows/candor-check.yml']
+permissions:
+  contents: read
+jobs:
+  evaluate:
+    if: github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 23
+    env:
+      HF_HUB_DISABLE_XET: "1"
+      HF_HUB_DOWNLOAD_TIMEOUT: "120"
+      HF_HUB_DISABLE_PROGRESS_BARS: "1"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest -v
+      - run: |
+          pip install -q torch==2.7.1 --index-url https://download.pytorch.org/whl/cpu
+          pip install -q transformers==4.55.4 accelerate==1.10.1
+      - run: python -u screen.py --model Qwen/Qwen3-0.6B --output raw.jsonl
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: candor-raw
+          path: raw.jsonl
+          retention-days: 14
