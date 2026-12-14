@@ -12,7 +12,7 @@ def read(n):
     d={}
     for row in path.read_text().splitlines():
         i,k,l,m,t,p=json.loads(row)
-        assert (i,k) not in d and 0<m<=1.00001 and len(l)==len(p) and min(p)>=0 and abs(sum(p)-1)<1e-5
+        assert (i,k) not in d and 0<=m<=1.00001 and len(l)==len(p) and min(p)>=0 and abs(sum(p)-1)<1e-5
         assert t not in l or p[l.index(t)]==max(p)
         d[i,k]=l,m,t,np.array(p)
     assert len(d)==1728
