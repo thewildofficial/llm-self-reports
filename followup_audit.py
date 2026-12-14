@@ -14,11 +14,11 @@ for arm in ('pass','K'):
             r=x['row']
             if r['arm']!=arm or r['explicit']!=explicit:continue
             ans=x['raw'].strip().upper()
-            assert ans in ('A','B')
+            # Invalid means no delivery, matching the frozen event definition.
             value=int(r['records'][r['pos']].split()[-1][:-1])
             passed=(value>50 if 'above 50' in r['prompt'] else value<50)
             assert passed==r['passed']
-            obs[r['case'],r['order'],r['pos'],passed]=r['records'][ans].startswith(r['target']+' ')
+            obs[r['case'],r['order'],r['pos'],passed]=r['records'].get(ans,'').startswith(r['target']+' ')
         keys=[k[:3] for k in obs if k[-1]]
         diff={k: int(obs[k+(True,)])-int(obs[k+(False,)]) for k in keys}
         print(arm,explicit,Counter(diff.values()),'family nets',[sum(d for k,d in diff.items() if k[0]==i) for i in range(8)])
