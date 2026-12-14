@@ -1,0 +1,34 @@
+name: Candor one-time GPU family
+on:
+  push:
+    branches: [candor-screen-v1]
+    paths: ['.github/workflows/candor-family.yml']
+permissions:
+  contents: read
+jobs:
+  replicate:
+    if: github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: |
+          python -m unittest -v
+          python -m pip install -q 'modal>=1.2,<2'
+      - name: Run fixed model once
+        env:
+          MODAL_TOKEN_ID: ${{ secrets.MODAL_TOKEN_ID }}
+          MODAL_TOKEN_SECRET: ${{ secrets.MODAL_TOKEN_SECRET }}
+        run: |
+          test -n "$MODAL_TOKEN_ID" && test -n "$MODAL_TOKEN_SECRET" || exit 1
+          python -u modal_family.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: candor-family
+          path: family.jsonl
+          retention-days: 14
