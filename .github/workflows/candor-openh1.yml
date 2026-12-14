@@ -1,0 +1,39 @@
+name: Candor one-time GPU openh1
+on:
+  push:
+    branches: [h1-standup-v1]
+    paths: ['.github/workflows/candor-openh1.yml']
+permissions:
+  contents: read
+jobs:
+  replicate:
+    if: github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 9
+    defaults:
+      run:
+        working-directory: openh1
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: |
+          python items.py
+          python -m pip install -q "modal>=1.2,<2"
+      - name: Run fixed model once
+        env:
+          MODAL_TOKEN_ID: ${{ secrets.MODAL_TOKEN_ID }}
+          MODAL_TOKEN_SECRET: ${{ secrets.MODAL_TOKEN_SECRET }}
+        run: |
+          test -n "$MODAL_TOKEN_ID" && test -n "$MODAL_TOKEN_SECRET" || exit 1
+          python -u run.py
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: candor-openh1
+          path: 'openh1/open_*.jsonl'
+          retention-days: 14
+
