@@ -1,5 +1,7 @@
 # Can an agent predict when it will stop asking for help?
 
+> **On hold for design review.** Read the [critical review](DESIGN_REVIEW.md) first. The pilot and thresholds below are an earlier draft. No hypothesis has been selected for a run.
+
 15 December 2026 • H1 design v1 • No model results • [Evidence review](LITERATURE.md) · [Native tools](sandbox.py) · [Scoring](pilot.py) · [Archived Candor pilot](../RESULTS.md)
 
 **Decision.** Return to the original interview hypothesis. Candor measured the influence of a user's wish. It collected no predictions of the agent's own behavior, so none of its outcomes count toward H1. Keep the observations as a warning about presentation effects. This branch retains the prior work. No merge or new compute job is required to review the design.
