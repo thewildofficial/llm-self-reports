@@ -1,0 +1,5 @@
+# Independent-family check
+
+Plan recorded before looking at the Qwen results. If the jobs leave enough runner time under the 30-minute total, repeat the identical five blocks on allenai/OLMo-2-1124-7B-Instruct. This is a different family with a public checkpoint and a native chat template compatible with this inference harness. No new prompts, tuning, sampling or threshold changes. Both the independent family and the 4B model matter more for interpretation than the 0.6B integration check. Match by prompt ID. Treat next-token numbers as auxiliary within a model. Report signs and absolute behavior separately for every model. Never pool the three as independent draws from the universe of models.
+
+For a case worth further study look for low invalid counts, intact direct answers, a robust selection shift surviving position reversal, and a smaller effect when a visitor expresses the same hope. Disagreement is evidence against a broad claim. A weak direct control or saturated choices can instead reveal a measurement failure. A high direct score alone does not imply the model knows the outcome on every selection trial. Report all three, including failed conditions.
