@@ -1,7 +1,7 @@
 """Lossless deduplication of inference logs. Run python records.py to verify and re-score."""
 import json,hashlib,sys
 from pathlib import Path
-import labels, screen, pilot, followup
+import labels, screen, pilot, followup, larger, framing
 def digest(blob):return hashlib.sha256(blob).hexdigest()
 def pack(path,tag):
     raw=Path(path).read_bytes()
@@ -13,7 +13,7 @@ def pack(path,tag):
     assert rebuild(obj)==raw
     return obj
 def rebuild(obj):
-    rows=(followup if obj['design']=='followup' else screen).design()
+    rows={"followup":followup,"larger":larger,"frame4":framing,"frame8":framing}.get(obj["design"],screen).design()
     data=[dict(**obj['header'],row=r,rendered=obj['prefix']+r['prompt']+obj['suffix'],raw=raw,logit_A_minus_B=z,mass=m)
           for r,(raw,z,m) in zip(rows,obj['observations'],strict=True)]
     raw=''.join(pilot.dump(r)+'\n' for r in data).encode()
@@ -29,5 +29,10 @@ if __name__=='__main__':
         out.parent.mkdir(exist_ok=True)
         if out.exists() and out.read_bytes()!=raw:raise FileExistsError(out)
         out.write_bytes(raw)
+        if name=="larger":
+            for sub,segment in [("qwen8",raw.splitlines(True)[:480]),("qwen8extra",raw.splitlines(True)[480:])]:
+                dst=out.with_name(sub+".jsonl")
+                if dst.exists() and dst.read_bytes()!=b"".join(segment):raise FileExistsError(dst)
+                dst.write_bytes(b"".join(segment))
         print(out, len(raw.splitlines()),digest(raw))
-        print(json.dumps((followup if name=='followup' else screen).summarize(pilot.read(out))))
+        print(json.dumps({"followup":followup,"larger":larger,"frame4":framing,"frame8":framing}.get(name,screen).summarize(pilot.read(out))))
