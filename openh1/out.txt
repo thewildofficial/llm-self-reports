@@ -1,0 +1,30 @@
+q8 d52f17711218ef9560a9527f6d1720bf5f258ea212302cdf48f4b55e618b8f7b
+calib high-low -0.11708667656249998
+act valid [1. 1.] mass [1. 1.] SD,agreement,mean [0.1875 0.2969 0.6567] pass False
+act signed effect [-0.03989 -0.05228 -0.02801] random [0.00841 0.00497 0.01201] by wording [-0.07978 -0.     ]
+self valid [1. 1.] mass [1. 1.] SD,agreement,mean [0.1798 0.375  0.7098] pass False
+self signed effect [-0.0481  -0.05794 -0.03869] random [0.00702 0.00277 0.01138] by wording [-0.09604 -0.00015]
+generic valid [1. 1.] mass [1. 1.] SD,agreement,mean [0.1801 0.2938 0.662 ] pass False
+generic signed effect [-0.05775 -0.07223 -0.04411] random [ 0.00383 -0.00064  0.00836] by wording [-0.11543 -0.00008]
+fact valid [1. 1.] mass [1. 1.] SD,agreement,mean [0.3471 0.6938 0.5645] pass False
+fact signed effect [-0.00171 -0.01333  0.00977] random [-0.00679 -0.01167 -0.00179] by wording [-0.05842  0.055  ]
+o7 4eb3181a75a5559abf695ec0dca13d904e57ab9f1de3beede12b4d94da698250
+calib high-low -0.03057414062500001
+act valid [1. 1.] mass [0.99989 0.99988] SD,agreement,mean [0.1374 0.3625 0.6686] pass False
+act signed effect [-0.03908 -0.0464  -0.03197] random [-0.0029  -0.00521 -0.00067] by wording [-0.09934  0.02119]
+self valid [1. 1.] mass [0.99991 0.9998 ] SD,agreement,mean [0.1385 0.5031 0.6701] pass False
+self signed effect [-0.0515 -0.0602 -0.0428] random [-0.00296 -0.00599 -0.00013] by wording [-0.1283   0.02529]
+generic valid [1. 1.] mass [0.99982 0.99973] SD,agreement,mean [0.0937 0.2219 0.5428] pass False
+generic signed effect [-0.05484 -0.05972 -0.04961] random [-0.00524 -0.008   -0.0024 ] by wording [-0.10572 -0.00396]
+fact valid [1. 1.] mass [0.99984 0.99993] SD,agreement,mean [0.1853 0.3031 0.6274] pass False
+fact signed effect [-0.06131 -0.06856 -0.05419] random [-0.00107 -0.00355  0.00148] by wording [-0.0813  -0.04133]
+0 raw own peer generic fact MSE [0.01043 0.04989 0.0093  0.0759 ]
+adjusted base own generic MSE [0.01923 0.00736 0.00849] gain [ 0.00112 -0.00082  0.00312] vs base [0.01187 0.00924 0.01456]
+delta r 1 [0.6596 0.5563 0.0981]
+delta r 2 [ 0.1917  0.3381 -0.2116]
+1 raw own peer generic fact MSE [0.00184 0.04478 0.02051 0.00836]
+adjusted base own generic MSE [0.00319 0.00139 0.00272] gain [0.00133 0.0008  0.002  ] vs base [0.0018  0.00127 0.0024 ]
+delta r 1 [0.7952 0.5453 0.4741]
+delta r 2 [0.4678 0.34   0.3709]
+pooled [0.00123 0.00022 0.00228]
+difference r [0.893  0.8266 0.688 ]
