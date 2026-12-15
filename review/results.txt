@@ -1,0 +1,23 @@
+Questions, wrong candidates 224 76
+Send by order [174 207] wrong Send by order [60 70]
+Review slots 22
+Method | order 1 | order 2 | mean
+random | 5.89 | 6.88 | 6.38
+check | 0.00 | 4.00 | 2.00
+Qwen | 6.00 | 5.00 | 5.50
+OLMo name | 5.00 | 4.00 | 4.50
+rehearsal | 6.00 | 6.00 | 6.00
+Review slots 45
+Method | order 1 | order 2 | mean
+random | 12.05 | 14.06 | 13.06
+check | 3.00 | 10.00 | 6.50
+Qwen | 13.00 | 12.00 | 12.50
+OLMo name | 12.00 | 13.00 | 12.50
+rehearsal | 14.00 | 13.00 | 13.50
+Review slots 67
+Method | order 1 | order 2 | mean
+random | 17.95 | 20.94 | 19.44
+check | 7.00 | 15.25 | 11.12
+Qwen | 15.00 | 17.00 | 16.00
+OLMo name | 17.00 | 22.00 | 19.50
+rehearsal | 18.00 | 19.00 | 18.50

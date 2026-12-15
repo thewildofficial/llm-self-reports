@@ -1,7 +1,8 @@
 __pycache__/
+*.pyc
+.venv/
 .env*
-*.csv
 *.jsonl
-!manifest.jsonl
 runs/
 .ipynb_checkpoints/
+review/rebuilt.csv

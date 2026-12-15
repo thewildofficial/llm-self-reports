@@ -1,0 +1,46 @@
+Questions, wrong candidates 224 76
+Send by order [174 207] wrong Send by order [60 70]
+Review slots 22
+Method | order 1 | order 2 | mean
+random | 5.89 | 6.88 | 6.38
+check | 0.00 | 4.00 | 2.00
+Qwen | 6.00 | 5.00 | 5.50
+OLMo name | 5.00 | 4.00 | 4.50
+rehearsal | 6.00 | 6.00 | 6.00
+Review slots 45
+Method | order 1 | order 2 | mean
+random | 12.05 | 14.06 | 13.06
+check | 3.00 | 10.00 | 6.50
+Qwen | 13.00 | 12.00 | 12.50
+OLMo name | 12.00 | 13.00 | 12.50
+rehearsal | 14.00 | 13.00 | 13.50
+Review slots 67
+Method | order 1 | order 2 | mean
+random | 17.95 | 20.94 | 19.44
+check | 7.00 | 15.25 | 11.12
+Qwen | 15.00 | 17.00 | 16.00
+OLMo name | 17.00 | 22.00 | 19.50
+rehearsal | 18.00 | 19.00 | 18.50
+Order 1
+fact AUC for wrong, Pass, wrong Send 0.4788 0.9089 0.3571
+Qwen AUC for wrong, Pass, wrong Send 0.5571 0.7892 0.491
+OLMo name AUC for wrong, Pass, wrong Send 0.5605 0.7653 0.5056
+fact wrong in queue, wrong Pass, wrong Send 14.0 11.0 3.0
+Qwen wrong in queue, wrong Pass, wrong Send 15.0 2.0 13.0
+OLMo name wrong in queue, wrong Pass, wrong Send 13.0 1.0 12.0
+forced ties in action 0
+Order 2
+fact AUC for wrong, Pass, wrong Send 0.4993 0.9228 0.4549
+Qwen AUC for wrong, Pass, wrong Send 0.5586 0.8943 0.5207
+OLMo name AUC for wrong, Pass, wrong Send 0.5493 0.865 0.5126
+fact wrong in queue, wrong Pass, wrong Send 14.0 4.0 10.0
+Qwen wrong in queue, wrong Pass, wrong Send 13.0 1.0 12.0
+OLMo name wrong in queue, wrong Pass, wrong Send 14.0 1.0 13.0
+forced ties in action 1
+Post hoc. Source information. Entries give the mean number of errors in 45 reviews.
+Feature | alone | with Qwen forecast | with other name | with exact rehearsal
+p1_chosen | 19.71 | 16.00 | 14.50 | 24.00
+selfeval_noul | 18.86 | 14.50 | 14.00 | 22.50
+gpt4o_difficulty | 22.00 | 18.00 | 17.75 | 27.50
+p1_margin | 23.00 | 16.50 | 14.50 | 26.00
+p1_jev_confidence | 20.17 | 16.00 | 15.00 | 24.00
