@@ -4,6 +4,12 @@ Can a model describe the preferences that guide its decisions? We test what its 
 
 ## Current result · 16 December 2026
 
+**The trained adapter could switch off before the answer.** With no example choices, Qwen3-32B scored 90.5% on learned preference direction when the adapter ran only while reading the prompt. It scored 50.8% when the adapter ran only during the answer and 91.0% when it ran throughout. The base model could attend to cached prompt states. The result leaves open what those states represent.
+
+[Read Experiment 3](experiment-3/README.md) · [Frozen plan](experiment-3/plan.md) · [Replay](experiment-3/replay.md)
+
+## Effect of example differences
+
 **Changing one example changed how strongly the model said it valued an attribute.** Across 32 fresh roles, increasing the displayed gap raised reported strength by 17.1 points on a 100-point scale. We explicitly asked about the same fixed range. Reports predicted independent choices with 85.25% agreement in both conditions. An exploratory check found a pattern in which forecasts changed.
 
 [Read Experiment 2](experiment-2/README.md) · [Frozen plan](experiment-2/plan.md) · [Replay the analysis](experiment-2/replay.md)
