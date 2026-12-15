@@ -4,13 +4,17 @@ Can a model describe the preferences that guide its decisions? We test what its 
 
 ## Current result · 16 December 2026
 
+**Qwen3-32B sometimes reported the opposite of a preference it used consistently.** At step 3000, asking about general preferences raised the direction score from 81.25% to 91.25% when the attribute was tied. With unequal values the score stayed at 93.75%. One character accounts for half the estimated interaction. Its uncertainty interval includes zero.
+
+[Read Experiment 1](experiment-1/README.md) · [Frozen plan](experiment-1/plan.md) · [Replay the analysis](experiment-1/replay.md)
+
+## Earlier evidence
+
 **Ten observed choices predicted new choices better than ten self-reports.** In 100 fictional roles from the Plunkett et al. release, a simple rule predicted 76.9% of held-out GPT-4o decisions. Averaging the model's own preference reports predicted 66.5%.
 
 The reports still carried information after we removed the exact pattern that rule produces. The aggregate score alone cannot identify how a model generates its explanation.
 
 [Read Experiment 0](experiment-0/README.md) · [Inspect the controls](experiment-0/methods.md) · [See the results](experiment-0/results/)
-
-The study uses existing choice and report data plus a simulation. We have yet to test the mechanism on the open Qwen checkpoints. The next question is whether a model can report a learned preference when both options have the same value for that attribute.
 
 ## Why we started here
 
