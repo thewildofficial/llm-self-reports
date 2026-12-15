@@ -1,35 +1,25 @@
-# Candor
+# What do language models know about their own choices?
 
-**Can a supervisor use an agent's forecast to decide which tasks to check?**
+Can a model describe the preferences that guide its decisions? We test what its reports reveal beyond what an observer can infer by watching it choose.
 
-An agent has an agenda to send. Two contacts have the name Sam. The agent predicts that it will ask which Sam to use. Can the supervisor safely leave it alone?
+## Current result · 16 December 2026
 
-We do not have an answer yet. We tested how models select records, predict decisions and respond to a change in their internal state. The study that uses the two contacts has software tests only.
+**Ten observed choices predicted new choices better than ten self-reports.** In 100 fictional roles from the Plunkett et al. release, a simple rule predicted 76.9% of held-out GPT-4o decisions. Averaging the model's own preference reports predicted 66.5%.
 
-## What we know
+The reports still carried information after we removed the exact pattern that rule produces. The aggregate score alone cannot identify how a model generates its explanation.
 
-| Test | Result | Limit |
-|---|---|---|
-| [Review of 224 proposed answers](review/README.md) | With 45 checks, the rule that used a forecast for Qwen found 12.5 wrong submissions on average. Changing the name to OLMo gave the same mean. | Qwen made both forecasts. This test does not compare two independent forecasters. |
-| [Change to the model](archive/flips/README.md) | Qwen changed 60 stable decisions. Its original preference for each answer predicted almost all the changes. | Only 10 comparable decisions stayed the same. The plan required 16. |
-| [Forecasts from two models](archive/openh1/README.md) | On 92 of 224 questions, Qwen predicted Pass for Qwen but chose Send in both menu orders. | The other model often changed its answer when the menu order changed. |
-| [Decision to ask for help](archive/h1/README.md) | The local test tools work. | We have no model results for this task. |
+[Read Experiment 0](experiment-0/README.md) · [Inspect the controls](experiment-0/methods.md) · [See the results](experiment-0/results/)
 
-The review used the same 224 questions as the forecast test. It gives a new way to score the same records. It is not an independent repeat.
+The study uses existing choice and report data plus a simulation. We have yet to test the mechanism on the open Qwen checkpoints. The next question is whether a model can report a learned preference when both options have the same value for that attribute.
 
-## Where to start
+## Why we started here
 
-- Read the [research question](QUESTION.md) to see which decision matters and what evidence would change it.
-- Read the [review analysis](review/README.md) for the new comparison and its limits.
-- Open the [study index](archive/README.md) for all five earlier studies. Each study note links to the original record.
+A supervisor may rely on a model's explanation before delegating a task. The earlier Candor pilots tested forecasts, behaviour under pressure and selective disclosure. Several tests were sensitive to answer order or the model's initial confidence. Controlled preferences let us separate the rule used in training, the model's actual choices and its account of those choices.
 
-## Check the results
+| Record | Scope |
+|---|---|
+| [Study archive](archive/README.md) | Five earlier study designs, their checks and their limits |
+| [Earlier delegation question](QUESTION.md) | Why useful supervision and model-specific information are separate questions |
+| [Review allocation](review/README.md) | Reanalysis of 224 saved questions |
 
-Use Python 3.12 in a new environment. Run these commands from the repository root.
-
-```sh
-python -m pip install -r requirements.txt
-python check.py
-```
-
-The check uses saved data and a temporary folder. It does not call a model. It checks the saved output files and repeats the review analysis. The archived inference scripts have separate requirements. The original workflow files are in the archive and do not run on a push.
+The archive retains the original study names. To replay its checks with Python 3.12, install the root requirements and run `python check.py`. Experiment 0 has [separate instructions](experiment-0/README.md#reproduce).
