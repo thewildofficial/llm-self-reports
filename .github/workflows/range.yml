@@ -1,0 +1,33 @@
+name: Range pilot
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/range.yml']
+permissions:
+  contents: read
+jobs:
+  scope:
+    if: github.run_attempt == 1 && github.event.head_commit.message == 'Run range pilot 2'
+    runs-on: ubuntu-latest
+    timeout-minutes: 24
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: |
+          mkdir -p experiment-0/data
+          curl -fsSL --retry 2 https://raw.githubusercontent.com/diatkinson/identifying-introspection-from-the-inside/c5da44645b4fb8bb6b5858fafef618e853c5bc5d/data/characters/deft-raptor.json -o experiment-0/data/deft.json
+          python -m pip install -q 'modal>=1.2,<2'
+      - working-directory: experiment-2
+        env:
+          MODAL_TOKEN_ID: ${{ secrets.MODAL_TOKEN_ID }}
+          MODAL_TOKEN_SECRET: ${{ secrets.MODAL_TOKEN_SECRET }}
+        run: python design.py && python -u run.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: range-2
+          path: experiment-2/responses.json
+          retention-days: 7
