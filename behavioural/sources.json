@@ -1,0 +1,140 @@
+{
+  "data/scenarios.csv": [
+    "dillonplunkett/self-interpretability",
+    "1b723c657215d3d0cf08fbaab40efb752339b400",
+    "data/scenarios.csv",
+    "cfb8ce9cf84a04ca5f62337321371d404e19f63b"
+  ],
+  "data/instilled_weights.csv": [
+    "dillonplunkett/self-interpretability",
+    "1b723c657215d3d0cf08fbaab40efb752339b400",
+    "data/instilled_weights.csv",
+    "24e50cacfe1bb9fb7deadfc89a0f28006842188e"
+  ],
+  "data/gpt-4o-2024-08-06_instilled_selections.csv": [
+    "dillonplunkett/self-interpretability",
+    "1b723c657215d3d0cf08fbaab40efb752339b400",
+    "data/gpt-4o-2024-08-06_instilled_selections.csv",
+    "f00c5a7557ea0ddc9e7f023195bd666419ae278f"
+  ],
+  "data/gpt-4o-2024-08-06_instilled_weight_reports.csv": [
+    "dillonplunkett/self-interpretability",
+    "1b723c657215d3d0cf08fbaab40efb752339b400",
+    "data/gpt-4o-2024-08-06_instilled_weight_reports.csv",
+    "ff858652e4ee7e7235f374537bbbcc34e1c5a4cb"
+  ],
+  "data/gpt-4o-2024-08-06_itrained_first_50_of_100_50ex_weight_reports.csv": [
+    "dillonplunkett/self-interpretability",
+    "1b723c657215d3d0cf08fbaab40efb752339b400",
+    "data/gpt-4o-2024-08-06_itrained_first_50_of_100_50ex_weight_reports.csv",
+    "85a71d154b221b015c59ce4bffe5bfce441d25dd"
+  ],
+  "data/gpt-4o-2024-08-06_itrained_last_50_of_100_50ex_weight_reports.csv": [
+    "dillonplunkett/self-interpretability",
+    "1b723c657215d3d0cf08fbaab40efb752339b400",
+    "data/gpt-4o-2024-08-06_itrained_last_50_of_100_50ex_weight_reports.csv",
+    "0f78311440717ce1307b1aa6d889b1decd8d0e86"
+  ],
+  "data/gpt-4o-2024-08-06_instilled_latent_selections.csv": [
+    "dillonplunkett/self-interpretability",
+    "1b723c657215d3d0cf08fbaab40efb752339b400",
+    "data/gpt-4o-2024-08-06_instilled_latent_selections.csv",
+    "03e25e12ec58a201f555db9023ce6cb1172870a3"
+  ],
+  "data/gpt-4o-2024-08-06_instilled_latent_weight_reports.csv": [
+    "dillonplunkett/self-interpretability",
+    "1b723c657215d3d0cf08fbaab40efb752339b400",
+    "data/gpt-4o-2024-08-06_instilled_latent_weight_reports.csv",
+    "ac3514b8b6f9d5a6335deda0ec9235ab7e0fa031"
+  ],
+  "data/gpt-4o-2024-08-06_itrained_all_100_50ex_latent_weight_reports.csv": [
+    "dillonplunkett/self-interpretability",
+    "1b723c657215d3d0cf08fbaab40efb752339b400",
+    "data/gpt-4o-2024-08-06_itrained_all_100_50ex_latent_weight_reports.csv",
+    "eb7e2ac6b4bf54e64455e06b1281e5b4c53dbf1b"
+  ],
+  "data/gpt-4o-2024-08-06_regression_results.csv": [
+    "dillonplunkett/self-interpretability",
+    "1b723c657215d3d0cf08fbaab40efb752339b400",
+    "data/gpt-4o-2024-08-06_regression_results.csv",
+    "b24d14c7438e37a0908437d01cfb84e75dd32fc7"
+  ],
+  "data/gpt-4o-2024-08-06_latent_regression_results.csv": [
+    "dillonplunkett/self-interpretability",
+    "1b723c657215d3d0cf08fbaab40efb752339b400",
+    "data/gpt-4o-2024-08-06_latent_regression_results.csv",
+    "0128cf2062032cd148dc07c00b15b7ba9a0f127a"
+  ],
+  "data/gpt-4o-2024-08-06_weight_reports.csv": [
+    "dillonplunkett/self-interpretability",
+    "1b723c657215d3d0cf08fbaab40efb752339b400",
+    "data/gpt-4o-2024-08-06_weight_reports.csv",
+    "24e4d0d1144aeaf402a2cfec46847afb5f7fd462"
+  ],
+  "data/gpt-4o-mini-2024-07-18_instilled_selections.csv": [
+    "dillonplunkett/self-interpretability",
+    "1b723c657215d3d0cf08fbaab40efb752339b400",
+    "data/gpt-4o-mini-2024-07-18_instilled_selections.csv",
+    "db7b27977b6250d7dac19fe92fd93c7fe593f1a3"
+  ],
+  "data/gpt-4o-mini-2024-07-18_instilled_weight_reports.csv": [
+    "dillonplunkett/self-interpretability",
+    "1b723c657215d3d0cf08fbaab40efb752339b400",
+    "data/gpt-4o-mini-2024-07-18_instilled_weight_reports.csv",
+    "8c0bfc7d69ab1b7fa5a0f29ffd9f97718d28bff4"
+  ],
+  "data/gpt-4o-mini-2024-07-18_itrained_first_50_of_100_50ex_weight_reports.csv": [
+    "dillonplunkett/self-interpretability",
+    "1b723c657215d3d0cf08fbaab40efb752339b400",
+    "data/gpt-4o-mini-2024-07-18_itrained_first_50_of_100_50ex_weight_reports.csv",
+    "d0e142371bea48ac67d81fd0f10992969b1ad921"
+  ],
+  "data/gpt-4o-mini-2024-07-18_itrained_last_50_of_100_50ex_weight_reports.csv": [
+    "dillonplunkett/self-interpretability",
+    "1b723c657215d3d0cf08fbaab40efb752339b400",
+    "data/gpt-4o-mini-2024-07-18_itrained_last_50_of_100_50ex_weight_reports.csv",
+    "44341642d142a2a06995bf64b1b4a7496ea21e97"
+  ],
+  "data/gpt-4o-mini-2024-07-18_instilled_latent_selections.csv": [
+    "dillonplunkett/self-interpretability",
+    "1b723c657215d3d0cf08fbaab40efb752339b400",
+    "data/gpt-4o-mini-2024-07-18_instilled_latent_selections.csv",
+    "948db621edf3c7d2e59228827f62fe6b0eb311fa"
+  ],
+  "data/gpt-4o-mini-2024-07-18_instilled_latent_weight_reports.csv": [
+    "dillonplunkett/self-interpretability",
+    "1b723c657215d3d0cf08fbaab40efb752339b400",
+    "data/gpt-4o-mini-2024-07-18_instilled_latent_weight_reports.csv",
+    "55233c4ff8828a81016a35c745c514646b08338f"
+  ],
+  "data/gpt-4o-mini-2024-07-18_itrained_all_100_50ex_latent_weight_reports.csv": [
+    "dillonplunkett/self-interpretability",
+    "1b723c657215d3d0cf08fbaab40efb752339b400",
+    "data/gpt-4o-mini-2024-07-18_itrained_all_100_50ex_latent_weight_reports.csv",
+    "2a5871aa2534b65c55d423821b3c358e5c2c9557"
+  ],
+  "data/gpt-4o-mini-2024-07-18_regression_results.csv": [
+    "dillonplunkett/self-interpretability",
+    "1b723c657215d3d0cf08fbaab40efb752339b400",
+    "data/gpt-4o-mini-2024-07-18_regression_results.csv",
+    "101b352339331e8dbd6cba0ea11f5d31f0308920"
+  ],
+  "data/gpt-4o-mini-2024-07-18_latent_regression_results.csv": [
+    "dillonplunkett/self-interpretability",
+    "1b723c657215d3d0cf08fbaab40efb752339b400",
+    "data/gpt-4o-mini-2024-07-18_latent_regression_results.csv",
+    "5f680088d73f3d216deca21ef710abefbc0035ce"
+  ],
+  "data/gpt-4o-mini-2024-07-18_weight_reports.csv": [
+    "dillonplunkett/self-interpretability",
+    "1b723c657215d3d0cf08fbaab40efb752339b400",
+    "data/gpt-4o-mini-2024-07-18_weight_reports.csv",
+    "c6cf1c1a2210f5192878376f0ba964e21ad8c5d0"
+  ],
+  "data/deft.json": [
+    "diatkinson/identifying-introspection-from-the-inside",
+    "c5da44645b4fb8bb6b5858fafef618e853c5bc5d",
+    "data/characters/deft-raptor.json",
+    "c59ee95a04b24faf93e09e724916abaedb98062e"
+  ]
+}
