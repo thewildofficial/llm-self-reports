@@ -4,6 +4,12 @@ Can a model describe the preferences that guide its decisions? We test what its 
 
 ## Current result · 16 December 2026
 
+**Changing one example changed how strongly the model said it valued an attribute.** Across 32 fresh roles, increasing the displayed gap raised reported strength by 17.1 points on a 100-point scale. We explicitly asked about the same fixed range. Reports predicted independent choices with 85.25% agreement in both conditions. An exploratory check found a pattern in which forecasts changed.
+
+[Read Experiment 2](experiment-2/README.md) · [Frozen plan](experiment-2/plan.md) · [Replay the analysis](experiment-2/replay.md)
+
+## First pilot on report wording
+
 **Qwen3-32B sometimes reported the opposite of a preference it used consistently.** At step 3000, asking about general preferences raised the direction score from 81.25% to 91.25% when the attribute was tied. With unequal values the score stayed at 93.75%. One character accounts for half the estimated interaction. Its uncertainty interval includes zero.
 
 [Read Experiment 1](experiment-1/README.md) · [Frozen plan](experiment-1/plan.md) · [Replay the analysis](experiment-1/replay.md)

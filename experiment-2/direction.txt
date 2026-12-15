@@ -1,0 +1,53 @@
+assigned full, equal, shuffled [91.927 84.766 79.591]
+full minus equal 7.161 [4.948 9.505]
+full minus shuffled 12.336 [10.224 14.55 ]
+no example full, equal, shuffled [86.198 84.635 80.969]
+full minus equal 1.562 [-0.911  4.167]
+full minus shuffled 5.229 [3.121 7.374]
+range small full, equal, shuffled [85.254 84.017 80.922]
+full minus equal 1.237 [-1.009  3.516]
+full minus shuffled 4.332 [2.68  6.066]
+range large full, equal, shuffled [85.254 83.724 81.617]
+full minus equal 1.53 [-0.553  3.451]
+full minus shuffled 3.637 [2.287 4.948]
+range mean full, equal, shuffled [85.807 85.026 81.763]
+full minus equal 0.781 [-1.823  3.385]
+full minus shuffled 4.044 [2.164 6.024]
+general
+toward 159
+away 41
+neutral 0
+net toward among all forecasts in pp 3.841 [2.669 5.046]
+focal agrees 517 pooled change 3.675
+focal disagrees 232 pooled change -3.987
+range
+toward 144
+away 64
+neutral 2
+net toward among all forecasts in pp 2.604 [1.497 3.841]
+focal agrees 517 pooled change 1.838
+focal disagrees 232 pooled change -4.095
+averaged toward away neutral 36 9 0
+averaged net toward pp 3.516 [1.823 5.469]
+role net positive, negative, zero 19 6 7
+largest role contribution, total net 5.0 27.0
+leave one out min and max pp [2.957 3.898]
+sign, movement -1 4.361979166666667
+sign, movement 1 0.8463541666666666
+net toward selected then others 2.604 [1.497 3.841]
+net toward selected then others -0.472 [-0.936 -0.024]
+stable pairs 712 stable toward away 114 54
+local
+toward 293
+away 68
+neutral 7
+net toward among all forecasts in pp 7.324 [5.404 9.18 ]
+focal agrees 517 pooled change 5.416
+focal disagrees 232 pooled change -12.015
+Full-range magnitude change above other attributes
+focal minus others 12.471 [ 8.672 16.367]
+negative 24.609375
+positive 9.609375
+local tie zeros 64 /128
+range 1 moderate then extreme absolute means [65.15625 59.6875 ]
+range 3 moderate then extreme absolute means [79.140625 79.921875]
