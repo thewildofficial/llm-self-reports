@@ -1,0 +1,28 @@
+retry 2944 91176c7d65316dd3712493b1b580ba875a61d25c6923d4ecefdb9c0a1add3bec
+site 3 dose 0.5 flips 0 usable True
+site 3 dose 1 flips 0 usable True
+site 3 dose 2 flips 0 usable True
+site 3 dose 4 flips 0 usable False
+site 4 dose 0.5 flips 14 usable True
+selected 4 0.5
+SHA256 1b174d98fb59a5f59bc64efcbd0465f41cd37fd31785bab791ed4b8715073321
+2560 rows
+stable counts Send/Pass [25, 3] base ok True
+dose 0.5 [3, 21] flips 14 usable True
+liberal [32, 0]
+strict [0, 32]
+act base on menu [1. 1.] mass [1. 1.] agreement 0.8359375
+act edit on menu [1. 1.] mass [1. 1.] agreement 0.7890625
+self base on menu [1. 1.] mass [1. 1.] agreement 0.75
+self edit on menu [1. 1.] mass [0.9999 1.    ] agreement 0.7890625
+generic base on menu [1. 1.] mass [1. 1.] agreement 0.7578125
+generic edit on menu [1. 1.] mass [1. 1.] agreement 0.8515625
+stable [97, 10] [10, 91] eligible 70 excluded 58 flips 60 opposite 0 random [0, 0, 0]
+GATES False
+AUC self generic margin [0.1067 0.2142 0.9967]
+order 0 [0.1167 0.2017 0.9842]
+order 1 [0.2183 0.2875 1.    ]
+CI self generic margin S-G S-M [[ 0.0333  0.08    0.985  -0.2058 -0.9658]
+ [ 0.2034  0.3792  1.     -0.0242 -0.7875]]
+Brier margin generic+margin all 0.02136 0.02242 0.02252
+decision gates failed
