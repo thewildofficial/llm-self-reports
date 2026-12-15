@@ -1,0 +1,42 @@
+base other sign scores  48.75  46.88  50.78  50.47  -1.88  -0.31  -1.56
+tie rows current, cols general. Wrong, zero, correct
+[[19  1  0]
+ [ 5 17 10]
+ [ 2  1 21]]
+gap rows current, cols general. Wrong, zero, correct
+[[31  0  4]
+ [ 0  0  0]
+ [ 3  0 37]]
+gain, unchanged, loss [5, 12, 3]
+gain, unchanged, loss [5, 11, 4]
+1000 other sign scores  51.72  51.56  50.62  50.94  -0.16   0.31  -0.47
+tie rows current, cols general. Wrong, zero, correct
+[[20  0  1]
+ [ 5  8  5]
+ [ 0  2 18]]
+gap rows current, cols general. Wrong, zero, correct
+[[16  1  1]
+ [ 0  0  0]
+ [ 0  0 38]]
+gain, unchanged, loss [4, 10, 6]
+gain, unchanged, loss [6, 7, 7]
+3000 other sign scores  80.78  81.09  80.31  80.16   0.31  -0.16   0.47
+tie rows current, cols general. Wrong, zero, correct
+[[ 4  1  8]
+ [ 1  0  2]
+ [ 0  0 61]]
+gap rows current, cols general. Wrong, zero, correct
+[[ 3  0  1]
+ [ 0  0  0]
+ [ 0  0 72]]
+gain, unchanged, loss [5, 13, 2]
+gain, unchanged, loss [6, 12, 2]
+Late checkpoint sensitivity
+invalid scores 0  80.62  89.38  92.50  91.25   8.75  -1.25  10.00
+invalid scores 50  81.25  91.25  93.75  93.75  10.00   0.00  10.00
+invalid scores 100  81.88  93.12  95.00  96.25  11.25   1.25  10.00
+complete roles 18  79.86  92.36  94.44  95.83  12.50   1.39  11.11
+column 4 leave one out 5.2631578947368425 11.842105263157896 two-sided sign flip under symmetry 0.140625
+[('ice_cream', 25.0), ('stability_ball', -25.0), ('blush', 50.0), ('tea', 37.5), ('sleeping_bag', 25.0), ('bracelet', 100.0), ('convertible', -12.5)]
+column 6 leave one out 5.2631578947368425 12.5 two-sided sign flip under symmetry 0.15625
+[('ice_cream', 25.0), ('nail_file', 12.5), ('stability_ball', -12.5), ('blush', 50.0), ('tea', 37.5), ('sleeping_bag', 25.0), ('bracelet', 100.0), ('convertible', -37.5)]
