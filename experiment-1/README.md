@@ -43,3 +43,5 @@ Keep the question open. Before any intervention, test new roles with several sce
 [Run](https://github.com/thewildofficial/llm-self-reports/actions/runs/49621593626) · [Frozen design](https://github.com/thewildofficial/llm-self-reports/commit/52496199eaeaa3f3090280d9bde319d70d10e9c2) · [Replay](replay.md) · [Raw responses](responses.json) · [Scores](scores.txt) · [Additional checks](controls.txt)
 
 One H200 function took about 405 seconds through inference, including downloads. The run used 2160 choice prompts and 960 reports. The raw file matched the runner SHA-256 digest `fc9a6e6758645931c37ee3d2803f7685675cc0954171e463a71bb17014871d37`. The response file records both model revisions.
+
+[Exploratory analysis of reported strength and option differences](strength.md)

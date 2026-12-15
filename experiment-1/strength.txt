@@ -1,0 +1,45 @@
+base
+matched 154
+absolute weight difference   n= 20 positive= 20 mean= 26.88 [ 18.97,  36.40]
+share of absolute total      n= 20 positive= 19 mean= 13.33 [  9.04,  18.94]
+other four absolute          n= 20 positive= 11 mean=  2.20 [ -0.74,   5.12]
+general only                 n= 20 positive= 19 mean= 23.69 [ 14.50,  34.50]
+absolute, sign -1            n= 10 positive= 10 mean= 21.49 [ 14.75,  29.38]
+absolute, sign 1             n= 10 positive= 10 mean= 32.27 [ 18.33,  49.77]
+sign score difference        n= 20 positive=  8 mean=  2.10 [-10.82,  15.69]
+1000
+matched 121
+absolute weight difference   n= 20 positive= 16 mean= 15.83 [  9.10,  22.76]
+share of absolute total      n= 20 positive= 17 mean=  8.61 [  5.21,  12.17]
+other four absolute          n= 20 positive=  9 mean= -0.14 [ -2.32,   2.09]
+general only                 n= 19 positive= 15 mean= 13.29 [  4.80,  21.23]
+absolute, sign -1            n= 10 positive=  8 mean= 15.47 [  8.24,  22.65]
+absolute, sign 1             n= 10 positive=  8 mean= 16.18 [  4.53,  27.55]
+sign score difference        n= 20 positive=  8 mean=  8.39 [ -9.84,  27.22]
+3000
+matched 153
+absolute weight difference   n= 20 positive= 15 mean= 24.87 [ 14.94,  35.05]
+share of absolute total      n= 20 positive= 18 mean=  9.37 [  6.50,  12.26]
+other four absolute          n= 20 positive= 11 mean=  0.64 [ -5.34,   6.18]
+general only                 n= 19 positive= 16 mean= 25.18 [ 15.79,  35.00]
+absolute, sign -1            n= 10 positive= 10 mean= 42.23 [ 31.62,  52.71]
+absolute, sign 1             n= 10 positive=  5 mean=  7.50 [  0.88,  15.75]
+sign score difference        n= 20 positive=  5 mean=  8.12 [ -1.56,  18.44]
+gpt-4o-2024-08-06
+exclude ties False
+absolute weight difference   n=100 positive=100 mean= 27.05 [ 25.10,  29.00]
+sign score difference        n=100 positive= 64 mean=  4.33 [  1.58,   7.01]
+share of absolute total      n=100 positive=100 mean= 14.65 [ 13.63,  15.69]
+exclude ties True
+absolute weight difference   n=100 positive=100 mean= 25.48 [ 23.57,  27.43]
+sign score difference        n=100 positive= 61 mean=  3.21 [  0.40,   6.02]
+share of absolute total      n=100 positive=100 mean= 13.70 [ 12.71,  14.72]
+gpt-4o-mini-2024-07-18
+exclude ties False
+absolute weight difference   n= 69 positive= 65 mean= 34.55 [ 28.52,  40.68]
+sign score difference        n= 69 positive= 38 mean=  2.37 [ -1.79,   6.64]
+share of absolute total      n= 69 positive= 63 mean= 13.75 [ 11.06,  16.48]
+exclude ties True
+absolute weight difference   n= 68 positive= 63 mean= 30.91 [ 24.96,  36.96]
+sign score difference        n= 68 positive= 35 mean=  1.77 [ -2.27,   5.94]
+share of absolute total      n= 68 positive= 61 mean= 13.16 [ 10.35,  16.11]
