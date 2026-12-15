@@ -1,0 +1,11 @@
+# Does the question change which preferences the model reports?
+
+Freeze before inference. Use the [released roles and task](https://github.com/diatkinson/identifying-introspection-from-the-inside/tree/c5da44645b4fb8bb6b5858fafef618e853c5bc5d) and [adapters](https://huggingface.co/datkinson/identifying-introspection). This is a new test. Use BF16 and greedy output to hold decoding fixed.
+
+Select the first maximum absolute weight per character. Sample ten of each sign with seed 161226. For each character, show the same four other differences. Set the selected attribute to the midpoint in both options or use the quarter points. Reverse the order. Request a report in a fresh context for this decision or for choices in general. Use two wording pairs. Only the first current prompt copies the original exactly. No choice appears in the report context.
+
+Primary test at step 3000. Score the sign against the assigned training weight. Give 1 for correct, 0 for wrong and 0.5 for zero or invalid. Average orders and wording pairs within character. Calculate the gain from asking generally on ties, then subtract the gain on unequal values. Show both gains. Require positive gains on ties and a positive interaction with both paired 95% bootstrap intervals above zero for clear support. Check both wordings, signs, orders, zero rates, invalid counts, signed magnitude, step 1000 and the base model separately. Treat those as diagnostics. Resample characters 10000 times within sign. With one scene per character only large effects are detectable.
+
+Verify use in separate choices. Compare A minus B logits in both orders, aligned to the first order. Test four pairs where only the target differs and six backgrounds where we reverse the target alone. Count reliable use when at least three isolated and five background tests agree with the assigned sign. Show all characters first. Also check actual choices in report scenes. If fewer than 15 characters pass at step 3000 or fewer than 95% of its reports parse, treat the result as inconclusive about access. Require five unique expected numeric keys in range.
+
+A reduction in zeros can reflect instructions alone. A gain in sign accuracy can reflect a simulated choice. These contrasts cannot establish introspection. This sample selects extreme weights and cannot estimate average faithfulness in the paper.
