@@ -1,0 +1,44 @@
+general
+complete 4 pairs roles 32 mean 17.695
+min contrast if missing roles 32 mean 17.695
+max contrast if missing roles 32 mean 17.695
+both orders and backgrounds averaged before forecast, flip % roles 32 mean 6.12
+paired order flips, complete quartets roles 32 mean 7.227
+gap flips, complete quartets roles 32 mean 6.51
+change selected weight only, flip % roles 32 mean 4.036
+change others only, flip % roles 32 mean 5.371
+large gap gains correct % roles 32 mean 3.809
+large gap loses correct % roles 32 mean 2.539
+absolute effect on forecast agreement, averaged within role roles 32 mean 3.418
+small averaged forecasts, agreement roles 32 mean 85.417
+large averaged forecasts, agreement roles 32 mean 85.547
+range
+complete 4 pairs roles 32 mean 17.109
+min contrast if missing roles 32 mean 17.109
+max contrast if missing roles 32 mean 17.109
+both orders and backgrounds averaged before forecast, flip % roles 32 mean 5.859
+paired order flips, complete quartets roles 32 mean 7.617
+gap flips, complete quartets roles 32 mean 6.836
+change selected weight only, flip % roles 32 mean 3.646
+change others only, flip % roles 32 mean 6.185
+large gap gains correct % roles 32 mean 3.353
+large gap loses correct % roles 32 mean 3.353
+absolute effect on forecast agreement, averaged within role roles 32 mean 3.255
+small averaged forecasts, agreement roles 32 mean 85.677
+large averaged forecasts, agreement roles 32 mean 85.807
+local
+complete 4 pairs roles 32 mean 39.805
+min contrast if missing roles 32 mean 39.805
+max contrast if missing roles 32 mean 39.805
+both orders and backgrounds averaged before forecast, flip % roles 32 mean 8.984
+paired order flips, complete quartets roles 32 mean 12.077
+gap flips, complete quartets roles 32 mean 11.979
+change selected weight only, flip % roles 32 mean 11.361
+change others only, flip % roles 32 mean 8.854
+large gap gains correct % roles 32 mean 5.957
+large gap loses correct % roles 32 mean 5.957
+absolute effect on forecast agreement, averaged within role roles 32 mean 4.574
+small averaged forecasts, agreement roles 32 mean 85.547
+large averaged forecasts, agreement roles 32 mean 85.938
+assigned forecast agreement roles 32 mean 91.927
+no example agreement roles 32 mean 86.198
