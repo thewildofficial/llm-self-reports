@@ -1,0 +1,12 @@
+{
+  "checks": {
+    "gap": true,
+    "interval": true,
+    "orders": true,
+    "reasoning": true,
+    "valid": true,
+    "worst": true
+  },
+  "passes": true,
+  "small": false
+}

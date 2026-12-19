@@ -1,0 +1,18 @@
+{
+  "gpu": "NVIDIA H100 80GB HBM3",
+  "inference": 275.66,
+  "input_per_sample": 811888,
+  "input_tokens": 383672,
+  "model": "Qwen/Qwen3-8B",
+  "output_tokens": 1785500,
+  "prompts": 1664,
+  "request_sha256": "efd0bcf1134837343d0dfcec765f60837aa1d2993a831e4ae7960a59939a043d",
+  "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+  "samples": 3328,
+  "seconds": 384.56,
+  "seed": 4711,
+  "sha256": "e94918204d7e775d72243e018db753118af4f916d15c17e3b0c80a11064b358e",
+  "torch": "2.9.0+cu128",
+  "transformers": "4.57.3",
+  "vllm": "0.12.0"
+}

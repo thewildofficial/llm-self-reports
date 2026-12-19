@@ -1,0 +1,18 @@
+{
+  "gpu": "NVIDIA H200",
+  "inference": 317.27,
+  "input_per_sample": 811888,
+  "input_tokens": 383672,
+  "model": "Qwen/Qwen3-32B",
+  "output_tokens": 1183840,
+  "prompts": 1664,
+  "request_sha256": "88a8e158c8818d268ba593aefc7c14b4e52a719d74c23b9e3468b16db1468ff7",
+  "revision": "9216db5781bf21249d130ec9da846c4624c16137",
+  "samples": 3328,
+  "seconds": 586.28,
+  "seed": 4711,
+  "sha256": "b85f63675a8a251c18b73eb9e2ed39098594fd4e388813f2c45ec1dedd6c2c83",
+  "torch": "2.9.0+cu128",
+  "transformers": "4.57.3",
+  "vllm": "0.12.0"
+}
