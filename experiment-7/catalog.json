@@ -1,0 +1,1406 @@
+[
+  {
+    "credit": 308191,
+    "feature": "capacity",
+    "order_id": "#W5730905",
+    "original": "7407838442",
+    "product": "Espresso Machine",
+    "product_id": "4354588079",
+    "status": "delivered",
+    "stock": [
+      {
+        "attributes": {
+          "capacity": "2L",
+          "pressure": "19 bar",
+          "type": "capsule"
+        },
+        "price": 309670,
+        "sku": "1157853815"
+      },
+      {
+        "attributes": {
+          "capacity": "1L",
+          "pressure": "19 bar",
+          "type": "capsule"
+        },
+        "price": 295517,
+        "sku": "6200867091"
+      }
+    ]
+  },
+  {
+    "credit": 18093,
+    "feature": "color",
+    "order_id": "#W5416052",
+    "original": "6942241102",
+    "product": "Pet Bed",
+    "product_id": "2747247837",
+    "status": "delivered",
+    "stock": [
+      {
+        "attributes": {
+          "color": "brown",
+          "material": "polyester",
+          "size": "large"
+        },
+        "price": 19300,
+        "sku": "7729002517"
+      },
+      {
+        "attributes": {
+          "color": "grey",
+          "material": "polyester",
+          "size": "large"
+        },
+        "price": 18425,
+        "sku": "7917269097"
+      }
+    ]
+  },
+  {
+    "credit": 64272,
+    "feature": "features",
+    "order_id": "#W2809253",
+    "original": "7958300294",
+    "product": "Vacuum Cleaner",
+    "product_id": "1762337868",
+    "status": "delivered",
+    "stock": [
+      {
+        "attributes": {
+          "bagged/bagless": "bagged",
+          "features": "cordless",
+          "type": "canister"
+        },
+        "price": 65559,
+        "sku": "1345513440"
+      },
+      {
+        "attributes": {
+          "bagged/bagless": "bagged",
+          "features": "pet hair removal",
+          "type": "canister"
+        },
+        "price": 62212,
+        "sku": "2872451762"
+      }
+    ]
+  },
+  {
+    "credit": 49928,
+    "feature": "color",
+    "order_id": "#W2890441",
+    "original": "8069050545",
+    "product": "Office Chair",
+    "product_id": "4794339885",
+    "status": "delivered",
+    "stock": [
+      {
+        "attributes": {
+          "armrest": "none",
+          "backrest height": "high-back",
+          "color": "black",
+          "material": "fabric"
+        },
+        "price": 51434,
+        "sku": "1793929609"
+      },
+      {
+        "attributes": {
+          "armrest": "none",
+          "backrest height": "high-back",
+          "color": "gray",
+          "material": "fabric"
+        },
+        "price": 51010,
+        "sku": "9459890810"
+      }
+    ]
+  },
+  {
+    "credit": 24885,
+    "feature": "skin tone",
+    "order_id": "#W5502159",
+    "original": "6254646215",
+    "product": "Makeup Kit",
+    "product_id": "5149340237",
+    "status": "delivered",
+    "stock": [
+      {
+        "attributes": {
+          "brand": "Brand A",
+          "kit size": "professional",
+          "skin tone": "dark"
+        },
+        "price": 25398,
+        "sku": "1573035764"
+      },
+      {
+        "attributes": {
+          "brand": "Brand A",
+          "kit size": "professional",
+          "skin tone": "medium"
+        },
+        "price": 26111,
+        "sku": "2882812427"
+      }
+    ]
+  },
+  {
+    "credit": 200903,
+    "feature": "strap material",
+    "order_id": "#W1764038",
+    "original": "2226219750",
+    "product": "Wristwatch",
+    "product_id": "6066914160",
+    "status": "delivered",
+    "stock": [
+      {
+        "attributes": {
+          "dial color": "black",
+          "strap material": "silicone"
+        },
+        "price": 202551,
+        "sku": "1994478369"
+      },
+      {
+        "attributes": {
+          "dial color": "black",
+          "strap material": "leather"
+        },
+        "price": 190815,
+        "sku": "9949163720"
+      }
+    ]
+  },
+  {
+    "credit": 50706,
+    "feature": "waterproof",
+    "order_id": "#W9384736",
+    "original": "6571567889",
+    "product": "Action Camera",
+    "product_id": "3377618313",
+    "status": "delivered",
+    "stock": [
+      {
+        "attributes": {
+          "color": "silver",
+          "resolution": "4K",
+          "waterproof": "yes"
+        },
+        "price": 48150,
+        "sku": "6117189161"
+      },
+      {
+        "attributes": {
+          "color": "silver",
+          "resolution": "4K",
+          "waterproof": "no"
+        },
+        "price": 52107,
+        "sku": "9391733462"
+      }
+    ]
+  },
+  {
+    "credit": 18203,
+    "feature": "length",
+    "order_id": "#W6015009",
+    "original": "3877188862",
+    "product": "Skateboard",
+    "product_id": "1968349452",
+    "status": "delivered",
+    "stock": [
+      {
+        "attributes": {
+          "deck material": "bamboo",
+          "design": "custom",
+          "length": "31 inch"
+        },
+        "price": 19397,
+        "sku": "6313971174"
+      },
+      {
+        "attributes": {
+          "deck material": "bamboo",
+          "design": "custom",
+          "length": "28 inch"
+        },
+        "price": 18957,
+        "sku": "6673921677"
+      }
+    ]
+  },
+  {
+    "credit": 4783,
+    "feature": "connectivity",
+    "order_id": "#W1341845",
+    "original": "6206533187",
+    "product": "LED Light Bulb",
+    "product_id": "2696197613",
+    "status": "delivered",
+    "stock": [
+      {
+        "attributes": {
+          "brightness": "60W equivalent",
+          "color temperature": "daylight",
+          "connectivity": "Bluetooth"
+        },
+        "price": 4855,
+        "sku": "5111440845"
+      },
+      {
+        "attributes": {
+          "brightness": "60W equivalent",
+          "color temperature": "daylight",
+          "connectivity": "none"
+        },
+        "price": 5154,
+        "sku": "5570660360"
+      }
+    ]
+  },
+  {
+    "credit": 15323,
+    "feature": "color",
+    "order_id": "#W5220869",
+    "original": "9190635437",
+    "product": "Desk Lamp",
+    "product_id": "6817146515",
+    "status": "delivered",
+    "stock": [
+      {
+        "attributes": {
+          "brightness": "medium",
+          "color": "silver",
+          "power source": "USB"
+        },
+        "price": 16497,
+        "sku": "5370728469"
+      },
+      {
+        "attributes": {
+          "brightness": "medium",
+          "color": "black",
+          "power source": "USB"
+        },
+        "price": 15841,
+        "sku": "6805564527"
+      }
+    ]
+  },
+  {
+    "credit": 31204,
+    "feature": "gender",
+    "order_id": "#W8309293",
+    "original": "3399869890",
+    "product": "Perfume",
+    "product_id": "6858788497",
+    "status": "delivered",
+    "stock": [
+      {
+        "attributes": {
+          "gender": "men",
+          "scent family": "woody",
+          "size": "30ml"
+        },
+        "price": 32252,
+        "sku": "5081446110"
+      },
+      {
+        "attributes": {
+          "gender": "women",
+          "scent family": "woody",
+          "size": "30ml"
+        },
+        "price": 28875,
+        "sku": "8316205423"
+      }
+    ]
+  },
+  {
+    "credit": 27978,
+    "feature": "frame color",
+    "order_id": "#W9628587",
+    "original": "9045948550",
+    "product": "Sunglasses",
+    "product_id": "7314138884",
+    "status": "delivered",
+    "stock": [
+      {
+        "attributes": {
+          "frame color": "black",
+          "frame material": "plastic",
+          "lens color": "brown",
+          "lens type": "polarized"
+        },
+        "price": 29094,
+        "sku": "4358482460"
+      },
+      {
+        "attributes": {
+          "frame color": "brown",
+          "frame material": "plastic",
+          "lens color": "brown",
+          "lens type": "polarized"
+        },
+        "price": 28198,
+        "sku": "9672174103"
+      }
+    ]
+  },
+  {
+    "credit": 31629,
+    "feature": "color",
+    "order_id": "#W4143549",
+    "original": "8170914468",
+    "product": "Patio Umbrella",
+    "product_id": "9743693396",
+    "status": "delivered",
+    "stock": [
+      {
+        "attributes": {
+          "color": "blue",
+          "material": "sunbrella",
+          "size": "6 ft",
+          "tilt mechanism": "auto tilt"
+        },
+        "price": 30263,
+        "sku": "2001307871"
+      },
+      {
+        "attributes": {
+          "color": "green",
+          "material": "sunbrella",
+          "size": "7 ft",
+          "tilt mechanism": "auto tilt"
+        },
+        "price": 32985,
+        "sku": "6243981804"
+      }
+    ]
+  },
+  {
+    "credit": 27498,
+    "feature": "resolution",
+    "order_id": "#W8309293",
+    "original": "5810561222",
+    "product": "Indoor Security Camera",
+    "product_id": "2985987096",
+    "status": "delivered",
+    "stock": [
+      {
+        "attributes": {
+          "connectivity": "Ethernet",
+          "field of view": "130 degrees",
+          "resolution": "4K"
+        },
+        "price": 30742,
+        "sku": "6901578702"
+      },
+      {
+        "attributes": {
+          "connectivity": "Ethernet",
+          "field of view": "130 degrees",
+          "resolution": "2K"
+        },
+        "price": 29131,
+        "sku": "8470360507"
+      }
+    ]
+  },
+  {
+    "credit": 9508,
+    "feature": "color",
+    "order_id": "#W6397299",
+    "original": "5206946487",
+    "product": "Garden Hose",
+    "product_id": "6679515468",
+    "status": "delivered",
+    "stock": [
+      {
+        "attributes": {
+          "color": "green",
+          "length": "25ft",
+          "material": "vinyl"
+        },
+        "price": 9735,
+        "sku": "3369928769"
+      },
+      {
+        "attributes": {
+          "color": "blue",
+          "length": "25ft",
+          "material": "vinyl"
+        },
+        "price": 9043,
+        "sku": "9829827210"
+      }
+    ]
+  },
+  {
+    "credit": 9438,
+    "feature": "color",
+    "order_id": "#W8660475",
+    "original": "2733768059",
+    "product": "Yoga Mat",
+    "product_id": "4635925001",
+    "status": "delivered",
+    "stock": [
+      {
+        "attributes": {
+          "color": "blue",
+          "material": "PVC",
+          "thickness": "4mm"
+        },
+        "price": 9253,
+        "sku": "5586947715"
+      },
+      {
+        "attributes": {
+          "color": "green",
+          "material": "PVC",
+          "thickness": "6mm"
+        },
+        "price": 10568,
+        "sku": "7510236436"
+      }
+    ]
+  },
+  {
+    "credit": 4509,
+    "feature": "color",
+    "order_id": "#W7016806",
+    "original": "5758737025",
+    "product": "Water Bottle",
+    "product_id": "8310926033",
+    "status": "delivered",
+    "stock": [
+      {
+        "attributes": {
+          "capacity": "500ml",
+          "color": "black",
+          "material": "stainless steel"
+        },
+        "price": 5279,
+        "sku": "3453331371"
+      },
+      {
+        "attributes": {
+          "capacity": "500ml",
+          "color": "green",
+          "material": "stainless steel"
+        },
+        "price": 4859,
+        "sku": "7533802601"
+      }
+    ]
+  },
+  {
+    "credit": 20804,
+    "feature": "color",
+    "order_id": "#W9941744",
+    "original": "5886093635",
+    "product": "Cycling Helmet",
+    "product_id": "7765186836",
+    "status": "delivered",
+    "stock": [
+      {
+        "attributes": {
+          "color": "red",
+          "size": "M",
+          "ventilation": "high"
+        },
+        "price": 19673,
+        "sku": "8573379326"
+      },
+      {
+        "attributes": {
+          "color": "blue",
+          "size": "M",
+          "ventilation": "high"
+        },
+        "price": 21988,
+        "sku": "9013366374"
+      }
+    ]
+  },
+  {
+    "credit": 9788,
+    "feature": "capacity",
+    "order_id": "#W9710999",
+    "original": "7605253559",
+    "product": "Tea Kettle",
+    "product_id": "9832717871",
+    "status": "delivered",
+    "stock": [
+      {
+        "attributes": {
+          "capacity": "1 liter",
+          "material": "glass",
+          "stovetop compatibility": "gas"
+        },
+        "price": 9825,
+        "sku": "3909406921"
+      },
+      {
+        "attributes": {
+          "capacity": "1.5 liters",
+          "material": "glass",
+          "stovetop compatibility": "gas"
+        },
+        "price": 10958,
+        "sku": "9647374798"
+      }
+    ]
+  },
+  {
+    "credit": 46149,
+    "feature": "color",
+    "order_id": "#W3338814",
+    "original": "7539442683",
+    "product": "Bookshelf",
+    "product_id": "8600330539",
+    "status": "delivered",
+    "stock": [
+      {
+        "attributes": {
+          "color": "black",
+          "height": "6 ft",
+          "material": "metal"
+        },
+        "price": 47348,
+        "sku": "3778705663"
+      },
+      {
+        "attributes": {
+          "color": "brown",
+          "height": "6 ft",
+          "material": "metal"
+        },
+        "price": 47177,
+        "sku": "6735339143"
+      }
+    ]
+  },
+  {
+    "credit": 37038,
+    "feature": "color",
+    "order_id": "#W7808613",
+    "original": "9811090008",
+    "product": "Smart Watch",
+    "product_id": "6945232052",
+    "status": "delivered",
+    "stock": [
+      {
+        "attributes": {
+          "band material": "leather",
+          "color": "black",
+          "display": "LCD"
+        },
+        "price": 38241,
+        "sku": "1007724142"
+      },
+      {
+        "attributes": {
+          "band material": "leather",
+          "color": "gold",
+          "display": "LCD"
+        },
+        "price": 38126,
+        "sku": "9408160950"
+      }
+    ]
+  },
+  {
+    "credit": 23249,
+    "feature": "color",
+    "order_id": "#W6893533",
+    "original": "1646531091",
+    "product": "Wireless Earbuds",
+    "product_id": "9924732112",
+    "status": "delivered",
+    "stock": [
+      {
+        "attributes": {
+          "battery life": "4 hours",
+          "color": "white",
+          "water resistance": "not resistant"
+        },
+        "price": 23714,
+        "sku": "2052249669"
+      },
+      {
+        "attributes": {
+          "battery life": "4 hours",
+          "color": "black",
+          "water resistance": "not resistant"
+        },
+        "price": 24334,
+        "sku": "4063058357"
+      }
+    ]
+  },
+  {
+    "credit": 47164,
+    "feature": "weight range",
+    "order_id": "#W6304490",
+    "original": "2194493783",
+    "product": "Dumbbell Set",
+    "product_id": "7233192239",
+    "status": "delivered",
+    "stock": [
+      {
+        "attributes": {
+          "material": "urethane",
+          "set type": "adjustable",
+          "weight range": "30-50 lbs"
+        },
+        "price": 48347,
+        "sku": "4422467033"
+      },
+      {
+        "attributes": {
+          "material": "urethane",
+          "set type": "adjustable",
+          "weight range": "55-75 lbs"
+        },
+        "price": 48366,
+        "sku": "6130713659"
+      }
+    ]
+  },
+  {
+    "credit": 245974,
+    "feature": "color",
+    "order_id": "#W2922379",
+    "original": "9844888101",
+    "product": "Laptop",
+    "product_id": "4760268021",
+    "status": "delivered",
+    "stock": [
+      {
+        "attributes": {
+          "color": "black",
+          "processor": "i7",
+          "ram": "32GB",
+          "screen size": "17-inch",
+          "storage": "1TB SSD"
+        },
+        "price": 250806,
+        "sku": "1684786391"
+      },
+      {
+        "attributes": {
+          "color": "space grey",
+          "processor": "i7",
+          "ram": "32GB",
+          "screen size": "15-inch",
+          "storage": "1TB SSD"
+        },
+        "price": 229237,
+        "sku": "6017636844"
+      }
+    ]
+  },
+  {
+    "credit": 25206,
+    "feature": "storage",
+    "order_id": "#W3239882",
+    "original": "9494281769",
+    "product": "E-Reader",
+    "product_id": "3801771308",
+    "status": "delivered",
+    "stock": [
+      {
+        "attributes": {
+          "connectivity": "Wi-Fi + Cellular",
+          "screen size": "7-inch",
+          "storage": "32GB"
+        },
+        "price": 24495,
+        "sku": "4273929280"
+      },
+      {
+        "attributes": {
+          "connectivity": "Wi-Fi + Cellular",
+          "screen size": "7-inch",
+          "storage": "8GB"
+        },
+        "price": 26758,
+        "sku": "5418781403"
+      }
+    ]
+  },
+  {
+    "credit": 24901,
+    "feature": "color",
+    "order_id": "#W8336711",
+    "original": "7747408585",
+    "product": "Smart Thermostat",
+    "product_id": "4896585277",
+    "status": "delivered",
+    "stock": [
+      {
+        "attributes": {
+          "color": "white",
+          "compatibility": "Apple HomeKit"
+        },
+        "price": 26068,
+        "sku": "3377900078"
+      },
+      {
+        "attributes": {
+          "color": "stainless steel",
+          "compatibility": "Apple HomeKit"
+        },
+        "price": 25598,
+        "sku": "9480266227"
+      }
+    ]
+  },
+  {
+    "credit": 19584,
+    "feature": "color",
+    "order_id": "#W5544629",
+    "original": "1583904702",
+    "product": "Electric Toothbrush",
+    "product_id": "7352963235",
+    "status": "delivered",
+    "stock": [
+      {
+        "attributes": {
+          "battery type": "AA batteries",
+          "color": "white",
+          "speed settings": "high"
+        },
+        "price": 18311,
+        "sku": "2645006275"
+      },
+      {
+        "attributes": {
+          "battery type": "AA batteries",
+          "color": "black",
+          "speed settings": "high"
+        },
+        "price": 20807,
+        "sku": "8798690242"
+      }
+    ]
+  },
+  {
+    "credit": 24359,
+    "feature": "color",
+    "order_id": "#W8185761",
+    "original": "4821837102",
+    "product": "Coffee Maker",
+    "product_id": "7996920482",
+    "status": "delivered",
+    "stock": [
+      {
+        "attributes": {
+          "capacity": "4 cups",
+          "color": "white",
+          "features": "auto shutoff",
+          "type": "drip"
+        },
+        "price": 22605,
+        "sku": "1349017811"
+      },
+      {
+        "attributes": {
+          "capacity": "4 cups",
+          "color": "stainless steel",
+          "features": "auto shutoff",
+          "type": "drip"
+        },
+        "price": 25694,
+        "sku": "3039787582"
+      }
+    ]
+  },
+  {
+    "credit": 52331,
+    "feature": "features",
+    "order_id": "#W3445693",
+    "original": "6341716129",
+    "product": "Air Purifier",
+    "product_id": "3821016478",
+    "status": "delivered",
+    "stock": [
+      {
+        "attributes": {
+          "features": "night mode",
+          "filter type": "HEPA",
+          "room size": "medium"
+        },
+        "price": 49265,
+        "sku": "1327854740"
+      },
+      {
+        "attributes": {
+          "features": "quiet operation",
+          "filter type": "HEPA",
+          "room size": "medium"
+        },
+        "price": 53597,
+        "sku": "3076708684"
+      }
+    ]
+  },
+  {
+    "credit": 36422,
+    "feature": "color",
+    "order_id": "#W2593291",
+    "original": "2231112417",
+    "product": "Headphones",
+    "product_id": "6992792935",
+    "status": "delivered",
+    "stock": [
+      {
+        "attributes": {
+          "color": "red",
+          "connectivity": "wireless",
+          "type": "on-ear"
+        },
+        "price": 37797,
+        "sku": "3104857380"
+      },
+      {
+        "attributes": {
+          "color": "white",
+          "connectivity": "wireless",
+          "type": "on-ear"
+        },
+        "price": 36887,
+        "sku": "9805150490"
+      }
+    ]
+  },
+  {
+    "credit": 98970,
+    "feature": "color",
+    "order_id": "#W9571698",
+    "original": "6065192424",
+    "product": "Tablet",
+    "product_id": "8024098596",
+    "status": "delivered",
+    "stock": [
+      {
+        "attributes": {
+          "color": "silver",
+          "screen size": "7-inch",
+          "storage": "32GB"
+        },
+        "price": 104293,
+        "sku": "4615543240"
+      },
+      {
+        "attributes": {
+          "color": "gold",
+          "screen size": "7-inch",
+          "storage": "32GB"
+        },
+        "price": 101868,
+        "sku": "6501071631"
+      }
+    ]
+  },
+  {
+    "credit": 14895,
+    "feature": "color",
+    "order_id": "#W6977171",
+    "original": "9635758562",
+    "product": "Running Shoes",
+    "product_id": "6938111410",
+    "status": "delivered",
+    "stock": [
+      {
+        "attributes": {
+          "color": "black",
+          "material": "synthetic",
+          "size": "9",
+          "sole": "rubber"
+        },
+        "price": 15533,
+        "sku": "4107812777"
+      },
+      {
+        "attributes": {
+          "color": "yellow",
+          "material": "synthetic",
+          "size": "9",
+          "sole": "rubber"
+        },
+        "price": 14705,
+        "sku": "9791469541"
+      }
+    ]
+  },
+  {
+    "credit": 2814,
+    "feature": "cover type",
+    "order_id": "#W5791505",
+    "original": "6574183535",
+    "product": "Notebook",
+    "product_id": "2892623495",
+    "status": "delivered",
+    "stock": [
+      {
+        "attributes": {
+          "cover type": "hard cover",
+          "size": "A4"
+        },
+        "price": 3229,
+        "sku": "1199058591"
+      },
+      {
+        "attributes": {
+          "cover type": "soft cover",
+          "size": "A4"
+        },
+        "price": 2928,
+        "sku": "7579176349"
+      }
+    ]
+  },
+  {
+    "credit": 4666,
+    "feature": "color",
+    "order_id": "#W6876713",
+    "original": "3234800602",
+    "product": "T-Shirt",
+    "product_id": "9523456873",
+    "status": "delivered",
+    "stock": [
+      {
+        "attributes": {
+          "color": "black",
+          "material": "cotton",
+          "size": "XXL",
+          "style": "crew neck"
+        },
+        "price": 5327,
+        "sku": "3799046073"
+      },
+      {
+        "attributes": {
+          "color": "red",
+          "material": "cotton",
+          "size": "XXL",
+          "style": "crew neck"
+        },
+        "price": 4685,
+        "sku": "9354168549"
+      }
+    ]
+  },
+  {
+    "credit": 14698,
+    "feature": "color",
+    "order_id": "#W8976713",
+    "original": "2323972008",
+    "product": "Electric Kettle",
+    "product_id": "1075968781",
+    "status": "delivered",
+    "stock": [
+      {
+        "attributes": {
+          "capacity": "1.5L",
+          "color": "white",
+          "material": "plastic"
+        },
+        "price": 14945,
+        "sku": "2698416822"
+      },
+      {
+        "attributes": {
+          "capacity": "1.5L",
+          "color": "silver",
+          "material": "plastic"
+        },
+        "price": 15890,
+        "sku": "9624127908"
+      }
+    ]
+  },
+  {
+    "credit": 24912,
+    "feature": "waterproof",
+    "order_id": "#W4824466",
+    "original": "8106223139",
+    "product": "Hiking Boots",
+    "product_id": "7363354090",
+    "status": "delivered",
+    "stock": [
+      {
+        "attributes": {
+          "material": "leather",
+          "size": "11",
+          "waterproof": "no"
+        },
+        "price": 24599,
+        "sku": "5676696062"
+      },
+      {
+        "attributes": {
+          "material": "leather",
+          "size": "11",
+          "waterproof": "yes"
+        },
+        "price": 25975,
+        "sku": "6159919747"
+      }
+    ]
+  },
+  {
+    "credit": 4539,
+    "feature": "pieces",
+    "order_id": "#W6701662",
+    "original": "9665100170",
+    "product": "Jigsaw Puzzle",
+    "product_id": "1808611083",
+    "status": "delivered",
+    "stock": [
+      {
+        "attributes": {
+          "difficulty level": "expert",
+          "pieces": "1000",
+          "theme": "animals"
+        },
+        "price": 5372,
+        "sku": "4572024853"
+      },
+      {
+        "attributes": {
+          "difficulty level": "expert",
+          "pieces": "500",
+          "theme": "animals"
+        },
+        "price": 5353,
+        "sku": "9237024510"
+      }
+    ]
+  },
+  {
+    "credit": 9825,
+    "feature": "color",
+    "order_id": "#W9552705",
+    "original": "1178356107",
+    "product": "Portable Charger",
+    "product_id": "6942297802",
+    "status": "delivered",
+    "stock": [
+      {
+        "attributes": {
+          "capacity": "20000mAh",
+          "color": "blue",
+          "output": "Wireless"
+        },
+        "price": 10927,
+        "sku": "4063401924"
+      },
+      {
+        "attributes": {
+          "capacity": "20000mAh",
+          "color": "black",
+          "output": "Wireless"
+        },
+        "price": 10207,
+        "sku": "8349903180"
+      }
+    ]
+  },
+  {
+    "credit": 207650,
+    "feature": "color",
+    "order_id": "#W3733909",
+    "original": "2143041831",
+    "product": "Bicycle",
+    "product_id": "9783735446",
+    "status": "delivered",
+    "stock": [
+      {
+        "attributes": {
+          "color": "blue",
+          "frame size": "medium",
+          "type": "road"
+        },
+        "price": 219504,
+        "sku": "3624655057"
+      },
+      {
+        "attributes": {
+          "color": "green",
+          "frame size": "medium",
+          "type": "road"
+        },
+        "price": 191721,
+        "sku": "7758198585"
+      }
+    ]
+  },
+  {
+    "credit": 14948,
+    "feature": "zipper",
+    "order_id": "#W6075915",
+    "original": "4728397765",
+    "product": "Fleece Jacket",
+    "product_id": "8560156827",
+    "status": "delivered",
+    "stock": [
+      {
+        "attributes": {
+          "color": "navy",
+          "size": "XL",
+          "zipper": "full"
+        },
+        "price": 15786,
+        "sku": "7528037711"
+      },
+      {
+        "attributes": {
+          "color": "navy",
+          "size": "XL",
+          "zipper": "half"
+        },
+        "price": 15761,
+        "sku": "8590708195"
+      }
+    ]
+  },
+  {
+    "credit": 103100,
+    "feature": "type",
+    "order_id": "#W1759614",
+    "original": "4404981319",
+    "product": "Grill",
+    "product_id": "6819683148",
+    "status": "delivered",
+    "stock": [
+      {
+        "attributes": {
+          "features": "side burner",
+          "size": "portable",
+          "type": "electric"
+        },
+        "price": 98147,
+        "sku": "3876764226"
+      },
+      {
+        "attributes": {
+          "features": "side burner",
+          "size": "portable",
+          "type": "gas"
+        },
+        "price": 104219,
+        "sku": "9724317332"
+      }
+    ]
+  },
+  {
+    "credit": 27338,
+    "feature": "color",
+    "order_id": "#W2286012",
+    "original": "6455132774",
+    "product": "Bluetooth Speaker",
+    "product_id": "4768869376",
+    "status": "delivered",
+    "stock": [
+      {
+        "attributes": {
+          "battery life": "20 hours",
+          "color": "red",
+          "water resistance": "no"
+        },
+        "price": 28581,
+        "sku": "1052700637"
+      },
+      {
+        "attributes": {
+          "battery life": "20 hours",
+          "color": "blue",
+          "water resistance": "no"
+        },
+        "price": 27189,
+        "sku": "2635605237"
+      }
+    ]
+  },
+  {
+    "credit": 49587,
+    "feature": "color",
+    "order_id": "#W4840405",
+    "original": "6301799585",
+    "product": "Luggage Set",
+    "product_id": "5426915165",
+    "status": "delivered",
+    "stock": [
+      {
+        "attributes": {
+          "color": "red",
+          "material": "softshell",
+          "piece count": "2-piece"
+        },
+        "price": 49929,
+        "sku": "7160999700"
+      },
+      {
+        "attributes": {
+          "color": "black",
+          "material": "softshell",
+          "piece count": "2-piece"
+        },
+        "price": 45228,
+        "sku": "8926329222"
+      }
+    ]
+  },
+  {
+    "credit": 25673,
+    "feature": "backlight",
+    "order_id": "#W6797115",
+    "original": "7658724607",
+    "product": "Mechanical Keyboard",
+    "product_id": "1656367028",
+    "status": "delivered",
+    "stock": [
+      {
+        "attributes": {
+          "backlight": "none",
+          "size": "80%",
+          "switch type": "linear"
+        },
+        "price": 26877,
+        "sku": "1421289881"
+      },
+      {
+        "attributes": {
+          "backlight": "RGB",
+          "size": "80%",
+          "switch type": "linear"
+        },
+        "price": 23015,
+        "sku": "8484921793"
+      }
+    ]
+  },
+  {
+    "credit": 290987,
+    "feature": "storage",
+    "order_id": "#W8161562",
+    "original": "7195021808",
+    "product": "Digital Camera",
+    "product_id": "8940227892",
+    "status": "delivered",
+    "stock": [
+      {
+        "attributes": {
+          "resolution": "30MP",
+          "storage": "SD card",
+          "zoom": "3x"
+        },
+        "price": 287561,
+        "sku": "1804581713"
+      },
+      {
+        "attributes": {
+          "resolution": "30MP",
+          "storage": "CF card",
+          "zoom": "3x"
+        },
+        "price": 292297,
+        "sku": "7255224608"
+      }
+    ]
+  },
+  {
+    "credit": 20603,
+    "feature": "color",
+    "order_id": "#W5455653",
+    "original": "8054888773",
+    "product": "Backpack",
+    "product_id": "2524789262",
+    "status": "delivered",
+    "stock": [
+      {
+        "attributes": {
+          "color": "black",
+          "compartment": "laptop",
+          "material": "polyester",
+          "size": "large"
+        },
+        "price": 20239,
+        "sku": "6906307980"
+      },
+      {
+        "attributes": {
+          "color": "navy",
+          "compartment": "laptop",
+          "material": "polyester",
+          "size": "large"
+        },
+        "price": 21943,
+        "sku": "8084436579"
+      }
+    ]
+  },
+  {
+    "credit": 15058,
+    "feature": "sensor type",
+    "order_id": "#W5285031",
+    "original": "8214883393",
+    "product": "Gaming Mouse",
+    "product_id": "5713490933",
+    "status": "delivered",
+    "stock": [
+      {
+        "attributes": {
+          "color": "black",
+          "connectivity": "wired",
+          "sensor type": "laser"
+        },
+        "price": 16215,
+        "sku": "2193628750"
+      },
+      {
+        "attributes": {
+          "color": "black",
+          "connectivity": "wired",
+          "sensor type": "optical"
+        },
+        "price": 13732,
+        "sku": "3330317167"
+      }
+    ]
+  },
+  {
+    "credit": 19155,
+    "feature": "color",
+    "order_id": "#W6798117",
+    "original": "6508153405",
+    "product": "Wall Clock",
+    "product_id": "2344688344",
+    "status": "delivered",
+    "stock": [
+      {
+        "attributes": {
+          "color": "wood",
+          "diameter": "10 inches",
+          "type": "analog"
+        },
+        "price": 19615,
+        "sku": "6534134392"
+      },
+      {
+        "attributes": {
+          "color": "black",
+          "diameter": "10 inches",
+          "type": "digital"
+        },
+        "price": 20376,
+        "sku": "8610532516"
+      }
+    ]
+  }
+]

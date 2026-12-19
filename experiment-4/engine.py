@@ -44,7 +44,7 @@ def large(key, compressed):
     return generate(key, compressed)
 
 
-def generate(key, compressed):
+def generate(key, compressed, workflow=None):
     import os
     import torch
     import transformers
@@ -54,7 +54,7 @@ def generate(key, compressed):
 
     start = time.monotonic()
     rows = json.loads(gzip.decompress(compressed))
-    context = max(row.get("context", 1536) for row in rows)
+    context = 8192 if workflow else max(row.get("context", 1536) for row in rows)
     model, rev = MODELS[key]
     path = snapshot_download(
         model,
@@ -77,36 +77,48 @@ def generate(key, compressed):
         disable_log_stats=True,
     )
     tok = llm.get_tokenizer()
-    params, prompts = [], []
-    for i, row in enumerate(rows):
-        prompt = tok.apply_chat_template(
-            row["messages"],
-            tools=row["tools"],
-            add_generation_prompt=True,
-            tokenize=False,
-            enable_thinking=row.get("thinking", False),
-        )
-        prompts.append(prompt)
-        params.append(
-            SamplingParams(
-                n=row["n"],
-                temperature=row["temp"],
-                top_p=row.get("top_p", 1.0),
-                top_k=row.get("top_k", -1),
-                max_tokens=row["limit"],
-                seed=row.get("seed", 47110 + i),
-                skip_special_tokens=False,
-            )
-        )
     ready = time.monotonic()
-    print("ready", key, len(prompts), round(ready - start), flush=True)
-    outputs = llm.generate(prompts, sampling_params=params, use_tqdm=False)
-    records = []
-    for i, (r, prompt, out) in enumerate(zip(rows, prompts, outputs, strict=True)):
-        assert len(out.outputs) == r["n"] and out.prompt == prompt
-        assert [o.index for o in out.outputs] == list(range(r["n"]))
-        answers = [[o.text, o.finish_reason, len(o.token_ids)] for o in out.outputs]
-        records.append([r["id"], len(out.prompt_token_ids), answers, prompt])
+
+    def run_batch(rows):
+        params, prompts = [], []
+        for i, row in enumerate(rows):
+            prompt = tok.apply_chat_template(
+                row["messages"],
+                tools=row["tools"],
+                add_generation_prompt=True,
+                tokenize=False,
+                enable_thinking=row.get("thinking", False),
+            )
+            prompts.append(prompt)
+            params.append(
+                SamplingParams(
+                    n=row["n"],
+                    temperature=row["temp"],
+                    top_p=row.get("top_p", 1.0),
+                    top_k=row.get("top_k", -1),
+                    max_tokens=row["limit"],
+                    seed=row.get("seed", 47110 + i),
+                    skip_special_tokens=False,
+                )
+            )
+        print("ready", key, len(prompts), round(time.monotonic() - start), flush=True)
+        outputs = llm.generate(prompts, sampling_params=params, use_tqdm=False)
+        records = []
+        for i, (r, prompt, out) in enumerate(zip(rows, prompts, outputs, strict=True)):
+            assert len(out.outputs) == r["n"] and out.prompt == prompt
+            assert [o.index for o in out.outputs] == list(range(r["n"]))
+            answers = [[o.text, o.finish_reason, len(o.token_ids)] for o in out.outputs]
+            records.append([r["id"], len(out.prompt_token_ids), answers, prompt])
+        print(
+            "batch complete",
+            key,
+            len(records),
+            round(time.monotonic() - start),
+            flush=True,
+        )
+        return records
+
+    records = workflow(rows, run_batch) if workflow else run_batch(rows)
     result = dict(
         model=model,
         revision=rev,
