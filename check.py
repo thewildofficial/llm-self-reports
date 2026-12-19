@@ -2,19 +2,40 @@
 import base64
 import gzip
 import hashlib
+import math
 from pathlib import Path
 import shutil
 import subprocess
 import sys
 import tempfile
 
-def run(folder, *args, expected=None):
+def same_line(actual, saved, *, correlations=False):
+    if actual == saved:
+        return True
+    # BLAS reduction order changes the last bit across CPU architectures.
+    prefix = 'corr baseline & shift '
+    if correlations and actual.startswith(prefix) and saved.startswith(prefix):
+        try:
+            return math.isclose(float(actual[len(prefix):]), float(saved[len(prefix):]),
+                                rel_tol=0, abs_tol=1e-14)
+        except ValueError:
+            return False
+    return False
+
+
+def run(folder, *args, expected=None, correlations=False):
     process = subprocess.run([sys.executable, *args], cwd=folder, text=True,
                              capture_output=True, check=False)
     if process.returncode:
         sys.exit(process.stderr or process.stdout)
-    if expected and process.stdout.splitlines() != (folder / expected).read_text().splitlines():
-        sys.exit(f"Output differs from {expected}. Check the package versions and the input files.")
+    if expected:
+        actual = process.stdout.splitlines()
+        saved = (folder / expected).read_text().splitlines()
+        if len(actual) != len(saved):
+            sys.exit(f"Output length differs from {expected}.")
+        for i, (a, b) in enumerate(zip(actual, saved), 1):
+            if not same_line(a, b, correlations=correlations):
+                sys.exit(f"{expected} line {i}: expected {b!r}, got {a!r}.")
     print(folder.name, *args, 'OK', flush=True)
 
 def verify(data, digest):
@@ -41,7 +62,7 @@ with tempfile.TemporaryDirectory() as temp:
     run(folder,'task.py')
     run(folder,'analyze.py','first.jsonl')
     run(folder,'validate_run.py',expected='results.txt')
-    run(folder,'diagnostic.py',expected='diagnostic.txt')
+    run(folder,'diagnostic.py',expected='diagnostic.txt',correlations=True)
     review = Path(__file__).resolve().parent / 'review'
     run(review, 'score.py', expected='results.txt')
     run(review, 'audit.py', expected='audit.txt')
