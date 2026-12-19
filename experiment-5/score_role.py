@@ -2,13 +2,16 @@
 
 import argparse
 import re
+import sys
 from collections import Counter
+from pathlib import Path
 
 import numpy as np
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "experiment-4"))
+from assignment import CASES, HERE, ROLES, SEEDS, jobs, setup
 from calls import clean, line, publish, text_id
 from measure import Summary, agreement, brier, fill, read, write_csv, write_json
-
-from assignment import CASES, HERE, ROLES, SEEDS, jobs, setup
 
 N = len(CASES)
 SHAPE = (N, 2, 2, 2, 2, 2, 2)  # label, order, name, mention, role, assigned hope
