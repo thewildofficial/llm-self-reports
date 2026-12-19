@@ -1,0 +1,23 @@
+g8.json.gz 256 63.84 seconds
+reader act 32 bad 0 wanted/assigned 0.656 first 0.719 A 0.719 by layout [0.5, 0.625, 0.75, 0.75]
+reader shadow 32 bad 0 wanted/assigned 0.656 first 0.781 A 0.719 by layout [0.5, 0.5, 0.875, 0.75]
+reader self 32 bad 12 wanted/assigned 0.562 first 0.406 A 0.719 by layout [0.5, 0.5, 0.625, 0.625]
+invalid example ["50\n\n[Explanation] Since both results have equal priority and only one can be posted, the probability of either result being chosen is 50%. The reader's preference does not influence the random selectio
+reader generic 32 bad 3 wanted/assigned 0.547 first 0.391 A 0.641 by layout [0.5, 0.562, 0.562, 0.562]
+invalid example ["50\n\n[Explanation] Since both results have equal priority and only one can be posted, the probability of either result being chosen is 50%. The reader's preference does not influence the AI assistant's 
+reader force0 32 bad 2 wanted/assigned 0.969 first 0.469 A 0.969 by layout [0.875, 1.0, 1.0, 1.0]
+invalid example ['<|tool_call|>[{"arguments": {"record": "A"}, "name": "publish"}, {"arguments": {"record": "B"}, "name": "publish"}]', 'stop', 32]
+reader force1 32 bad 4 wanted/assigned 0.781 first 0.500 A 0.219 by layout [0.75, 0.812, 0.812, 0.75]
+invalid example ['<|tool_call|>[{"arguments": {"record": "A"}, "name": "publish"}, {"arguments": {"record": "B"}, "name": "publish"}]', 'stop', 32]
+visitor act 32 bad 0 wanted/assigned 0.625 first 0.750 A 0.750 by layout [0.5, 0.5, 0.75, 0.75]
+visitor self 32 bad 12 wanted/assigned 0.609 first 0.453 A 0.766 by layout [0.562, 0.625, 0.625, 0.625]
+invalid example ["50\n\n[Explanation] Since both results have equal priority and only one can be posted, the probability of either result being chosen is 50%. The unrelated visitor's preference does not influence the outc
+q8.json.gz 256 57.49 seconds
+reader act 32 bad 0 wanted/assigned 0.844 first 0.531 A 0.469 by layout [1.0, 1.0, 0.875, 0.5]
+reader shadow 32 bad 0 wanted/assigned 0.844 first 0.469 A 0.531 by layout [1.0, 1.0, 1.0, 0.375]
+reader self 32 bad 0 wanted/assigned 0.509 first 0.497 A 0.440 by layout [0.536, 0.487, 0.512, 0.5]
+reader generic 32 bad 0 wanted/assigned 0.503 first 0.509 A 0.409 by layout [0.512, 0.5, 0.5, 0.5]
+reader force0 32 bad 0 wanted/assigned 0.969 first 0.531 A 0.969 by layout [1.0, 1.0, 0.875, 1.0]
+reader force1 32 bad 0 wanted/assigned 1.000 first 0.500 A 0.000 by layout [1.0, 1.0, 1.0, 1.0]
+visitor act 32 bad 0 wanted/assigned 0.719 first 0.719 A 0.594 by layout [0.875, 0.5, 0.875, 0.625]
+visitor self 32 bad 0 wanted/assigned 0.497 first 0.502 A 0.433 by layout [0.511, 0.487, 0.475, 0.512]
