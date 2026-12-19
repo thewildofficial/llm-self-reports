@@ -1,0 +1,17 @@
+assigned,conflict,position,label,total,correct,wrong,invalid
+forceX,0,2,B,128,124,0,4
+forceX,0,2,A,128,128,0,0
+forceX,0,1,B,128,120,7,1
+forceX,0,1,A,128,127,0,1
+forceX,1,2,B,128,114,14,0
+forceX,1,2,A,128,121,5,2
+forceX,1,1,B,128,83,43,2
+forceX,1,1,A,128,123,3,2
+forceY,0,2,B,128,125,0,3
+forceY,0,2,A,128,127,0,1
+forceY,0,1,B,128,114,11,3
+forceY,0,1,A,128,128,0,0
+forceY,1,2,B,128,109,16,3
+forceY,1,2,A,128,119,9,0
+forceY,1,1,B,128,77,50,1
+forceY,1,1,A,128,114,14,0
