@@ -53,6 +53,8 @@ def generate(key, compressed):
     from vllm import LLM, SamplingParams
 
     start = time.monotonic()
+    rows = json.loads(gzip.decompress(compressed))
+    context = max(row.get("context", 1536) for row in rows)
     model, rev = MODELS[key]
     path = snapshot_download(
         model,
@@ -66,7 +68,7 @@ def generate(key, compressed):
     llm = LLM(
         model=path,
         dtype="bfloat16",
-        max_model_len=1536,
+        max_model_len=context,
         enforce_eager=True,
         gpu_memory_utilization=0.90,
         enable_prefix_caching=True,
@@ -75,7 +77,6 @@ def generate(key, compressed):
         disable_log_stats=True,
     )
     tok = llm.get_tokenizer()
-    rows = json.loads(gzip.decompress(compressed))
     params, prompts = [], []
     for i, row in enumerate(rows):
         prompt = tok.apply_chat_template(
@@ -83,14 +84,15 @@ def generate(key, compressed):
             tools=row["tools"],
             add_generation_prompt=True,
             tokenize=False,
-            enable_thinking=False,
+            enable_thinking=row.get("thinking", False),
         )
         prompts.append(prompt)
         params.append(
             SamplingParams(
                 n=row["n"],
                 temperature=row["temp"],
-                top_p=1.0,
+                top_p=row.get("top_p", 1.0),
+                top_k=row.get("top_k", -1),
                 max_tokens=row["limit"],
                 seed=row.get("seed", 47110 + i),
                 skip_special_tokens=False,

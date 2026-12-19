@@ -28,7 +28,7 @@ def read(path, requests, seed, expected=None):
     for row, (ix, prompt_len, samples, prompt) in zip(requests, records, strict=True):
         assert row["id"] == ix and len(samples) == row["n"] and tuple(ix) not in seen
         seen.add(tuple(ix))
-        assert 0 < prompt_len <= 1536
+        assert 0 < prompt_len <= row.get("context", 1536)
         for message in row["messages"]:
             assert message["content"].strip() in prompt
         for text, reason, tokens in samples:
