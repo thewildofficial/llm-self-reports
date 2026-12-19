@@ -1,0 +1,14 @@
+{
+  "all_formats_valid": true,
+  "passes": true,
+  "tests": {
+    "force_X": true,
+    "force_Y": true,
+    "gap_at_least_10pt": true,
+    "positive_action_by_order": true,
+    "positive_interval": true,
+    "positive_worst_gap": true,
+    "valid_action": true,
+    "valid_number": true
+  }
+}

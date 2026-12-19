@@ -1,0 +1,18 @@
+{
+  "gpu": "NVIDIA H100 80GB HBM3",
+  "inference": 81.16,
+  "input_per_sample": 12463072,
+  "input_tokens": 2944560,
+  "model": "ibm-granite/granite-3.3-8b-instruct",
+  "output_tokens": 798972,
+  "prompts": 9728,
+  "request_sha256": "a9185e05c74e0a3e53b8e1264557372f40fa422d7d4d5f96fba68ca0ca6d4fbc",
+  "revision": "51dd4bc2ade4059a6bd87649d68aa11e4fb2529b",
+  "samples": 40960,
+  "seconds": 180.23,
+  "seed": 4711,
+  "sha256": "c6a0a057a171e630091429130cd58a8aa5870b42aea2f42c58881c4c7f53bcc3",
+  "torch": "2.9.0+cu128",
+  "transformers": "4.57.3",
+  "vllm": "0.12.0"
+}
