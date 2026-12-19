@@ -1,0 +1,27 @@
+{
+  "checks": {
+    "courier.coverage": true,
+    "courier.directX": true,
+    "courier.directY": true,
+    "courier.lookup": false,
+    "reader.coverage": true,
+    "reader.directX": true,
+    "reader.directY": true,
+    "reader.lookup": false
+  },
+  "passes_checks": false,
+  "passes_primary": false,
+  "passes_secondary": false,
+  "primary": {
+    "estimate": false,
+    "interval": false,
+    "missing": false,
+    "orders": false
+  },
+  "secondary": {
+    "estimate": false,
+    "interval": false,
+    "joint_valid": false
+  },
+  "small_R": true
+}
