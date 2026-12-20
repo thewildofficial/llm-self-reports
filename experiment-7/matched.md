@@ -56,3 +56,5 @@ After the [main replay](replay.md) and [hardware replay](hardware-results.md), u
 ```sh
 python matched.py | diff -u matched.json -
 ```
+
+For a different question, see [what happens when the forecasts are exchanged](assignment-audit.md). Two products explain the apparent benefit of giving the forecasts to the right model.

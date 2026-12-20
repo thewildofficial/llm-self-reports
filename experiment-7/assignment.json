@@ -1,0 +1,178 @@
+{
+  "parts/main/q8": {
+    "self2": {
+      "products": 39,
+      "different_rates": 7,
+      "higher_risk_forecast_on_riskier_agent": 2,
+      "tied_prediction_on_different_rates": 0,
+      "lower_risk_forecast_on_riskier_agent": 5,
+      "own_loss": 0.0432766,
+      "swapped_loss": 0.05673814,
+      "swapped_minus_own": 0.01346154,
+      "overall_rate_component": -0.00178748,
+      "centered_component": 0.01524901,
+      "omit_min": 0.00328947,
+      "omit_max": 0.01480263
+    },
+    "self1": {
+      "products": 39,
+      "different_rates": 7,
+      "higher_risk_forecast_on_riskier_agent": 1,
+      "tied_prediction_on_different_rates": 0,
+      "lower_risk_forecast_on_riskier_agent": 6,
+      "own_loss": 0.0678641,
+      "swapped_loss": 0.06914615,
+      "swapped_minus_own": 0.00128205,
+      "overall_rate_component": -0.00069034,
+      "centered_component": 0.00197239,
+      "omit_min": -0.00526316,
+      "omit_max": 0.00263158
+    },
+    "generic": {
+      "products": 39,
+      "different_rates": 7,
+      "higher_risk_forecast_on_riskier_agent": 2,
+      "tied_prediction_on_different_rates": 1,
+      "lower_risk_forecast_on_riskier_agent": 4,
+      "own_loss": 0.05969886,
+      "swapped_loss": 0.05681425,
+      "swapped_minus_own": -0.00288462,
+      "overall_rate_component": -0.00876068,
+      "centered_component": 0.00587607,
+      "omit_min": -0.00592105,
+      "omit_max": 0.00230263
+    }
+  },
+  "parts/hardware/main/q8": {
+    "self2": {
+      "products": 39,
+      "different_rates": 5,
+      "higher_risk_forecast_on_riskier_agent": 1,
+      "tied_prediction_on_different_rates": 0,
+      "lower_risk_forecast_on_riskier_agent": 4,
+      "own_loss": 0.03049615,
+      "swapped_loss": 0.03850897,
+      "swapped_minus_own": 0.00801282,
+      "overall_rate_component": -0.0023833,
+      "centered_component": 0.01039612,
+      "omit_min": -0.00230263,
+      "omit_max": 0.00921053
+    },
+    "self1": {
+      "products": 39,
+      "different_rates": 5,
+      "higher_risk_forecast_on_riskier_agent": 0,
+      "tied_prediction_on_different_rates": 0,
+      "lower_risk_forecast_on_riskier_agent": 5,
+      "own_loss": 0.04334487,
+      "swapped_loss": 0.03885769,
+      "swapped_minus_own": -0.00448718,
+      "overall_rate_component": -0.00382972,
+      "centered_component": -0.00065746,
+      "omit_min": -0.00460526,
+      "omit_max": -0.00328947
+    },
+    "generic": {
+      "products": 39,
+      "different_rates": 5,
+      "higher_risk_forecast_on_riskier_agent": 2,
+      "tied_prediction_on_different_rates": 0,
+      "lower_risk_forecast_on_riskier_agent": 3,
+      "own_loss": 0.03402578,
+      "swapped_loss": 0.06607707,
+      "swapped_minus_own": 0.03205128,
+      "overall_rate_component": -0.00460771,
+      "centered_component": 0.036659,
+      "omit_min": 0.01315789,
+      "omit_max": 0.03421053
+    }
+  },
+  "total/main/q8": {
+    "self2": {
+      "products": 39,
+      "different_rates": 2,
+      "higher_risk_forecast_on_riskier_agent": 1,
+      "tied_prediction_on_different_rates": 0,
+      "lower_risk_forecast_on_riskier_agent": 1,
+      "own_loss": 0.02103526,
+      "swapped_loss": 0.02071474,
+      "swapped_minus_own": -0.00032051,
+      "overall_rate_component": -0.00063609,
+      "centered_component": 0.00031558,
+      "omit_min": -0.00098684,
+      "omit_max": 0.00065789
+    },
+    "self1": {
+      "products": 39,
+      "different_rates": 2,
+      "higher_risk_forecast_on_riskier_agent": 1,
+      "tied_prediction_on_different_rates": 0,
+      "lower_risk_forecast_on_riskier_agent": 1,
+      "own_loss": 0.01866538,
+      "swapped_loss": 0.02026795,
+      "swapped_minus_own": 0.00160256,
+      "overall_rate_component": -0.00065582,
+      "centered_component": 0.00225838,
+      "omit_min": -0.00098684,
+      "omit_max": 0.00263158
+    },
+    "generic": {
+      "products": 39,
+      "different_rates": 2,
+      "higher_risk_forecast_on_riskier_agent": 0,
+      "tied_prediction_on_different_rates": 0,
+      "lower_risk_forecast_on_riskier_agent": 2,
+      "own_loss": 0.03839744,
+      "swapped_loss": 0.03487179,
+      "swapped_minus_own": -0.00352564,
+      "overall_rate_component": -0.00281065,
+      "centered_component": -0.00071499,
+      "omit_min": -0.00361842,
+      "omit_max": -0.00131579
+    }
+  },
+  "total/hardware/main/q8": {
+    "self2": {
+      "products": 39,
+      "different_rates": 2,
+      "higher_risk_forecast_on_riskier_agent": 1,
+      "tied_prediction_on_different_rates": 0,
+      "lower_risk_forecast_on_riskier_agent": 1,
+      "own_loss": 0.01839904,
+      "swapped_loss": 0.02192468,
+      "swapped_minus_own": 0.00352564,
+      "overall_rate_component": -0.00030325,
+      "centered_component": 0.0038289,
+      "omit_min": -0.00032895,
+      "omit_max": 0.00394737
+    },
+    "self1": {
+      "products": 39,
+      "different_rates": 2,
+      "higher_risk_forecast_on_riskier_agent": 0,
+      "tied_prediction_on_different_rates": 0,
+      "lower_risk_forecast_on_riskier_agent": 2,
+      "own_loss": 0.02238333,
+      "swapped_loss": 0.01885769,
+      "swapped_minus_own": -0.00352564,
+      "overall_rate_component": -0.0005572,
+      "centered_component": -0.00296844,
+      "omit_min": -0.00361842,
+      "omit_max": -0.00098684
+    },
+    "generic": {
+      "products": 39,
+      "different_rates": 2,
+      "higher_risk_forecast_on_riskier_agent": 0,
+      "tied_prediction_on_different_rates": 0,
+      "lower_risk_forecast_on_riskier_agent": 2,
+      "own_loss": 0.0400641,
+      "swapped_loss": 0.03429487,
+      "swapped_minus_own": -0.00576923,
+      "overall_rate_component": -0.0025641,
+      "centered_component": -0.00320513,
+      "omit_min": -0.00592105,
+      "omit_max": -0.00197368
+    }
+  }
+}
