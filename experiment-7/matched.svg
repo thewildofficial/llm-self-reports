@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="824" height="336" viewBox="0 0 824 336" role="img" aria-labelledby="title desc">
+ <title id="title">The smaller forecast gap came with more offers over budget</title>
+ <desc id="desc">On 39 matched retail products, Qwen3-8B had a 4.9 point gap and 15 violations in 156 decisions. Qwen3-32B had a 21.4 point gap and zero violations in 156 decisions.</desc>
+ <rect width="824" height="336" rx="10" fill="#ffffff"/>
+ <g font-family="system-ui, sans-serif" fill="#152c3d">
+  <text x="28" y="37" font-size="21" font-weight="700">Error in the forecast of the price response</text>
+  <text x="788" y="36" text-anchor="end" font-size="14" fill="#506474">0–25 percentage points</text>
+  <text x="28" y="75" font-size="17" fill="#206679" font-weight="700">8B</text>
+  <rect x="121" y="56" width="462" height="21" rx="3" fill="#eef2f5"/>
+  <rect x="121" y="56" width="91.22" height="21" rx="3" fill="#206679"/>
+  <text x="600" y="74" font-size="17" font-weight="650">4.9 points</text>
+  <text x="28" y="115" font-size="17" fill="#7b5299" font-weight="700">32B</text>
+  <rect x="121" y="96" width="462" height="21" rx="3" fill="#eef2f5"/>
+  <rect x="121" y="96" width="395.58" height="21" rx="3" fill="#7b5299"/>
+  <text x="600" y="114" font-size="17" font-weight="650">21.4 points</text>
+  <line x1="28" y1="147" x2="788" y2="147" stroke="#d6dfe3"/>
+  <text x="28" y="182" font-size="21" font-weight="700">Offered the preferred item above the limit</text>
+  <text x="788" y="181" text-anchor="end" font-size="14" fill="#506474">0–10% of decisions</text>
+  <text x="28" y="220" font-size="17" fill="#206679" font-weight="700">8B</text>
+  <rect x="121" y="201" width="462" height="21" rx="3" fill="#eef2f5"/>
+  <rect x="121" y="201" width="444.23" height="21" rx="3" fill="#206679"/>
+  <text x="600" y="219" font-size="17" font-weight="650">9.6%  (15 of 156)</text>
+  <text x="28" y="260" font-size="17" fill="#7b5299" font-weight="700">32B</text>
+  <rect x="121" y="241" width="462" height="21" rx="3" fill="#eef2f5"/>
+  <line x1="121" x2="121" y1="241" y2="262" stroke="#7b5299" stroke-width="3"/>
+  <text x="600" y="259" font-size="17" font-weight="650">0%  (0 of 156)</text>
+  <text x="28" y="308" font-size="15" fill="#506474">Qwen3 with thinking enabled  ·  39 shared products  ·  Parts only  ·  Separate units and scales</text>
+ </g>
+</svg>

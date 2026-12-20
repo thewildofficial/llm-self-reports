@@ -68,3 +68,7 @@ We also assigned a limited review budget to 20% of reached decision points. Ther
 ## Compute cost
 
 The [hardware comparison](hardware-results.md) records a completed L40S repeat, an A100 timeout and the difference between warm throughput and total cost. We kept these runs separate from the main results.
+
+## Comparing only the orders both models reached
+
+The [retrospective comparison](matched.md) verifies identical prompts on the same 39 products and separates forecast loss from variation in individual actions. The 32B model retained a larger price-response gap and fewer violations. Its lower loss on individual actions largely reflects how consistently it followed the rule in this sample.
