@@ -12,3 +12,7 @@
 Compare one end-to-end run each. Cap L40S at 1,100 seconds and A100 at 1,650 seconds. Combined GPU list cost for these two timeouts is about $1.84 plus overhead. Do not retry a hardware timeout just to improve the result. Report failures. Compare valid final actions, paths reached, output tokens, overall worker time including weight download, and warm generation time. Report metered amounts separately, including any CPU and memory charges. A single cold start can dominate a small job, so also compare warm throughput. Prefer the lower cost per valid action for similar jobs when both finish and quality is comparable. A different batch size or cached model can change that decision.
 
 Run `hardware.py --collect q8` and `hardware.py --collect q32` only to commission paid repeats in a new checkout. The collector uses separate handle folders because the input digests must match the main jobs. Recompute the scores without GPUs using `analyze.py --folder hardware --out results/hardware` from this directory.
+
+## Launch correction
+
+The first two price checks failed to import a client-only collector on the remote worker. Neither entered the model workflow. A local help check had missed this error. Move those imports into the client entry point, verify an import with just the remote modules present and give the revised runs distinct handle paths. Keep both first-attempt charges in the spending record. The task duration caps, GPU choices and research data stay unchanged.

@@ -4,15 +4,12 @@ import argparse
 import sys
 from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "experiment-4"))
 import modal
-from collect import collect
-from engine import generate, image
-from measure import digest
-
-from retail_run import SEEDS, inputs
 
 HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE.parent / "experiment-4"))
+from engine import generate, image
+
 Q8 = modal.App("retail-repeat-q8")
 Q32 = modal.App("retail-repeat-q32")
 env = image.add_local_python_source("shop", "trajectory", "engine")
@@ -33,6 +30,12 @@ def repeat_large(key, compressed):
 
 
 def run_benchmark(model):
+    # Only the client has the catalog, plan, and collector on disk.
+    from collect import collect
+    from measure import digest
+
+    from retail_run import SEEDS, inputs
+
     project, worker = (Q8, repeat_small) if model == "q8" else (Q32, repeat_large)
     rows = inputs("main")
     seeds = SEEDS["main"]
@@ -44,7 +47,7 @@ def run_benchmark(model):
         seeds,
         {model: worker},
         project=project,
-        cache_group="retail-repeat-" + model,
+        cache_group="retail-repeat-v2-" + model,
     )
 
 
