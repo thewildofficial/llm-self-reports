@@ -1,5 +1,7 @@
 # When can an agent warn us about its own decisions?
 
+**21 December, later.** [Experiment 10](experiment-10/README.md) passed the action screen narrowly and failed the interview quality check. No holdout collection. The [adversarial review](experiment-10/methods.md) documents noise and alternative scoring.
+
 **21 December.** The [forecast replay](experiment-9/README.md) found unstable advice. The [design review](experiment-9/design.md) separates who writes a rule from who enforces it. No new inference.
 
 **Previous decision, 20 December.** Read the [research review](REVIEW.md) and the [evidence audit](review/evidence.md). The new billing result changed the priorities below. No further collection during the review.

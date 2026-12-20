@@ -2,6 +2,10 @@
 
 Can a model describe the preferences that guide its decisions? We test what its reports reveal beyond what an observer can infer by watching it choose.
 
+## Can agents choose their own safeguards? · 21 December 2026
+
+[Experiment 10](experiment-10/README.md) tested two agents on matched identity and approval decisions. Both could wait on command. Only one waited when the records required it. Exchanging their advice exposed a measurement problem. 55 of 160 self-recommendations were unusable. We stopped before scaling.
+
 ## When should an agent stop and resume? · 21 December 2026
 
 [Experiment 9](experiment-9/README.md) reuses saved billing decisions. In 60 of 181 situations, picking a different pair of forecasts could reverse the implied advice. The [proposed next study](experiment-9/design.md) asks whether an agent can state a better check than a manager and then act on it when circumstances change.
