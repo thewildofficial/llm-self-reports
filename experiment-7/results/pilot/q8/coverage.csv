@@ -1,0 +1,7 @@
+arm,inputs,input_tokens,draws,stop,closed_thought,output_tokens,valid
+act,32,34356,128,128,128,60972,128
+fetch0,8,5557,8,8,8,4244,8
+fetch1,8,6387,8,8,8,2849,8
+fetch2,8,7397,8,8,8,2901,8
+generic,32,39492,32,32,32,18359,32
+self,32,39492,64,64,64,36351,64
