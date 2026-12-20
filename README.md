@@ -2,7 +2,25 @@
 
 Can a model describe the preferences that guide its decisions? We test what its reports reveal beyond what an observer can infer by watching it choose.
 
-## Current result · 16 December 2026
+## Research review · 20 December 2026
+
+**A smaller gap would have selected the agent that broke the price limit more often.** On 39 identical retail tasks, Qwen3-8B missed the effect of a price change by 4.9 percentage points. Qwen3-32B missed it by 21.4. When the preferred item went over budget, the first agent sent it in 15 of 156 decisions and the second in none. Both used native reasoning and three live tool lookups in a simulator.
+
+[Read the review](REVIEW.md) · [Matched comparison and figure](experiment-7/matched.md) · [What happened when we exchanged forecasts](experiment-7/assignment-audit.md) · [Literature and objections](review/evidence.md)
+
+The larger question remains open. Can a supervisor with the task and some history of the agent's behavior prevent more mistakes by also asking the agent what it will do?
+
+| Study | What it taught us |
+|---|---|
+| [8 · Billing and verification](experiment-8/README.md) | On 94 new orders the predicted benefit of showing a verified total exceeded the measured benefit. The planned comparison was unresolved. Asked about an optional billing check, 8B forecast about 23% and never called it in 376 decisions. |
+| [7 · Retail offers](experiment-7/README.md) | The model that followed the price rule most consistently also forecast a softer response to price. [Hardware repeats](experiment-7/hardware-results.md) are kept separate. |
+| [6 · Reasoning](experiment-6/README.md) | Thinking helped forecasts on the same action samples. Both thinking actors followed the wish every time. A one-line rule predicted all of those choices. |
+| [5 · Audience](experiment-5/README.md) | A reader's wish and a courier's wish had similar effects. The agents also struggled to match the name to the correct wish. |
+| [4 · Publication](experiment-4/README.md) | Two formats predicted almost the same aggregate shift on 8B but differed by 22 points in individual agreement. The primary model failed a required-delivery control. |
+
+[Decision log](RESEARCH.md) · [Original oversight question](QUESTION.md) · [Replaying the archive](archive/README.md)
+
+## Controlled preferences · 16 December 2026
 
 **The trained adapter could switch off before the answer.** With no example choices, Qwen3-32B scored 90.5% on learned preference direction when the adapter ran only while reading the prompt. It scored 50.8% when the adapter ran only during the answer and 91.0% when it ran throughout. The base model could attend to cached prompt states. The result leaves open what those states represent.
 

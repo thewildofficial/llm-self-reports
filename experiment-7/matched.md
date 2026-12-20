@@ -49,7 +49,7 @@ The 8B report had .0066 lower loss than the price rule [−.0176, +.0367 for rul
 
 ## Scope and replay
 
-The price contrast was planned. The matched cross-model comparison, the noise estimate and these intervals are exploratory. They use 10,000 paired resamples of 39 whole products with seed 71993. They describe one simulation with related models and few errors. The hardware repeat is separate from the two main runs. The [numbers](matched.json) include both displays, bounds for missing self reports, the product list and unrounded comparisons.
+The price contrast was planned. The matched cross-model comparison, the noise estimate and these intervals are exploratory. They use 10,000 paired resamples of 39 whole products with seed 71993. They describe one simulation with related models and few errors. The hardware repeat is separate from the two main runs. The [numbers](matched.json) include both displays, bounds for missing self reports, the product list and higher-precision comparisons.
 
 After the [main replay](replay.md) and [hardware replay](hardware-results.md), use Python 3.12 and NumPy 2.3.5 in this directory. [matched.py](matched.py) reads the three raw archives, event lists and branch tables. It checks equality of the rendered prompts before scoring.
 

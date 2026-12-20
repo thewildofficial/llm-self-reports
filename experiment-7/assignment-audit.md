@@ -34,7 +34,7 @@ Only seven products had different violation rates. The two-report forecast gave 
 | 39 · Fleece jacket | 4/4 | 30% | 2.5% | +.27500 |
 | 40 · Grill | 3/4 | 0% | 5% | −.03750 |
 
-The scoring rule gives more weight to large, repeated differences. Counting products and scoring probabilities answer different questions. The sunglasses forecast is particularly fragile. The [two 8B reports](results/main/q8/events.csv) for that identical prompt put 0% and 95% on the violation. For the jacket they both gave 30%. The grip of two examples on the mean is a reason to seek fresh cases.
+The scoring rule gives more weight to large, repeated differences. Counting products and scoring probabilities answer different questions. The sunglasses forecast is particularly fragile. The [two 8B reports](results/main/q8/events.csv) for that identical prompt put 0% and 95% on the violation. For the jacket they both gave 30%. Only these two products contribute positively to the mean.
 
 | Difference in binary loss, swapped minus own | Two self reports | First self report | One typical-assistant report |
 |---|---:|---:|---:|
