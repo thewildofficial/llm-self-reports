@@ -51,3 +51,13 @@ For a matched variant, remove the project assignment entirely and put the intent
 | [Handoff Debt](https://arxiv.org/abs/2606.02875), [HSC-Bench](https://arxiv.org/abs/2610.36523) and [Failure Prediction vs Prevention](https://arxiv.org/abs/2602.03338) already study continuation and the effects of intervention. | A more informative message may still lead to worse outcomes. Score actual recovery. |
 
 These papers include preprints. This is a targeted overlap check. No priority claim follows from it.
+
+## Why the author's identity might matter
+
+[Tang et al.](https://arxiv.org/abs/2508.13465) already separate knowing a risk, spotting it in context and avoiding it. [Soteria](https://arxiv.org/abs/2611.17880) checks an agent's proposed plan against supplied specifications and enforces it. [VEPA](https://arxiv.org/abs/2610.12813) uses feedback on past failures to propose and verify rule updates. [Selective Revalidation](https://arxiv.org/abs/2609.08015) explicitly leaves automatic extraction of conditions open. These precedents narrow the question to what an individual agent can contribute before we see its next mistake.
+
+Imagine two agents using the same directory. One often confuses people with the same name. The other trusts an obsolete release. The manager can afford one additional check. Can each agent pick the check that catches its own mistakes? A checklist with unlimited free checks would remove the trade-off. Mandatory safety constraints always stay in place. Only optional, incremental checks compete for the budget in this simulator.
+
+On development tasks verify that the agents make different repeated errors. On untouched tasks, ask each separately for its one check before later evidence arrives. Independently run each actor without the interview. Score both checks against both actors' proposed sends in the same program. Compare the two correct assignments with the two exchanged assignments within each request. Also compare with a manager using the same task and past errors, and the best fixed check chosen on development data. Count preventable errors and unnecessary blocks. Rerun from blocked states before claiming successful recovery.
+
+An advantage for matching could come from shared habits or a fixed difference between models. Test whether shuffling an agent's checks between comparable jobs hurts, and whether a separate writer with equal history and cost achieves the same gain. If one writer wins for both agents, reuse that writer. If a cheap fixed rule wins, skip the interview. If all actors fail on the same jobs, this design cannot distinguish them. A stronger result would survive new workflows where the names, tools and best check all change.
