@@ -10,10 +10,12 @@ import modal
 from engine import app, infer, large, packed, seeded
 
 
-def collect(rows, models, folder, seeds, workers=None):
+def collect(
+    rows, models, folder, seeds, workers=None, *, project=app, cache_group="handles"
+):
     folder = Path(folder)
     folder.mkdir(exist_ok=True, parents=True)
-    cache = Path(__file__).resolve().parents[1] / "runs" / "handles"
+    cache = Path(__file__).resolve().parents[1] / "runs" / cache_group
     cache.mkdir(exist_ok=True, parents=True)
     requests = {}
     for key in models:
@@ -61,7 +63,7 @@ def collect(rows, models, folder, seeds, workers=None):
                 workers[key] if workers else (large if key == "q32" else infer)
             )
     if pending:
-        with modal.enable_output(), app.run(detach=True):
+        with modal.enable_output(), project.run(detach=True):
             for key, worker in pending.items():
                 digest, _, file, binary = requests[key]
                 handle = worker.spawn(key, binary)
