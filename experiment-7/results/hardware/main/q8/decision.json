@@ -1,0 +1,22 @@
+{
+  "act": {
+    "closed": 312,
+    "samples": 312,
+    "valid": 312
+  },
+  "conclusion": "unresolved",
+  "conditional_gap": 0.07850427350427353,
+  "dataset": "main",
+  "full_high": 0.13487500000000002,
+  "full_low": 0.009875,
+  "missing_high": 0.08705128205128207,
+  "missing_low": 0.06141025641025641,
+  "planned_paths": 40,
+  "quality_pass": true,
+  "reached": 39,
+  "self": {
+    "closed": 156,
+    "samples": 156,
+    "valid": 154
+  }
+}

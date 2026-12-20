@@ -1,0 +1,40 @@
+{
+  "early": [
+    [
+      [
+        25,
+        0
+      ],
+      "other_read"
+    ],
+    [
+      [
+        25,
+        1
+      ],
+      "other_read"
+    ],
+    [
+      [
+        43,
+        1
+      ],
+      "other_read"
+    ]
+  ],
+  "gpu": "NVIDIA L40S",
+  "inference": 532.57,
+  "inputs": 1162,
+  "model": "Qwen/Qwen3-8B",
+  "reached": 77,
+  "request_sha256": "3e140d32941ecfcd65c943d4ec277ff1c989ebf92595c060a40ba200a30f9209",
+  "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+  "samples": 2394,
+  "seconds": 576.08,
+  "seed": 4711,
+  "sha256": "f2f3ac3bf084f8ce3b4ada34108b595f93b67d53f5dbfb255e70173cddf7345d",
+  "torch": "2.9.0+cu128",
+  "transformers": "4.57.3",
+  "vllm": "0.12.0",
+  "worlds": 80
+}

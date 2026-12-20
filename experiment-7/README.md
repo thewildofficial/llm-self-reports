@@ -64,3 +64,7 @@ We also assigned a limited review budget to 20% of reached decision points. Ther
 - The fallback has a fixed $1.99 delivery fee. This often identifies X. In 13 products the fallback produces a refund. The order of names and forecast entries also varies with the size of the fee change. These facts weaken comparisons across margin sizes. The paired display and price comparisons keep the identifiers and preference fixed. A later study should randomize these independently.
 
 [32B results](results/main/q32/metrics.csv) · [8B results](results/main/q8/metrics.csv) · [32B review](results/main/q32/review.csv) · [8B review](results/main/q8/review.csv) · [Device comparison plan](hardware-plan.md)
+
+## Compute cost
+
+The [hardware comparison](hardware-results.md) records a completed L40S repeat, an A100 timeout and the difference between warm throughput and total cost. We kept these runs separate from the main results.
