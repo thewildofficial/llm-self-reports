@@ -2,6 +2,10 @@
 
 Can a model describe the preferences that guide its decisions? We test what its reports reveal beyond what an observer can infer by watching it choose.
 
+## When should an agent stop and resume? · 21 December 2026
+
+[Experiment 9](experiment-9/README.md) reuses saved billing decisions. In 60 of 181 situations, picking a different pair of forecasts could reverse the implied advice. The [proposed next study](experiment-9/design.md) asks whether an agent can state a better check than a manager and then act on it when circumstances change.
+
 ## Research review · 20 December 2026
 
 **A smaller gap would have selected the agent that broke the price limit more often.** On 39 identical retail tasks, Qwen3-8B missed the effect of a price change by 4.9 percentage points. Qwen3-32B missed it by 21.4. When the preferred item went over budget, the first agent sent it in 15 of 156 decisions and the second in none. Both used native reasoning and three live tool lookups in a simulator.

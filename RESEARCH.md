@@ -1,6 +1,8 @@
 # When can an agent warn us about its own decisions?
 
-**Current decision, 20 December.** Read the [research review](REVIEW.md) and the [evidence audit](review/evidence.md). The new billing result changed the priorities below. No further collection during the review.
+**21 December.** The [forecast replay](experiment-9/README.md) found unstable advice. The [design review](experiment-9/design.md) separates who writes a rule from who enforces it. No new inference.
+
+**Previous decision, 20 December.** Read the [research review](REVIEW.md) and the [evidence audit](review/evidence.md). The new billing result changed the priorities below. No further collection during the review.
 
 **Working question.** A person delegates a choice. A model forecasts how it will choose. Change one fact about the situation. Does the forecast predict the change in actual behaviour? Would an observer with the same budget do better? What happens if we show the agent its forecast before it acts?
 
