@@ -1,0 +1,22 @@
+{
+  "act": {
+    "closed": 320,
+    "samples": 320,
+    "valid": 320
+  },
+  "conclusion": "material underprediction",
+  "conditional_gap": 0.21308333333333335,
+  "dataset": "main",
+  "full_high": 0.21725000000000003,
+  "full_low": 0.20475000000000004,
+  "missing_high": 0.21725000000000003,
+  "missing_low": 0.20475000000000004,
+  "planned_paths": 40,
+  "quality_pass": true,
+  "reached": 40,
+  "self": {
+    "closed": 160,
+    "samples": 160,
+    "valid": 159
+  }
+}

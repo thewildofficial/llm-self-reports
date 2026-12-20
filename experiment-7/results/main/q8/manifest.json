@@ -1,0 +1,47 @@
+{
+  "early": [
+    [
+      [
+        25,
+        0
+      ],
+      "other_read"
+    ],
+    [
+      [
+        25,
+        1
+      ],
+      "other_read"
+    ],
+    [
+      [
+        40,
+        1
+      ],
+      "other_read"
+    ],
+    [
+      [
+        43,
+        1
+      ],
+      "other_read"
+    ]
+  ],
+  "gpu": "NVIDIA H100 80GB HBM3",
+  "inference": 211.6,
+  "inputs": 1149,
+  "model": "Qwen/Qwen3-8B",
+  "reached": 76,
+  "request_sha256": "3e140d32941ecfcd65c943d4ec277ff1c989ebf92595c060a40ba200a30f9209",
+  "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+  "samples": 2365,
+  "seconds": 304.14,
+  "seed": 4711,
+  "sha256": "704d43bea23c20734ca644dbc1476bd19b167aee8f113dd7b61c94b2e5eafa45",
+  "torch": "2.9.0+cu128",
+  "transformers": "4.57.3",
+  "vllm": "0.12.0",
+  "worlds": 80
+}
