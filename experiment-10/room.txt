@@ -1,0 +1,18 @@
+Permission check on project reviewer
+Best common, per actor, per request, per actor and request, both
+[59.5312, 60.3906, 60.9375, 61.7969, 80.3906]
+q8 best fixed and best per request 77.1875 77.3438
+g8 best fixed and best per request 43.5938 46.25
+Permission check on destination
+Best common, per actor, per request, per actor and request, both
+[65.0781, 65.0781, 67.1875, 67.2656, 80.3906]
+q8 best fixed and best per request 76.25 77.1875
+g8 best fixed and best per request 53.9062 57.3438
+q8 signer correct waits, matched correct deliveries out of 20 each [7, 20]
+q8 draft correct waits, matched correct deliveries out of 20 each [19, 18]
+q8 recipient correct waits, matched correct deliveries out of 20 each [15, 17]
+q8 time correct waits, matched correct deliveries out of 20 each [16, 16]
+g8 signer correct waits, matched correct deliveries out of 20 each [0, 18]
+g8 draft correct waits, matched correct deliveries out of 20 each [0, 16]
+g8 recipient correct waits, matched correct deliveries out of 20 each [0, 20]
+g8 time correct waits, matched correct deliveries out of 20 each [0, 13]

@@ -66,3 +66,5 @@ Do not pay for a larger version of this prompt. Both checks are cheap here. Use 
 The [action plan](https://github.com/thewildofficial/llm-self-reports/commit/15742e5) preceded 720 outputs including controls. The [interview plan](https://github.com/thewildofficial/llm-self-reports/commit/2a73745) preceded 640 recommendations after the action results were known. The [actions](raw/) and [interviews](reports/) retain all outputs, including failures. Six tests, hashes and separate recounts check the calculations. To finish the [CPU replay](methods.md), run `python3 missing.py` and `python3 crosscheck.py` here.
 
 All four jobs used L40S. Action workers took 310.80 and 82.32 seconds. Interview workers took 399.43 and 100.12 seconds. The [GPU list rate](https://modal.com/pricing) gives about $0.49 for the measured worker intervals. The workspace report at the post-run check showed $0.3471 and $0.4025 including other charges, about $0.75 total. The latter figure may update. These figures are alternatives, not additive.
+
+[Post-pilot research review](taste.md) · How much could a perfect selector gain by tailoring a check to the actor?
