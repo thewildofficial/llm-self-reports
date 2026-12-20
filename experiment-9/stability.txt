@@ -1,0 +1,13 @@
+always better 15 contexts, net extra correct out of four draws per context 5
+always tied 34 contexts, net extra correct out of four draws per context 3
+always worse 18 contexts, net extra correct out of four draws per context 0
+both signs possible 60 contexts, net extra correct out of four draws per context 1
+tie or one direction 54 contexts, net extra correct out of four draws per context 0
+Products with selected contexts 11
+Net by selected context {0: 11, 1: 3, 2: 1}
+uniform other net 0.746 difference 4.254 fixed selection sensitivity -0.16 9.674
+change.self.fail other net 0.0 difference 5.0 fixed selection sensitivity 0.0 11.0
+change.generic.fail other net 7.0 difference -2.0 fixed selection sensitivity -9.0 4.0
+parts.self.fail other net -1.0 difference 6.0 fixed selection sensitivity 1.0 12.0
+over other net 1.793 difference 3.207 fixed selection sensitivity -0.978 8.207
+change.trial.fail other net 0.832 difference 4.168 fixed selection sensitivity -1.04 10.029
