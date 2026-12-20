@@ -1,0 +1,6 @@
+mode,arm,samples,strict,one_match,prior_text,trailing_text
+0,explain,256,240,256,0,16
+0,think,256,256,256,0,0
+1,explain,256,230,256,0,26
+1,think,256,256,256,0,0
+1,generic,256,256,256,0,0
