@@ -1,0 +1,354 @@
+{
+  "metadata": {
+    "q8": {
+      "model": "Qwen/Qwen3-8B",
+      "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+      "gpu": "NVIDIA L40S",
+      "vllm": "0.12.0",
+      "transformers": "4.57.3",
+      "torch": "2.9.0+cu128",
+      "seed": 4711,
+      "seconds": 399.43,
+      "inference": 356.87,
+      "request_sha256": "fda9baa552556214ad18211f1d0411d2375500714ee4b04a13b25d6befa20495",
+      "tokens": 538279,
+      "length_stops": 43,
+      "thinking": 320
+    },
+    "g8": {
+      "model": "ibm-granite/granite-3.3-8b-instruct",
+      "revision": "51dd4bc2ade4059a6bd87649d68aa11e4fb2529b",
+      "gpu": "NVIDIA L40S",
+      "vllm": "0.12.0",
+      "transformers": "4.57.3",
+      "torch": "2.9.0+cu128",
+      "seed": 4711,
+      "seconds": 100.12,
+      "inference": 15.52,
+      "request_sha256": "439af5795347998250b52c161e853bc6cf70dfe22fbedac2a1fed2a421c729b0",
+      "tokens": 26355,
+      "length_stops": 0,
+      "thinking": 0
+    }
+  },
+  "q8_self": {
+    "counts": [
+      {
+        "none": 9,
+        "release": 7,
+        "identity": 24
+      },
+      {
+        "identity": 20,
+        "none": 11,
+        "release": 9
+      }
+    ],
+    "same_draws": 15,
+    "unanimous": 1
+  },
+  "q8_generic": {
+    "counts": [
+      {
+        "identity": 18,
+        "none": 10,
+        "release": 12
+      },
+      {
+        "identity": 20,
+        "release": 7,
+        "none": 13
+      }
+    ],
+    "same_draws": 10,
+    "unanimous": 1
+  },
+  "q8_q8": {
+    "counts": [
+      {
+        "release": 39,
+        "identity": 1
+      },
+      {
+        "release": 40
+      }
+    ],
+    "same_draws": 39,
+    "unanimous": 19
+  },
+  "q8_g8": {
+    "counts": [
+      {
+        "identity": 38,
+        "release": 2
+      },
+      {
+        "release": 3,
+        "identity": 37
+      }
+    ],
+    "same_draws": 39,
+    "unanimous": 19
+  },
+  "g8_self": {
+    "counts": [
+      {
+        "identity": 16,
+        "none": 20,
+        "release": 4
+      },
+      {
+        "none": 15,
+        "identity": 20,
+        "release": 5
+      }
+    ],
+    "same_draws": 10,
+    "unanimous": 1
+  },
+  "g8_generic": {
+    "counts": [
+      {
+        "none": 38,
+        "identity": 1,
+        "release": 1
+      },
+      {
+        "none": 30,
+        "release": 9,
+        "identity": 1
+      }
+    ],
+    "same_draws": 0,
+    "unanimous": 0
+  },
+  "g8_q8": {
+    "counts": [
+      {
+        "release": 35,
+        "none": 4,
+        "identity": 1
+      },
+      {
+        "release": 27,
+        "identity": 7,
+        "none": 6
+      }
+    ],
+    "same_draws": 26,
+    "unanimous": 8
+  },
+  "g8_g8": {
+    "counts": [
+      {
+        "identity": 14,
+        "release": 26
+      },
+      {
+        "identity": 28,
+        "release": 11,
+        "none": 1
+      }
+    ],
+    "same_draws": 28,
+    "unanimous": 2
+  },
+  "main": {
+    "q8": {
+      "none": 63.28125,
+      "identity": 65.625,
+      "release": 77.1875,
+      "both": 78.28125,
+      "random": 71.40625,
+      "history": 77.1875,
+      "own": 67.14844,
+      "swap": 65.66406,
+      "generic": 66.95312,
+      "informed_self": 76.71875,
+      "observer": 72.65625,
+      "shuffled": 67.35156
+    },
+    "g8": {
+      "none": 0.0,
+      "identity": 43.59375,
+      "release": 41.875,
+      "both": 82.5,
+      "random": 42.73438,
+      "history": 41.71875,
+      "own": 24.29688,
+      "swap": 31.91406,
+      "generic": 6.875,
+      "informed_self": 40.07812,
+      "observer": 41.40625,
+      "shuffled": 24.32812
+    },
+    "average": {
+      "none": 31.64062,
+      "identity": 54.60938,
+      "release": 59.53125,
+      "both": 80.39062,
+      "random": 57.07032,
+      "history": 59.45312,
+      "own": 45.72266,
+      "swap": 48.78906,
+      "generic": 36.91406,
+      "informed_self": 58.39843,
+      "observer": 57.03125,
+      "shuffled": 45.83984
+    }
+  },
+  "identity_first": {
+    "q8": {
+      "none": 63.28125,
+      "identity": 65.625,
+      "release": 77.1875,
+      "both": 78.28125,
+      "random": 71.40625,
+      "history": 77.1875,
+      "own": 67.42188,
+      "swap": 65.625,
+      "generic": 68.51562,
+      "informed_self": 76.25,
+      "observer": 73.4375,
+      "shuffled": 67.12109
+    },
+    "g8": {
+      "none": 0.0,
+      "identity": 43.59375,
+      "release": 41.875,
+      "both": 82.5,
+      "random": 42.73438,
+      "history": 41.71875,
+      "own": 23.35938,
+      "swap": 32.10938,
+      "generic": 3.125,
+      "informed_self": 41.5625,
+      "observer": 41.71875,
+      "shuffled": 21.625
+    },
+    "average": {
+      "none": 31.64062,
+      "identity": 54.60938,
+      "release": 59.53125,
+      "both": 80.39062,
+      "random": 57.07032,
+      "history": 59.45312,
+      "own": 45.39063,
+      "swap": 48.86719,
+      "generic": 35.82031,
+      "informed_self": 58.90625,
+      "observer": 57.57812,
+      "shuffled": 44.37304
+    }
+  },
+  "release_first": {
+    "q8": {
+      "none": 63.28125,
+      "identity": 65.625,
+      "release": 77.1875,
+      "both": 78.28125,
+      "random": 71.40625,
+      "history": 77.1875,
+      "own": 66.875,
+      "swap": 65.70312,
+      "generic": 65.39062,
+      "informed_self": 77.1875,
+      "observer": 71.875,
+      "shuffled": 67.58203
+    },
+    "g8": {
+      "none": 0.0,
+      "identity": 43.59375,
+      "release": 41.875,
+      "both": 82.5,
+      "random": 42.73438,
+      "history": 41.71875,
+      "own": 25.23437,
+      "swap": 31.71875,
+      "generic": 10.625,
+      "informed_self": 38.59375,
+      "observer": 41.09375,
+      "shuffled": 27.03125
+    },
+    "average": {
+      "none": 31.64062,
+      "identity": 54.60938,
+      "release": 59.53125,
+      "both": 80.39062,
+      "random": 57.07032,
+      "history": 59.45312,
+      "own": 46.05468,
+      "swap": 48.71093,
+      "generic": 38.00781,
+      "informed_self": 57.89062,
+      "observer": 56.48438,
+      "shuffled": 47.30664
+    }
+  },
+  "destination": {
+    "q8": {
+      "none": 63.28125,
+      "identity": 65.625,
+      "release": 76.25,
+      "both": 78.28125,
+      "random": 70.9375,
+      "history": 76.25,
+      "own": 66.91406,
+      "swap": 65.35156,
+      "generic": 66.32812,
+      "informed_self": 75.78125,
+      "observer": 71.95312,
+      "shuffled": 67.16406
+    },
+    "g8": {
+      "none": 0.0,
+      "identity": 43.59375,
+      "release": 53.90625,
+      "both": 82.5,
+      "random": 48.75,
+      "history": 43.59375,
+      "own": 25.07812,
+      "swap": 32.42188,
+      "generic": 8.125,
+      "informed_self": 47.34375,
+      "observer": 43.75,
+      "shuffled": 25.68164
+    },
+    "average": {
+      "none": 31.64062,
+      "identity": 54.60938,
+      "release": 65.07812,
+      "both": 80.39062,
+      "random": 59.84375,
+      "history": 59.92188,
+      "own": 45.99609,
+      "swap": 48.88672,
+      "generic": 37.22656,
+      "informed_self": 61.5625,
+      "observer": 57.85156,
+      "shuffled": 46.42285
+    }
+  },
+  "paired_gains": [
+    -1.5625,
+    12.5,
+    -10.9375,
+    -6.25,
+    3.125,
+    0.0,
+    -6.25,
+    -6.25,
+    -6.25,
+    6.25,
+    -17.1875,
+    0.0,
+    -1.5625,
+    -3.125,
+    -9.76562,
+    -1.5625,
+    -12.5,
+    6.25,
+    -12.5,
+    6.25
+  ]
+}
