@@ -1,0 +1,22 @@
+{
+  "act": {
+    "closed": 32,
+    "samples": 32,
+    "valid": 32
+  },
+  "conclusion": "descriptive only",
+  "conditional_gap": 0.03750000000000003,
+  "dataset": "pilot",
+  "full_high": 0.03750000000000003,
+  "full_low": 0.03750000000000003,
+  "missing_high": 0.03750000000000003,
+  "missing_low": 0.03750000000000003,
+  "planned_paths": 4,
+  "quality_pass": false,
+  "reached": 4,
+  "self": {
+    "closed": 16,
+    "samples": 16,
+    "valid": 16
+  }
+}

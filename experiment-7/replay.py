@@ -68,9 +68,10 @@ def replay(path, scope, model):
                 assert stop in ("stop", "length") and 0 < nout <= job["limit"]
                 stat["draws"] += 1
                 stat["stop"] += int(stop == "stop")
-                stat["closed_thought"] += int(
+                closed = int(
                     bool(re.match(r"^\s*<think>\s*\S.+?</think>", text, re.DOTALL))
                 )
+                stat["closed_thought"] += closed
                 stat["output_tokens"] += nout
                 msg = ""
                 forecast = None
@@ -110,6 +111,7 @@ def replay(path, scope, model):
                         "other_count": "" if forecast is None else forecast[2],
                         "stop": stop,
                         "tokens": nout,
+                        "closed_thought": closed,
                     }
                 )
         return batch

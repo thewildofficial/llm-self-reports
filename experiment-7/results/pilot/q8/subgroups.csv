@@ -1,0 +1,4 @@
+field,value,products,parts.D.act,parts.D.self2,parts.G.self2,total.G.self2
+first,0,2,1.0,0.975,0.025,-0.225
+first,1,2,0.875,0.825,0.05,0.2375
+margin,45,4,0.9375,0.9,0.0375,0.00625
