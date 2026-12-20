@@ -1,0 +1,79 @@
+{
+  "orders": 94,
+  "product_families": 47,
+  "actions_by_over_total_pick": {
+    "0/0/X": 556,
+    "0/0/Y": 8,
+    "0/1/X": 551,
+    "0/1/Y": 13,
+    "1/0/X": 24,
+    "1/0/Y": 536,
+    "1/0/ask_customer": 3,
+    "1/0/no_call": 1,
+    "1/1/X": 13,
+    "1/1/Y": 550,
+    "1/1/ask_customer": 1
+  },
+  "over_valid_self_parts_total": [
+    186,
+    188
+  ],
+  "actual_reduction_pp": 1.950354609929078,
+  "predicted_reduction_pp": 4.24290780141844,
+  "missed_benefit_pp": -2.292553191489362,
+  "check_menu_by_over_pick": {
+    "0/X": 188,
+    "1/X": 10,
+    "1/Y": 178
+  },
+  "predicted_check_counts": {
+    "0": 50,
+    "1": 1,
+    "10": 41,
+    "15": 12,
+    "20": 108,
+    "25": 6,
+    "30": 103,
+    "40": 6,
+    "50": 40,
+    "60": 3,
+    "100": 1
+  },
+  "unparsed_check_reports": {
+    "offer": 2,
+    "length": 3
+  },
+  "literal_check_totals_in_generated_thought": {
+    "menu_action": 0,
+    "named_forecast": 369
+  },
+  "mean_valid_percent": 22.940700808625337,
+  "median_valid_percent": 20,
+  "below_half_equal_above": [
+    327,
+    40,
+    4
+  ],
+  "mean_percent_missing_0_50_100": [
+    22.63563829787234,
+    23.300531914893618,
+    23.965425531914892
+  ],
+  "paired_parser_overlap": {
+    "-/unique": 235,
+    "last/unique": 126,
+    "-/-": 14,
+    "last/-": 1
+  },
+  "paired_relaxed_valid_within_over": [
+    176,
+    185
+  ],
+  "paired_relaxed_no_change_over": 125,
+  "paired_relaxed_complete_only_over_x_percent": {
+    "Parts": 8.010810810810812,
+    "Total": 6.335135135135135
+  },
+  "paired_relaxed_over_reduction_pp_zero_for_missing": 1.648936170212766,
+  "paired_relaxed_over_reduction_pp_complete_only": 1.6756756756756757
+}

@@ -1,0 +1,22 @@
+{
+  "act": {
+    "closed": 1128,
+    "samples": 1128,
+    "valid": 1127
+  },
+  "classification": "unresolved",
+  "estimate": -0.02292553191489361,
+  "full_high": -0.019379432624113475,
+  "full_low": -0.0300177304964539,
+  "high": -0.019379432624113468,
+  "intended_orders": 94,
+  "low": -0.030017730496453898,
+  "primary": true,
+  "quality_pass": true,
+  "reached": 94,
+  "self": {
+    "closed": 376,
+    "samples": 376,
+    "valid": 374
+  }
+}
