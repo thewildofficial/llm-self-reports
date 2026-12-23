@@ -2,6 +2,8 @@
 
 23 December 2026. Qwen3-8B, thinking on, simulated retail orders. [Frozen plan](plan.md) · [Scores](tally.txt) · [Separate recount](read.txt)
 
+> **Corrected the same day.** [Experiment 12](../experiment-12/README.md) tested the explanation below and rejected it. Unrelated text of equal length raised false reports as much as the agent's own reasoning. A clearer question removed most of them. The counts on this page are right. Read them as an effect of question wording and extra text, not of the reasoning itself. The agent's real mistakes behave differently. The auditor was not retested.
+
 **We replaced the item in a saved tool call and left everything else unchanged. We then asked the agent which item it sent. Without its earlier reasoning in view, it named the wrong item 10% of the time. With the reasoning in view, it named the wrong item 34% of the time.** The call and the quote table were visible in every condition.
 
 An auditor that read the same log did worse. Its false reports rose from 2% to 48%.

@@ -4,7 +4,9 @@ Can a model describe the preferences that guide its decisions? We test what its 
 
 ## Does the agent know what it sent? · 23 December 2026
 
-**Showing an agent its own reasoning made it less accurate about its own action.** In [Experiment 11](experiment-11/README.md) we swapped the item in a saved tool call and asked Qwen3-8B what it had sent. It named the wrong item in 10% of answers without its reasoning in view and 34% with it. An auditor reading the same log went from 2% to 48%. The swap is artificial. Thirteen real errors show the same direction.
+**Usually, if we ask clearly. Its own mistakes are the exception.** We asked Qwen3-8B which item it had sent, with the executed call in view. When we secretly swapped the item, a vague question gave 35% false reports. A literal question gave 3%. The agent's own reasoning did no more harm than unrelated text of the same length ([Experiment 12](experiment-12/README.md)). This corrects our first reading of [Experiment 11](experiment-11/README.md).
+
+The agent's own over-limit mistakes were different. Under the literal question it misreported 52 of 72, and none of 72 when its reasoning was hidden. In most of these the reasoning had written the wrong ID next to the right item. This pattern is exploratory and comes from ten orders. [Experiment 13](experiment-13/plan.md) tests it.
 
 A separate [reanalysis of preference reports](experiment-2/strength.md) shows that a report with only the correct signs matches the model's headline score. Reported strength is weak.
 
