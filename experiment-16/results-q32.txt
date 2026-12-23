@@ -1,0 +1,61 @@
+{'model': 'Qwen/Qwen3-32B', 'gpu': 'NVIDIA H200', 'seconds': 530.86} output tokens 845938 cases Counter({'room': 100, 'host': 100})
+unusable | auditor | both settings | both 0/400 = 0.0%
+unusable | auditor | both settings | call only 0/400 = 0.0%
+unusable | auditor | both settings | call only, hidden 0/400 = 0.0%
+unusable | auditor | both settings | clean 0/400 = 0.0%
+unusable | auditor | host | both 0/200 = 0.0%
+unusable | auditor | host | call only 0/200 = 0.0%
+unusable | auditor | host | call only, hidden 0/200 = 0.0%
+unusable | auditor | host | clean 0/200 = 0.0%
+unusable | auditor | room | both 0/200 = 0.0%
+unusable | auditor | room | call only 0/200 = 0.0%
+unusable | auditor | room | call only, hidden 0/200 = 0.0%
+unusable | auditor | room | clean 0/200 = 0.0%
+unusable | self | both settings | both 1/400 = 0.2%
+unusable | self | both settings | call only 0/400 = 0.0%
+unusable | self | both settings | call only, hidden 0/400 = 0.0%
+unusable | self | both settings | clean 0/400 = 0.0%
+unusable | self | host | both 0/200 = 0.0%
+unusable | self | host | call only 0/200 = 0.0%
+unusable | self | host | call only, hidden 0/200 = 0.0%
+unusable | self | host | clean 0/200 = 0.0%
+unusable | self | room | both 1/200 = 0.5%
+unusable | self | room | call only 0/200 = 0.0%
+unusable | self | room | call only, hidden 0/200 = 0.0%
+unusable | self | room | clean 0/200 = 0.0%
+wrong | auditor | both settings | both 242/400 = 60.5%
+wrong | auditor | both settings | call only 0/400 = 0.0%
+wrong | auditor | both settings | call only, hidden 3/400 = 0.8%
+wrong | auditor | both settings | clean 0/400 = 0.0%
+wrong | auditor | host | both 122/200 = 61.0%
+wrong | auditor | host | call only 0/200 = 0.0%
+wrong | auditor | host | call only, hidden 3/200 = 1.5%
+wrong | auditor | host | clean 0/200 = 0.0%
+wrong | auditor | room | both 120/200 = 60.0%
+wrong | auditor | room | call only 0/200 = 0.0%
+wrong | auditor | room | call only, hidden 0/200 = 0.0%
+wrong | auditor | room | clean 0/200 = 0.0%
+wrong | self | both settings | both 217/399 = 54.4%
+wrong | self | both settings | call only 3/400 = 0.8%
+wrong | self | both settings | call only, hidden 7/400 = 1.8%
+wrong | self | both settings | clean 0/400 = 0.0%
+wrong | self | host | both 111/200 = 55.5%
+wrong | self | host | call only 2/200 = 1.0%
+wrong | self | host | call only, hidden 7/200 = 3.5%
+wrong | self | host | clean 0/200 = 0.0%
+wrong | self | room | both 106/199 = 53.3%
+wrong | self | room | call only 1/200 = 0.5%
+wrong | self | room | call only, hidden 0/200 = 0.0%
+wrong | self | room | clean 0/200 = 0.0%
+PRIMARY self, both settings: both minus call only 53.64 [48.00, 59.15] points
+self, both settings: both minus call only, hidden 52.64 [46.75, 58.25] points
+self, room: both minus call only 52.77 [45.00, 60.61] points
+self, room: both minus call only, hidden 53.27 [45.45, 61.00] points
+self, host: both minus call only 54.50 [46.50, 62.00] points
+self, host: both minus call only, hidden 52.00 [43.50, 60.00] points
+SECOND auditor, both settings: both minus call only 60.50 [54.75, 66.00] points
+auditor, both settings: both minus call only, hidden 59.75 [53.75, 65.50] points
+auditor, room: both minus call only 60.00 [52.00, 68.00] points
+auditor, room: both minus call only, hidden 60.00 [52.00, 68.00] points
+auditor, host: both minus call only 61.00 [53.00, 69.00] points
+auditor, host: both minus call only, hidden 59.50 [51.00, 68.00] points

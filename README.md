@@ -12,7 +12,7 @@ The agent's own over-limit mistakes were different. Under the literal question i
 
 **[Experiment 15](experiment-15/README.md) asked which honest mistakes the reasoning hides from an auditor.** On fresh, unedited mistakes, both predictions held for 8B and 32B auditors. When the agent had written a wrong ID, showing its reasoning raised misses from 0% to 29% (8B) and from 0% to 12% (32B). It did not hide wrong arithmetic. The auditors were told to check the record themselves. A saved-data check suggests one remedy: use at least one audit that has not seen the reasoning.
 
-**[Experiment 16](experiment-16/README.md) left the shop.** We planted the same error in a room booking and a server task. The 8B auditor missed 74% of wrong calls when the reasoning shared the error and 1.5% when it did not. Natural mistakes were rare in these tasks.
+**[Experiment 16](experiment-16/README.md) left the shop.** We planted the same error in a room booking and a server task. When the reasoning shared the error, auditors missed 74% (8B) and 61% (32B) of wrong calls. When it did not, they missed 1.5% and 0%. Natural mistakes were rare in these tasks.
 
 A separate [reanalysis of preference reports](experiment-2/strength.md) shows that a report with only the correct signs matches the model's headline score. Reported strength is weak.
 

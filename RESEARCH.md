@@ -6,7 +6,7 @@
 
 **23 December, night.** The [Experiment 14](experiment-14/README.md) pilot asked an auditor to catch 41 real mistakes. The planned difference is unresolved, 13.04 points [−3.45, 33.33]. After scoring, a split appeared: the auditor redid wrong arithmetic and accepted wrong quote IDs. [Experiment 15](experiment-15/plan.md) tested this on 221 unused orders. Both predictions held for both auditors. Over-limit sends, shown minus unrelated text: +10.24 points [2.53, 20.34] for 8B and +3.92 [1.23, 8.47] for 32B. The pilot had overstated the size.
 
-Outside the shop, natural mistakes were too rare to audit (2 in 480 decisions). [Experiment 16](experiment-16/README.md) planted the error in two office tasks instead. Both predictions held in both tasks for 8B. One validity rule failed in a cell that the planned tests do not use. The 32B run is in progress.
+Outside the shop, natural mistakes were too rare to audit (2 in 480 decisions). [Experiment 16](experiment-16/README.md) planted the error in two office tasks instead. Both predictions held in both tasks for 8B and 32B. One validity rule failed in an 8B cell that the planned tests do not use. This lead now needs explanation and a full reading of the closest papers more than another run.
 
 [Two audits](review/blame_and_hedging.md) of saved reasoning found that forecast error in Experiment 7 is mostly caution in the number, and that blaming the user is probably a chat format effect.
 
