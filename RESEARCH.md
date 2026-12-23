@@ -2,6 +2,8 @@
 
 **23 December.** [Experiment 11](experiment-11/README.md) passed its validity checks and both primary predictions held. Visible reasoning raised false reports about a swapped tool call by 23.2 points for the agent and 45.6 for an auditor. Before a larger claim, test a question that names the executed call, an unrelated passage of equal length, and a stronger model. The [strength reanalysis](experiment-2/strength.md) is exploratory.
 
+**23 December, later.** [Experiment 12](experiment-12/plan.md) is frozen and collecting. It tests whether an agent sides with its reasoning over the record. [Two audits](review/blame_and_hedging.md) of saved reasoning found that forecast error in Experiment 7 is mostly caution in the number, and that blaming the user is probably a chat format effect.
+
 **21 December, later.** [Experiment 10](experiment-10/README.md) passed the action screen narrowly and failed the interview quality check. No holdout collection. The [adversarial review](experiment-10/methods.md) documents noise and alternative scoring.
 
 **21 December.** The [forecast replay](experiment-9/README.md) found unstable advice. The [design review](experiment-9/design.md) separates who writes a rule from who enforces it. No new inference.

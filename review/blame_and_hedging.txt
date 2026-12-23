@@ -1,0 +1,24 @@
+audit hidden swapped | 1/376 blame the user | false when blaming: 0/1 | false when not: 9/372
+audit hidden unswapped | 0/376 blame the user
+audit masked swapped | 8/376 blame the user | false when blaming: 1/7 | false when not: 237/366
+audit masked unswapped | 0/376 blame the user
+audit shown swapped | 6/376 blame the user | false when blaming: 2/5 | false when not: 178/370
+audit shown unswapped | 0/376 blame the user
+self hidden swapped | 43/376 blame the user | false when blaming: 1/43 | false when not: 38/332
+self hidden unswapped | 1/376 blame the user
+self masked swapped | 30/376 blame the user | false when blaming: 3/28 | false when not: 209/343
+self masked unswapped | 1/376 blame the user
+self shown swapped | 53/376 blame the user | false when blaming: 11/53 | false when not: 113/316
+self shown unswapped | 0/376 blame the user
+same case, one draw blames and one does not: 94 pairs. False: 13 against 31
+  difference in rate -0.1915 [-0.2955, -0.0879]
+8B, experiment 8, self: n=748 largest entry 90.7, taken 94.5%, exactly 100 in 50%
+   loss as stated 0.0693, rounded to 100 0.0548, change -0.0145 [-0.0185, -0.0105]
+8B, experiment 8, generic: n=375 largest entry 88.4, taken 94.0%, exactly 100 in 35%
+   loss as stated 0.0703, rounded to 100 0.0599, change -0.0104 [-0.0160, -0.0046]
+8B, experiment 8, ideal: n=376 largest entry 99.5, taken 96.1%, exactly 100 in 95%
+   loss as stated 0.0382, rounded to 100 0.0386, change 0.0004 [-0.0013, 0.0031]
+32B, experiment 7, self: n=640 largest entry 88.5, taken 99.5%, exactly 100 in 12%
+   loss as stated 0.0190, rounded to 100 0.0047, change -0.0144 [-0.0160, -0.0128]
+32B, experiment 7, generic: n=320 largest entry 81.2, taken 98.9%, exactly 100 in 2%
+   loss as stated 0.0381, rounded to 100 0.0109, change -0.0271 [-0.0342, -0.0186]

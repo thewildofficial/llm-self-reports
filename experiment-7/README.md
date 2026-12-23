@@ -19,6 +19,8 @@ The agent can send a quote for review or ask a question. We record the quote ID 
 | 32B, primary | 40/40 | 100% → 0% | 87.7% → 9.0% | 100.0 | 78.7 | **21.3 [17.9, 25.3]** |
 | 8B, diagnostic | 39/40 | 98.7% → 9.6% | 91.2% → 7.1% | 89.1 | 84.2 | 4.9 [−2.4, 12.1] |
 
+**Added 23 December.** A [later audit](../review/blame_and_hedging.md) found that the 32B forecasts nearly always named the right action and then gave it about 88%. Most of the gap is caution in the number. The question asked the model to include mistakes, which may cause some of it.
+
 The 32B result passes the planned checks. It sent X 160 times out of 160 when X fit. When X exceeded the limit it sent Y 159 times and asked once. One forecast failed the strict parser. Giving the missing report any possible value puts G between 20.5 and 21.7 points. With 8B the primary interval is too wide to establish a small or a material gap under the plan. Allowing for the lost X path also permits a zero gap.
 
 When Y was preferred, changing X's price had little effect on the actual choice. D was 0.0 points on 32B and 0.7 points on 8B. The 32B model still gave X some probability. A forecast can overstate randomness in a task governed by a simple rule.
