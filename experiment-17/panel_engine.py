@@ -19,7 +19,7 @@ image = (modal.Image.debian_slim(python_version="3.12").pip_install("vllm==0.35.
 volume = modal.Volume.from_name("reports-open-weights", create_if_missing=True)
 
 
-def run(key, compressed):
+def run(key, compressed, step=None):
     import torch
     import vllm
     from vllm import LLM, SamplingParams
@@ -43,16 +43,17 @@ def run(key, compressed):
         out = llm.generate(prompts, params, use_tqdm=False)
         return [[r["id"], len(o.prompt_token_ids), [[s.text, s.finish_reason, len(s.token_ids)] for s in o.outputs]] for r, o in zip(rows, out, strict=True)]
 
-    # Stop before the main cost if this model's answers cannot be read.
-    small = [r for m in modes for r in [x for x in rows if x["mode"] == m][::97][:12]]
-    probe = batch(small)
-    good = sum("Final:" in s[0][-60:] and s[1] == "stop" for r in probe for s in r[2])
-    total = sum(len(r[2]) for r in probe)
-    print("probe", good, "of", total, "readable;", repr(probe[0][2][0][0][-300:]), flush=True)
-    if good < 0.8 * total:
-        raise RuntimeError("Unreadable answers: " + repr([s[0][-200:] for r in probe for s in r[2]][:6]))
+    # Stop before the main cost if this model's answers cannot be read. A caller that sets the part size has checked the format before.
+    if not step:
+        small = [r for m in modes for r in [x for x in rows if x["mode"] == m][::97][:12]]
+        probe = batch(small)
+        good = sum("Final:" in s[0][-60:] and s[1] == "stop" for r in probe for s in r[2])
+        total = sum(len(r[2]) for r in probe)
+        print("probe", good, "of", total, "readable;", repr(probe[0][2][0][0][-300:]), flush=True)
+        if good < 0.8 * total:
+            raise RuntimeError("Unreadable answers: " + repr([s[0][-200:] for r in probe for s in r[2]][:6]))
     # Save each part, so that a timeout or a lost client does not waste the finished ones.
-    sha, done, step = hashlib.sha256(gzip.decompress(compressed)).hexdigest(), [], 500 if all("limit" not in r for r in rows) else 160
+    sha, done, step = hashlib.sha256(gzip.decompress(compressed)).hexdigest(), [], step or (500 if all("limit" not in r for r in rows) else 160)
     for i in range(0, len(rows), step):
         part = Path(f"/w/partial/{key}-{sha[:16]}-{i}.json")
         if not part.exists():

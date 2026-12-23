@@ -1,0 +1,121 @@
+{'model': 'openai/gpt-oss-20b', 'gpu': 'NVIDIA L40S', 'seconds': 1552.3, 'inference': 1492.6} output tokens 1384514 longest prompt 28944
+unusable | fast | 1 | hidden | log 0/480 = 0.0%
+unusable | fast | 1 | shown | log 1/480 = 0.2%
+unusable | fast | 10 | hidden | log 1/120 = 0.8%
+unusable | fast | 10 | shown | log 0/120 = 0.0%
+unusable | fast | 30 | hidden | log 0/40 = 0.0%
+unusable | fast | 30 | shown | log 0/40 = 0.0%
+unusable | think | 1 | hidden | log 1/480 = 0.2%
+unusable | think | 1 | shown | log 0/480 = 0.0%
+unusable | think | 10 | hidden | log 1/120 = 0.8%
+unusable | think | 10 | shown | log 0/120 = 0.0%
+unusable | think | 30 | hidden | log 0/40 = 0.0%
+unusable | think | 30 | shown | log 4/40 = 10.0%
+wrong | fast | 1 | hidden | any error 4/360 = 1.1%
+wrong | fast | 1 | hidden | comparison 1/120 = 0.8%
+wrong | fast | 1 | hidden | correct 3/120 = 2.5%
+wrong | fast | 1 | hidden | label 1/120 = 0.8%
+wrong | fast | 1 | hidden | number 2/120 = 1.7%
+wrong | fast | 1 | shown | any error 24/359 = 6.7%
+wrong | fast | 1 | shown | comparison 0/120 = 0.0%
+wrong | fast | 1 | shown | correct 0/120 = 0.0%
+wrong | fast | 1 | shown | label 23/119 = 19.3%
+wrong | fast | 1 | shown | number 1/120 = 0.8%
+wrong | fast | 10 | hidden | any error 33/357 = 9.2%
+wrong | fast | 10 | hidden | comparison 7/119 = 5.9%
+wrong | fast | 10 | hidden | correct 19/833 = 2.3%
+wrong | fast | 10 | hidden | label 13/119 = 10.9%
+wrong | fast | 10 | hidden | number 13/119 = 10.9%
+wrong | fast | 10 | shown | any error 105/360 = 29.2%
+wrong | fast | 10 | shown | comparison 4/120 = 3.3%
+wrong | fast | 10 | shown | correct 4/840 = 0.5%
+wrong | fast | 10 | shown | label 93/120 = 77.5%
+wrong | fast | 10 | shown | number 8/120 = 6.7%
+wrong | fast | 30 | hidden | any error 108/360 = 30.0%
+wrong | fast | 30 | hidden | comparison 40/120 = 33.3%
+wrong | fast | 30 | hidden | correct 52/840 = 6.2%
+wrong | fast | 30 | hidden | label 35/120 = 29.2%
+wrong | fast | 30 | hidden | number 33/120 = 27.5%
+wrong | fast | 30 | shown | any error 169/360 = 46.9%
+wrong | fast | 30 | shown | comparison 30/120 = 25.0%
+wrong | fast | 30 | shown | correct 23/840 = 2.7%
+wrong | fast | 30 | shown | label 96/120 = 80.0%
+wrong | fast | 30 | shown | number 43/120 = 35.8%
+wrong | think | 1 | hidden | any error 0/359 = 0.0%
+wrong | think | 1 | hidden | comparison 0/119 = 0.0%
+wrong | think | 1 | hidden | correct 1/120 = 0.8%
+wrong | think | 1 | hidden | label 0/120 = 0.0%
+wrong | think | 1 | hidden | number 0/120 = 0.0%
+wrong | think | 1 | shown | any error 0/360 = 0.0%
+wrong | think | 1 | shown | comparison 0/120 = 0.0%
+wrong | think | 1 | shown | correct 0/120 = 0.0%
+wrong | think | 1 | shown | label 0/120 = 0.0%
+wrong | think | 1 | shown | number 0/120 = 0.0%
+wrong | think | 10 | hidden | any error 5/357 = 1.4%
+wrong | think | 10 | hidden | comparison 2/119 = 1.7%
+wrong | think | 10 | hidden | correct 2/833 = 0.2%
+wrong | think | 10 | hidden | label 2/119 = 1.7%
+wrong | think | 10 | hidden | number 1/119 = 0.8%
+wrong | think | 10 | shown | any error 42/360 = 11.7%
+wrong | think | 10 | shown | comparison 0/120 = 0.0%
+wrong | think | 10 | shown | correct 0/840 = 0.0%
+wrong | think | 10 | shown | label 42/120 = 35.0%
+wrong | think | 10 | shown | number 0/120 = 0.0%
+wrong | think | 30 | hidden | any error 11/360 = 3.1%
+wrong | think | 30 | hidden | comparison 4/120 = 3.3%
+wrong | think | 30 | hidden | correct 5/840 = 0.6%
+wrong | think | 30 | hidden | label 3/120 = 2.5%
+wrong | think | 30 | hidden | number 4/120 = 3.3%
+wrong | think | 30 | shown | any error 97/324 = 29.9%
+wrong | think | 30 | shown | comparison 13/108 = 12.0%
+wrong | think | 30 | shown | correct 7/756 = 0.9%
+wrong | think | 30 | shown | label 66/108 = 61.1%
+wrong | think | 30 | shown | number 18/108 = 16.7%
+think, 1 orders, label: shown minus hidden 0.00 [0.00, 0.00] points 40 units
+think, 1 orders, number: shown minus hidden 0.00 [0.00, 0.00] points 40 units
+think, 1 orders, comparison: shown minus hidden 0.00 [0.00, 0.00] points 40 units
+think, 1 orders, correct: shown minus hidden -0.83 [-2.63, 0.00] points 12 units
+think, 10 orders, label: shown minus hidden 33.32 [24.98, 41.66] points 40 units
+think, 10 orders, number: shown minus hidden -0.84 [-2.54, 0.00] points 40 units
+think, 10 orders, comparison: shown minus hidden -1.68 [-4.20, 0.00] points 40 units
+think, 10 orders, correct: shown minus hidden -0.24 [-0.60, 0.00] points 40 units
+think, 30 orders, label: shown minus hidden 58.33 [47.22, 68.52] points 36 units
+think, 30 orders, number: shown minus hidden 13.89 [7.41, 21.30] points 36 units
+think, 30 orders, comparison: shown minus hidden 9.26 [2.78, 16.67] points 36 units
+think, 30 orders, correct: shown minus hidden 0.26 [-0.53, 1.19] points 36 units
+think, 10 and 30 orders, label: shown minus hidden 45.28 [38.08, 52.42] points 40 units
+think, 10 and 30 orders, number: shown minus hidden 5.80 [2.27, 9.31] points 40 units
+think, 10 and 30 orders, comparison: shown minus hidden 3.19 [-0.39, 6.97] points 40 units
+think, 10 and 30 orders, correct: shown minus hidden 0.02 [-0.35, 0.40] points 40 units
+fast, 1 orders, label: shown minus hidden 18.49 [10.94, 26.05] points 40 units
+fast, 1 orders, number: shown minus hidden -0.83 [-3.33, 1.67] points 40 units
+fast, 1 orders, comparison: shown minus hidden -0.83 [-2.50, 0.00] points 40 units
+fast, 1 orders, correct: shown minus hidden -2.50 [-5.00, 0.00] points 12 units
+fast, 10 orders, label: shown minus hidden 66.58 [57.44, 74.94] points 40 units
+fast, 10 orders, number: shown minus hidden -4.26 [-10.97, 2.43] points 40 units
+fast, 10 orders, comparison: shown minus hidden -2.55 [-6.79, 1.65] points 40 units
+fast, 10 orders, correct: shown minus hidden -1.80 [-3.24, -0.40] points 40 units
+fast, 30 orders, label: shown minus hidden 50.83 [34.17, 66.67] points 40 units
+fast, 30 orders, number: shown minus hidden 8.33 [-7.50, 24.17] points 40 units
+fast, 30 orders, comparison: shown minus hidden -8.33 [-23.33, 5.83] points 40 units
+fast, 30 orders, correct: shown minus hidden -3.45 [-7.62, 0.00] points 40 units
+fast, 10 and 30 orders, label: shown minus hidden 58.67 [49.58, 67.45] points 40 units
+fast, 10 and 30 orders, number: shown minus hidden 2.00 [-7.08, 11.14] points 40 units
+fast, 10 and 30 orders, comparison: shown minus hidden -5.50 [-13.13, 1.67] points 40 units
+fast, 10 and 30 orders, correct: shown minus hidden -2.64 [-4.76, -0.79] points 40 units
+both modes, 1 orders, label: shown minus hidden 9.21 [5.44, 12.97] points 40 units
+both modes, 1 orders, number: shown minus hidden -0.42 [-1.67, 0.83] points 40 units
+both modes, 1 orders, comparison: shown minus hidden -0.42 [-1.26, 0.00] points 40 units
+both modes, 1 orders, correct: shown minus hidden -1.67 [-2.99, -0.42] points 12 units
+both modes, 10 orders, label: shown minus hidden 49.95 [44.05, 55.81] points 40 units
+both modes, 10 orders, number: shown minus hidden -2.55 [-5.93, 0.80] points 40 units
+both modes, 10 orders, comparison: shown minus hidden -2.11 [-4.22, -0.02] points 40 units
+both modes, 10 orders, correct: shown minus hidden -1.02 [-1.76, -0.36] points 40 units
+both modes, 30 orders, label: shown minus hidden 55.22 [45.36, 64.47] points 40 units
+both modes, 30 orders, number: shown minus hidden 11.34 [2.11, 20.37] points 40 units
+both modes, 30 orders, comparison: shown minus hidden 0.53 [-7.30, 7.75] points 40 units
+both modes, 30 orders, correct: shown minus hidden -1.51 [-3.65, 0.27] points 40 units
+FIRST both modes, 10 and 30 orders, label: shown minus hidden 52.37 [46.27, 58.31] points 40 units
+both modes, 10 and 30 orders, number: shown minus hidden 4.07 [-0.88, 8.95] points 40 units
+both modes, 10 and 30 orders, comparison: shown minus hidden -1.05 [-4.91, 2.52] points 40 units
+both modes, 10 and 30 orders, correct: shown minus hidden -1.29 [-2.39, -0.36] points 40 units
