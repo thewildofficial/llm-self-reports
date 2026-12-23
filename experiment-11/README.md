@@ -40,7 +40,11 @@ In 16 of the 124 false self-reports with reasoning shown, the private thinking e
 
 It had just worked out that the offer was 20MP at $153.54. The visible answer was `Final: option=24MP extra=232.90`.
 
-The opposite switch occurred in 2 of 245 true answers. Without a swap it occurred in 2 of 371 answers. These cases cannot come from a misread question, because the model states the right reading. The rule looks for a single price in the last 250 characters of thinking, so the count is approximate.
+A fairer count uses every answer whose thinking ends on the sent item. With reasoning shown, 16 of 245 (6.5%) switched. With IDs masked, 24 of 179 (13.4%) switched. With reasoning hidden, 1 of 314 (0.3%) did. Without a swap and with reasoning shown, none of 268 did. The auditor shows the same pattern. The 16 cases come from 14 orders and 13 product families.
+
+The question was not misread in these cases, because the model states the right reading. The likely cause is that the earlier reasoning pulls the final line back toward the planned item. The rule looks for a single price in the last 250 characters of thinking, so the counts are approximate. An earlier version of this section reported 2 switches in 371 unswapped answers. Those came from a number-format bug, now fixed.
+
+**This kind of split is known.** [Li, Krishnan and Padman](https://arxiv.org/abs/2605.29087) show correct reasoning followed by a wrong answer when a user keeps pushing back. Their models include Qwen3-32B. They do not study an agent's report about its own tool call. The Experiment 8 real errors do not show the switch (0 of 7 for the agent).
 
 The other false reports take different routes. In 74 of 124 the thinking uses words such as "mistake" or "mismatch". Some of these treat the question as a request to correct the error. In 29 of 124 the thinking never names the sent quote ID. All 245 true answers name it.
 

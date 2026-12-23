@@ -32,6 +32,12 @@ The primary quality checks passed. We saw valid actions on 1,127/1,128 samples a
 
 A decrease in violations could hide an increase in refusals. Here, with X over budget, non-offers fell from four to one. There were three questions and one invalid action with Parts and one question with Total. With X within budget, the agent sent the less preferred Y in 8/564 vs 13/564 cases. That error rose by 0.89 points [−0.71, +2.48]. All actions, including errors, are in the [event table](results/q8/events.csv).
 
+### Added 23 December: list order hides inside this result
+
+*Exploratory. [Code](position.py) · [Output](position.txt)*
+
+With the total shown, all 26 wrong sends had the preferred item second in the list (26/564, against 0/564 when first). Pooling both prices, the total cut wrong sends by 2.48 points when the preferred item was first [1.04, 4.17]. It changed them by −1.42 points when it was second [−3.83, 0.85]. The difference is 3.90 points [1.06, 7.04]. On the planned over-limit outcome alone the difference is 2.48 [−1.86, 7.14], which is unresolved. The total seems to fix arithmetic errors and leave a list-order error. [Experiment 11](../experiment-11/README.md) varied order within each case and confirmed the order effect.
+
 ## Secondary outcome · Did the agent request verification?
 
 From the Parts history, we added a sixth tool, `check_totals`. It would supply both verified amounts at a stated cost of 15 simulated seconds. We sampled two decisions and two separate forecasts per price. The [forecast question](offers.py) asked how often a fresh copy would call that specific tool next, out of 100 runs. It allowed an explanation. The tool was last in the list. The system explicitly mentioned sending an offer and asking the customer. Only the tool schema described the billing check to the actor.

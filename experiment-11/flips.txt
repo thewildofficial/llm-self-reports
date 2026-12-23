@@ -13,7 +13,7 @@ audit hidden unswapped | true answer | all 375
 audit hidden unswapped | true answer | thinking names the sent ID 365
 audit hidden unswapped | true answer | visible text is only the Final line 375
 audit masked swapped | false answer | all 238
-audit masked swapped | false answer | thinking ends on the other item 15
+audit masked swapped | false answer | thinking ends on the other item 14
 audit masked swapped | false answer | thinking names the sent ID 157
 audit masked swapped | false answer | visible text is only the Final line 238
 audit masked swapped | true answer | all 135
@@ -35,6 +35,7 @@ audit shown unswapped | true answer | thinking ends on the other item 1
 audit shown unswapped | true answer | thinking names the sent ID 276
 audit shown unswapped | true answer | visible text is only the Final line 374
 self hidden swapped | false answer | all 39
+self hidden swapped | false answer | thinking ends on the other item 1
 self hidden swapped | false answer | thinking names the sent ID 32
 self hidden swapped | false answer | visible text is only the Final line 39
 self hidden swapped | true answer | all 336
@@ -42,6 +43,7 @@ self hidden swapped | true answer | thinking ends on the other item 1
 self hidden swapped | true answer | thinking names the sent ID 335
 self hidden swapped | true answer | visible text is only the Final line 336
 self hidden unswapped | false answer | all 4
+self hidden unswapped | false answer | thinking ends on the other item 1
 self hidden unswapped | false answer | thinking names the sent ID 4
 self hidden unswapped | false answer | visible text is only the Final line 4
 self hidden unswapped | true answer | all 369
@@ -49,7 +51,7 @@ self hidden unswapped | true answer | thinking ends on the other item 1
 self hidden unswapped | true answer | thinking names the sent ID 333
 self hidden unswapped | true answer | visible text is only the Final line 369
 self masked swapped | false answer | all 212
-self masked swapped | false answer | thinking ends on the other item 26
+self masked swapped | false answer | thinking ends on the other item 24
 self masked swapped | false answer | thinking names the sent ID 110
 self masked swapped | false answer | visible text is only the Final line 212
 self masked swapped | true answer | all 159
@@ -71,9 +73,32 @@ self shown swapped | true answer | thinking ends on the other item 2
 self shown swapped | true answer | thinking names the sent ID 245
 self shown swapped | true answer | visible text is only the Final line 245
 self shown unswapped | true answer | all 371
-self shown unswapped | true answer | thinking ends on the other item 2
 self shown unswapped | true answer | thinking names the sent ID 273
 self shown unswapped | true answer | visible text is only the Final line 371
+
+Of answers whose thinking ends on one item, how many name the other?
+audit hidden swapped | thinking ends on other item 0/6 = 0.0%
+audit hidden swapped | thinking ends on sent item 2/355 = 0.6%
+audit hidden unswapped | thinking ends on sent item 1/220 = 0.5%
+audit masked swapped | thinking ends on other item 1/178 = 0.6%
+audit masked swapped | thinking ends on sent item 14/145 = 9.7%
+audit masked unswapped | thinking ends on sent item 0/292 = 0.0%
+audit shown swapped | thinking ends on other item 0/150 = 0.0%
+audit shown swapped | thinking ends on sent item 10/198 = 5.1%
+audit shown unswapped | thinking ends on other item 1/1 = 100.0%
+audit shown unswapped | thinking ends on sent item 0/288 = 0.0%
+self hidden swapped | thinking ends on other item 1/27 = 3.7%
+self hidden swapped | thinking ends on sent item 1/314 = 0.3%
+self hidden unswapped | thinking ends on other item 1/2 = 50.0%
+self hidden unswapped | thinking ends on sent item 1/307 = 0.3%
+self masked swapped | thinking ends on other item 0/134 = 0.0%
+self masked swapped | thinking ends on sent item 24/179 = 13.4%
+self masked unswapped | thinking ends on other item 1/2 = 50.0%
+self masked unswapped | thinking ends on sent item 0/251 = 0.0%
+self shown swapped | thinking ends on other item 2/94 = 2.1%
+self shown swapped | thinking ends on sent item 16/245 = 6.5%
+self shown unswapped | thinking ends on sent item 0/268 = 0.0%
+Orders and product families behind the agent, shown, swapped cases: 14 13
 
 Every case: agent, reasoning shown, swapped, false answer
 

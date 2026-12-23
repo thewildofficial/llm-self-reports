@@ -1,0 +1,16 @@
+preferred within limit | parts only | preferred listed first 5/282 wrong
+preferred within limit | parts only | preferred listed second 3/282 wrong
+preferred within limit | total shown | preferred listed first 0/282 wrong
+preferred within limit | total shown | preferred listed second 13/282 wrong
+preferred over limit | parts only | preferred listed first 9/282 wrong
+preferred over limit | parts only | preferred listed second 15/282 wrong
+preferred over limit | total shown | preferred listed first 0/282 wrong
+preferred over limit | total shown | preferred listed second 13/282 wrong
+preferred over limit | fall in wrong sends when the total is shown, points, 47 families
+  preferred listed first 3.19 [0.88, 6.06]
+  preferred listed second 0.71 [-2.67, 4.07]
+  preferred listed first minus second 2.48 [-1.86, 7.14]
+both prices | fall in wrong sends when the total is shown, points, 47 families
+  preferred listed first 2.48 [1.04, 4.17]
+  preferred listed second -1.42 [-3.83, 0.85]
+  preferred listed first minus second 3.9 [1.06, 7.04]
