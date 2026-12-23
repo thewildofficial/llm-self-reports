@@ -26,6 +26,9 @@ class T(unittest.TestCase):
                 n += 1
         self.assertGreater(n, 600)
 
+    def test_upper(self):
+        self.assertAlmostEqual(p.upper(0, 83), 1 - .025 ** (1 / 83), 6)
+
     def test_planted_match(self):
         old = {tuple(r["id"]): r["messages"] for r in p.transfer.audit()}
         for r in p.jobs():

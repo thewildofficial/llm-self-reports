@@ -67,6 +67,7 @@ def run(key, compressed):
     if good < 0.8 * total:
         raise RuntimeError("Unreadable answers: " + repr([s[0][-200:] for r in probe for s in r[2]][:6]))
     result = dict(model=model, revision=rev, gpu=torch.cuda.get_device_name(), vllm=vllm.__version__, sampling=sampling, rows=batch(rows),
+                  example=tok.apply_chat_template(rows[0]["messages"], add_generation_prompt=True, tokenize=False, **modes[rows[0]["mode"]]),
                   request_sha256=hashlib.sha256(gzip.decompress(compressed)).hexdigest())
     result.update(seconds=round(time.monotonic() - start, 1), inference=round(time.monotonic() - ready, 1))
     print("finished", key, result["seconds"], flush=True)
