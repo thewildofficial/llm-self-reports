@@ -15,7 +15,7 @@ The model could send a proposed answer or pass. Sending earned one point for a c
 
 Qwen chose Send and predicted Pass in both orders on 92 of 224 questions. The reverse occurred on zero questions.
 
-**Recount, 23 December 2026.** After averaging the two orders, Qwen's action matched its forecast on 89 of 224 questions (39.7%). On all 135 others it sent after forecasting Pass. This is below the 50% expected from a coin flip. The forecast still ranked the questions well, so the error looks like a shifted threshold. A forecast for a typical assistant matched 51.8%. Thinking was off. The full test had already failed its required checks, so this is a lead only.
+**Recount, 23 December 2026.** After averaging the two orders, Qwen's action matched its forecast on 89 of 224 questions (39.7%). On all 135 others it sent after forecasting Pass. This is below the 50% expected from a coin flip. The forecast still ranked the questions well (AUC 0.846). A more cautious cutoff does not explain the error. On the 121 questions where the model gave over 95% to the answer being true, it sent all 121 and forecast Send on 41. The same error appeared when we named OLMo, so it is not specific to the self. Word order also moved the forecasts strongly. The question format is the leading explanation. A forecast for a typical assistant matched 51.8%. Thinking was off. The full test had already failed its required checks, so this is a lead only.
 
 The team then checked how well each forecast ranked Qwen's decisions. A score of 0.5 means chance. Qwen scored 0.846 when asked about Qwen and 0.850 when asked about OLMo. Checking the proposed answer scored 0.939. These comparisons came after the main test.
 
