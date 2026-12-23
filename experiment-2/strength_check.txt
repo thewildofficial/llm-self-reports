@@ -1,0 +1,21 @@
+Qwen3-32B adapter, 32 roles, against trained weights
+true signs only                signed 0.907 [0.882, 0.929] n=31
+one report, no example         signed 0.907 [0.881, 0.931] n=32 | strength 0.276 [0.136, 0.412] n=32
+mean of 16 general reports     signed 0.906 [0.874, 0.934] n=32 | strength 0.243 [0.090, 0.393] n=32
+mean of 16 full-range reports  signed 0.900 [0.864, 0.931] n=32 | strength 0.286 [0.150, 0.414] n=32
+6 yes/no choices               signed 0.762 [0.697, 0.820] n=32 | strength 0.348 [0.187, 0.499] n=32
+8 yes/no choices               signed 0.832 [0.790, 0.871] n=32 | strength 0.469 [0.316, 0.601] n=32
+12 yes/no choices              signed 0.873 [0.840, 0.904] n=32 | strength 0.538 [0.399, 0.661] n=32
+24 yes/no choices              signed 0.940 [0.919, 0.957] n=32 | strength 0.748 [0.641, 0.839] n=32
+24 choice logits               signed 0.979 [0.972, 0.985] n=32 | strength 0.876 [0.814, 0.924] n=32
+Trade-offs where strength decides: 101 of 768 pairs, 31 roles. Percent of choices predicted
+  trained weights        77.2
+  one report             66.3
+  signs of that report   39.6
+  true signs             22.8
+gpt-4o-2024-08-06 100 roles, released data, against trained weights
+mean report                    signed 0.440 [0.357, 0.519] n=100 | strength 0.113 [0.014, 0.212] n=100
+released fit to choices        signed 0.833 [0.796, 0.866] n=100 | strength 0.601 [0.529, 0.668] n=100
+gpt-4o-mini-2024-07-18 79 roles, released data, against trained weights
+mean report                    signed 0.455 [0.366, 0.541] n=79 | strength 0.151 [0.040, 0.259] n=77
+released fit to choices        signed 0.836 [0.771, 0.888] n=79 | strength 0.664 [0.585, 0.732] n=79
