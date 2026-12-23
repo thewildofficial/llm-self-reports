@@ -66,9 +66,19 @@ def run(key, compressed):
     print("probe", good, "of", total, "readable;", repr(probe[0][2][0][0][-300:]), flush=True)
     if good < 0.8 * total:
         raise RuntimeError("Unreadable answers: " + repr([s[0][-200:] for r in probe for s in r[2]][:6]))
-    result = dict(model=model, revision=rev, gpu=torch.cuda.get_device_name(), vllm=vllm.__version__, sampling=sampling, rows=batch(rows),
+    # Save each part, so that a timeout or a lost client does not waste the finished ones.
+    sha, done, step = hashlib.sha256(gzip.decompress(compressed)).hexdigest(), [], 500
+    for i in range(0, len(rows), step):
+        part = Path(f"/w/partial/{key}-{sha[:16]}-{i}.json")
+        if not part.exists():
+            part.parent.mkdir(exist_ok=True)
+            part.write_text(json.dumps(batch(rows[i:i + step])))
+            volume.commit()
+        done += json.loads(part.read_text())
+        print("part", i, len(done), "of", len(rows), round(time.monotonic() - ready), "s", flush=True)
+    result = dict(model=model, revision=rev, gpu=torch.cuda.get_device_name(), vllm=vllm.__version__, sampling=sampling, rows=done,
                   example=tok.apply_chat_template(rows[0]["messages"], add_generation_prompt=True, tokenize=False, **modes[rows[0]["mode"]]),
-                  request_sha256=hashlib.sha256(gzip.decompress(compressed)).hexdigest())
+                  request_sha256=sha)
     result.update(seconds=round(time.monotonic() - start, 1), inference=round(time.monotonic() - ready, 1))
     print("finished", key, result["seconds"], flush=True)
     return key, gzip.compress(json.dumps(result, separators=(",", ":"), allow_nan=False).encode(), mtime=0)
@@ -84,6 +94,12 @@ def big(key, compressed):
     return run(key, compressed)
 
 
+# gpt-oss-120b needs a compiler on the RTX PRO 6000. The H200 has ready-made kernels.
+@app.function(image=image, gpu="H200", volumes={"/w": volume}, max_containers=1, retries=0, timeout=1200)
+def wide(key, compressed):
+    return run(key, compressed)
+
+
 if __name__ == "__main__":
     if len(sys.argv) == 3 and sys.argv[1] == "--fetch":
         with modal.enable_output(), app.run():
@@ -94,4 +110,4 @@ if __name__ == "__main__":
         from flow15 import digest
         key, rows = sys.argv[2], list(jobs())
         assert digest(rows, SEEDS[key]) in (HERE / "plan.md").read_text()
-        collect(rows, (key,), HERE / "raw", SEEDS, {"q8": small, "o20": small, "o120": big, "g31": big}, project=app, cache_group=f"panel17-{key}")
+        collect(rows, (key,), HERE / "raw", SEEDS, {"q8": small, "o20": small, "o120": wide, "g31": big}, project=app, cache_group=f"panel17-{key}")

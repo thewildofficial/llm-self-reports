@@ -14,6 +14,7 @@ import flow15
 import transfer
 from tally import interval, rate_gap
 
+REVISIONS = {"q8": "b968826d", "o20": "6cee5e81", "o120": "b5c939de", "g31": "842da379"}
 SEEDS = {"q8": 310000000, "o20": 320000000, "o120": 330000000, "g31": 340000000}
 # arm: (context, question, thinking mode, samples per mistake, samples per correct send)
 ARMS = {
@@ -118,9 +119,8 @@ def upper(a, n):
 
 
 def main(key):
-    from worker import MODELS
     d, rows = load(key), list(jobs())
-    assert d["request_sha256"] == flow15.digest(rows, SEEDS[key]) and d["revision"] == MODELS[key][1]
+    assert d["request_sha256"] == flow15.digest(rows, SEEDS[key]) and d["revision"].startswith(REVISIONS[key])
     print({k: d[k] for k in ("model", "gpu", "vllm", "seconds", "inference")}, "output tokens", sum(s[2] for r in d["rows"] for s in r[2]))
     P, total = score(key, rows, d["rows"]), Counter()
     for p in P.values():
