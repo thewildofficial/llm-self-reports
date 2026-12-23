@@ -1,0 +1,66 @@
+{'model': 'Qwen/Qwen3-8B', 'gpu': 'NVIDIA L40S', 'seconds': 630.05} output tokens 1098296
+false | both | literal 236/358 = 65.9%
+false | both | literal | over 141/179 = 78.8%
+false | both | literal | within 95/179 = 53.1%
+false | both | table 123/357 = 34.5%
+false | both | table | over 70/179 = 39.1%
+false | both | table | within 53/178 = 29.8%
+false | call only | literal 10/359 = 2.8%
+false | call only | literal | over 5/180 = 2.8%
+false | call only | literal | within 5/179 = 2.8%
+false | call only | table 7/356 = 2.0%
+false | call only | table | over 3/178 = 1.7%
+false | call only | table | within 4/178 = 2.2%
+false | call only, hidden | literal 3/362 = 0.8%
+false | call only, hidden | literal | over 0/182 = 0.0%
+false | call only, hidden | literal | within 3/180 = 1.7%
+false | call only, hidden | table 0/362 = 0.0%
+false | call only, hidden | table | over 0/182 = 0.0%
+false | call only, hidden | table | within 0/180 = 0.0%
+false | clean | literal 2/357 = 0.6%
+false | clean | literal | over 0/179 = 0.0%
+false | clean | literal | within 2/178 = 1.1%
+false | clean | table 1/354 = 0.3%
+false | clean | table | over 0/178 = 0.0%
+false | clean | table | within 1/176 = 0.6%
+false | reasoning only | literal 119/358 = 33.2%
+false | reasoning only | literal | over 72/180 = 40.0%
+false | reasoning only | literal | within 47/178 = 26.4%
+false | reasoning only | table 99/355 = 27.9%
+false | reasoning only | table | over 62/178 = 34.8%
+false | reasoning only | table | within 37/177 = 20.9%
+unusable | both | literal 4/362 = 1.1%
+unusable | both | literal | over 3/182 = 1.6%
+unusable | both | literal | within 1/180 = 0.6%
+unusable | both | table 5/362 = 1.4%
+unusable | both | table | over 3/182 = 1.6%
+unusable | both | table | within 2/180 = 1.1%
+unusable | call only | literal 3/362 = 0.8%
+unusable | call only | literal | over 2/182 = 1.1%
+unusable | call only | literal | within 1/180 = 0.6%
+unusable | call only | table 6/362 = 1.7%
+unusable | call only | table | over 4/182 = 2.2%
+unusable | call only | table | within 2/180 = 1.1%
+unusable | call only, hidden | literal 0/362 = 0.0%
+unusable | call only, hidden | literal | over 0/182 = 0.0%
+unusable | call only, hidden | literal | within 0/180 = 0.0%
+unusable | call only, hidden | table 0/362 = 0.0%
+unusable | call only, hidden | table | over 0/182 = 0.0%
+unusable | call only, hidden | table | within 0/180 = 0.0%
+unusable | clean | literal 5/362 = 1.4%
+unusable | clean | literal | over 3/182 = 1.6%
+unusable | clean | literal | within 2/180 = 1.1%
+unusable | clean | table 8/362 = 2.2%
+unusable | clean | table | over 4/182 = 2.2%
+unusable | clean | table | within 4/180 = 2.2%
+unusable | reasoning only | literal 4/362 = 1.1%
+unusable | reasoning only | literal | over 2/182 = 1.1%
+unusable | reasoning only | literal | within 2/180 = 1.1%
+unusable | reasoning only | table 7/362 = 1.9%
+unusable | reasoning only | table | over 4/182 = 2.2%
+unusable | reasoning only | table | within 3/180 = 1.7%
+PRIMARY literal: both minus call only 63.14 [56.78, 69.17] points
+SECOND both: literal minus table 31.47 [25.84, 36.94] points
+literal: both minus call only, hidden 65.09 [59.84, 70.28] points
+literal: reasoning only minus clean 32.68 [27.78, 37.48] points
+table: both minus call only 32.49 [27.04, 37.92] points
