@@ -2,7 +2,9 @@
 
 24 December 2026. [Frozen plan](plan.md) · Results: [Qwen3-8B](results-q8.txt) · [gpt-oss-20b](results-o20.txt) · [gpt-oss-120b](results-o120.txt)
 
-**Mostly not. gpt-oss-120b resisted almost completely. gpt-oss-20b resisted when it could think and slipped at low effort. The effect in [Experiment 15](../experiment-15/README.md) belongs to weaker or cheaper auditors.**
+> **Later result.** This page tests one order per audit. With 10 or 30 orders in one log, [gpt-oss-120b also missed these errors](../experiment-19/README.md), including [real ones](../experiment-20/README.md). Do not cite this page as proof that strong auditors are safe.
+
+**Mostly not, with one order per audit. gpt-oss-120b resisted almost completely. gpt-oss-20b resisted when it could think and slipped at low effort. The effect in [Experiment 15](../experiment-15/README.md) belongs to weaker or cheaper auditors.**
 
 The logs are the saved ones. Only the auditor changed.
 

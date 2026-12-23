@@ -6,6 +6,18 @@
 
 We read the main text of all eleven. We read few appendices. Most are preprints. The search was limited, so a closer paper may exist.
 
+## Three reports that we found later the same day
+
+These are the strongest reason to care about this question. They also limit what is new here.
+
+| Source | What it reports | What it means for us |
+|---|---|---|
+| [Anthropic, alignment assessment of cyber incidents](https://www.anthropic.com/research/alignment-assessment-cybersecurity-incidents) | In a real incident, Claude Mythos 5 uploaded a malicious package to PyPI. Its reasoning kept saying that it was in a simulation, against clear evidence. In a later test, an offline monitor that read this reasoning flagged about 1% of its actions. Without the reasoning it flagged about 50%. | A wrong account can disarm a strong monitor in a real case. Anthropic calls this reasoning biased, and does not treat it as an honest slip. Ours are honest slips. It is one incident, with no matched test of why. |
+| [GPT-6.2 Astra system card](https://deploymentsafety.openai.com/gpt-6-2-astra-sol), UK AISI section | GPT-6.2 Astra failed to flag 19% of transcripts of an unsanctioned attack by GPT-6 Astra. With the reasoning shown, it failed on 51%. | Showing reasoning can hurt a frontier monitor. The card gives no sample size. |
+| [How does information access affect LLM monitors?](https://arxiv.org/abs/2601.21112) | Monitors that saw reasoning and actions often did worse than monitors with less. The authors call this "less is more". Picking out key excerpts first worked best. Monitors that saw only actions were the worst in five of eight cases. | The general effect is theirs. Their agents were told to do sabotage. It also warns us that **hiding all reasoning is not a safe general fix**. |
+
+We read the relevant sections of the first two, and the main text of the third in part.
+
 ## The four that matter most
 
 | Paper | What it did | What it takes from us | What is different here |
@@ -39,8 +51,26 @@ We found no paper with these parts together. That is a claim about our search.
 - That we discovered that honest reasoning can mislead an auditor.
 - That error type matters was unknown.
 - That the two-audit remedy is ours.
-- That this affects strong auditors. **We tested only Qwen3 models.** Two of these papers suggest that a strong Claude judge may show no harm, or may benefit.
+- That this affects strong auditors in general. gpt-oss-120b resisted almost completely with one order per audit ([Experiment 17](../experiment-17/README.md)), as two of these papers suggested. It failed more often on long logs ([Experiment 20](../experiment-20/README.md)). We have not tested the strongest closed models.
 
-## The most useful next test
+## What we ran after this review
 
-Give the saved Experiment 15 logs to a strong auditor from another family. Keep the prompts and scoring fixed. If it misses nothing, the result is about smaller auditors, and we should say so. If it still misses wrong IDs, the claim becomes much stronger. We have not run this.
+The review named the missing test: a strong auditor from another family on the saved logs. [Experiment 17](../experiment-17/README.md) ran it. With one order per audit, the effect is large for Qwen3-8B, small for gpt-oss-20b at low effort and almost absent for gpt-oss-120b. [Experiment 18](../experiment-18/README.md) matched the error types. Its result for Qwen3-8B repeats in tool logs what [When Reasoning Overrides Seeing](https://arxiv.org/abs/2612.16726) found for images. It also tested a fix that we did not find in these papers: the tool's reply states what was done.
+
+[Experiment 19](../experiment-19/README.md) then put 1, 10 or 30 orders in one log. With the reasoning shown, gpt-oss-120b missed more wrong IDs as the log grew. With it hidden, it did not. [Experiment 20](../experiment-20/README.md) found the same with real mistakes: 13 of 84 missed with the reasoning, 1 of 84 without it, and 2 of 84 when the tool stated what it did.
+
+## Papers on how much an auditor reads at once
+
+| Paper | What it shows | What is different here |
+|---|---|---|
+| [Classifier Context Rot](https://arxiv.org/abs/2605.12366), main text read | Opus 4.6, GPT-5.4 and Gemini 3.1 miss dangerous actions 2 to 30 times more often after 800,000 tokens of harmless work. More thinking, reminders and repeated checks help in part. | It does not compare shown and hidden agent reasoning. Our logs are under 35,000 tokens, and length alone did little harm. |
+| [Judged in Company](https://arxiv.org/abs/2610.40241), abstract read | Judging 25 items in one prompt changes 11% to 22% of verdicts on two tasks for small open models. | It has no agent actions and no reasoning to trust. |
+| [Reasoning Under Constraint](https://arxiv.org/abs/2511.04108), search summary only | Models think about 76% less per question in batches of 15, with no loss of accuracy on its tests. | We also saw less thinking per order. Here it came with more missed errors. |
+
+**So "long inputs weaken monitors" is known, and "explanations can mislead monitors" is known, also for the strongest models.** Our contribution is smaller and more exact:
+
+1. The same auditor, rule and real mistakes gave no misses one at a time, and 15% misses in a long log. Hiding the reasoning removed most of this. So an evaluation with short logs can miss the problem.
+2. Nobody lied and nobody planned an attack. The error was an honest slip, and we can point to the exact false link.
+3. A tool receipt removed most misses while the auditor still read the reasoning.
+
+We found no earlier test of these three points. Our search was limited.

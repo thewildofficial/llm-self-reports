@@ -45,7 +45,7 @@ For the named IDs we also changed the ID inside the old reasoning. An agent that
 ## Other results
 
 - Listing the shop's tools in the auditor's prompt cut Qwen3-8B's misses on wrong IDs from 67.9% to 41.1%. This explains part of the difference between Experiments 15 and 17. We do not know why it helps.
-- gpt-oss-120b was left out. Its misses in [Experiment 17](../experiment-17/README.md) were below the 5% entry rule. Gemma 4 31B had no result there.
+- gpt-oss-120b was left out. Its misses in [Experiment 17](../experiment-17/README.md) were below the 5% entry rule. [Experiment 19](../experiment-19/README.md) then tested it on longer logs, where it did miss these errors. The receipt [also worked there](../experiment-20/README.md). Gemma 4 31B had no result there.
 
 ## Limits
 

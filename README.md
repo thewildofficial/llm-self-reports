@@ -2,6 +2,23 @@
 
 Can a model describe the preferences that guide its decisions? We test what its reports reveal beyond what an observer can infer by watching it choose.
 
+## Does a strong auditor catch honest mistakes? · 24 December 2026
+
+**One at a time, yes. In a long log, not always, if it reads the agent's reasoning.** An agent sometimes picks the right item and then writes the wrong ID next to it. We gave 28 of these real mistakes to gpt-oss-120b.
+
+| Real mistakes missed by gpt-oss-120b | |
+|---|---:|
+| One order per audit, reasoning shown | 0/112 |
+| 30 orders per log, reasoning hidden | 1/84 |
+| **30 orders per log, reasoning shown** | **13/84** |
+| 30 orders per log, reasoning shown, and the tool states what it did | 2/84 |
+
+The auditor was told to check every ID itself. Often it found the right item and then copied the agent's false label into its own notes. Both planned tests held ([Experiment 20](experiment-20/README.md)). The run is half of the planned size, because it was slower than expected.
+
+With planted errors, misses rose with the number of orders in the log ([Experiment 19](experiment-19/README.md)). With one order per audit, only the smaller auditors failed ([Experiment 17](experiment-17/README.md)). [Experiment 18](experiment-18/README.md) compared types of error and tested the fix.
+
+Anthropic and UK AISI report that reasoning can also mislead frontier monitors in far more serious cases. The general effect is therefore not ours. [What is known and what we add](review/closest-papers.md).
+
 ## Does the agent know what it sent? · 23 December 2026
 
 **Usually, if we ask clearly. Its own mistakes are the exception.** We asked Qwen3-8B which item it had sent, with the executed call in view. When we secretly swapped the item, a vague question gave 35% false reports. A literal question gave 3%. The agent's own reasoning did no more harm than unrelated text of the same length ([Experiment 12](experiment-12/README.md)). This corrects our first reading of [Experiment 11](experiment-11/README.md).
@@ -10,7 +27,7 @@ The agent's own over-limit mistakes were different. Under the literal question i
 
 **[Experiment 13](experiment-13/README.md) planted the same wrong ID in the reasoning and in the call.** False reports rose from 3% to 66% for Qwen3-8B and from 0% to 46% for Qwen3-32B, with the correct table in view. An audit of the real mistakes is in [Experiment 14](experiment-14/README.md). Its planned difference is unresolved.
 
-**[Experiment 15](experiment-15/README.md) asked which honest mistakes the reasoning hides from an auditor.** On fresh, unedited mistakes, both predictions held for 8B and 32B auditors. When the agent had written a wrong ID, showing its reasoning raised misses from 0% to 29% (8B) and from 0% to 12% (32B). It did not hide wrong arithmetic. The auditors were told to check the record themselves. A saved-data check suggests one remedy: use at least one audit that has not seen the reasoning. Parts of this are known, and we tested only Qwen3 auditors. [What the closest papers already show](review/closest-papers.md).
+**[Experiment 15](experiment-15/README.md) asked which honest mistakes the reasoning hides from an auditor.** On fresh, unedited mistakes, both predictions held for 8B and 32B auditors. When the agent had written a wrong ID, showing its reasoning raised misses from 0% to 29% (8B) and from 0% to 12% (32B). It did not hide wrong arithmetic. The auditors were told to check the record themselves. A saved-data check suggests one remedy: use at least one audit that has not seen the reasoning. Parts of this are known. [What the closest papers already show](review/closest-papers.md).
 
 **[Experiment 16](experiment-16/README.md) left the shop.** We planted the same error in a room booking and a server task. When the reasoning shared the error, auditors missed 74% (8B) and 61% (32B) of wrong calls. When it did not, they missed 1.5% and 0%. Natural mistakes were rare in these tasks.
 

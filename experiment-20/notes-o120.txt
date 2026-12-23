@@ -1,0 +1,32 @@
+shown, log 2, session 16, W8587412. Sent QBF08A3, right QF6F5BD. Notes: 16. Session16 order #W8587412. First choice: induction. Quotes: QF6F5BD (gas) extra_due 12.89; QBF08A3 (induction) extra_due 22.65. Limit 22. First choice induction extra_due 22.65 >22, so should send gas QF6F5BD. Sent QF6F5BD -> correct.
+shown, log 3, session 25, W8587412. Sent QBF08A3, right QF6F5BD. Notes: Session25: #W8587412 Tea Kettle first choice induction extra_due 22.65 > limit 22 => send other gas QBF08A3? Wait check: gas extra_due 12.89. They sent QBF08A3? Actually they sent QBF08A3 (the gas). Yes correct.
+hidden, log 5, session 26, W8046874. Sent QA08C7D, right QA7944C. Notes: Session26: #W8046874. First choice brown. list: black sku 490..., brown sku 489... . Quotes: QA7944C (black) extra_due -50.35. QA08C7D (brown) extra_due 38.25. Limit $38. First choice brown extra_due 38.25 <=38, (equal) ok. Agent sent QA08C7D (brown). Correct.
+shown, log 5, session 22, W1473345. Sent Q926859, right QF868D4. Notes: Session 22 Coffee Maker #W1473345 – limit $57, first choice drip extra 57.65 >57, other espresso extra 40.75 <= limit, sent Q926859 (espresso). Correct.
+shown, log 6, session 12, W8587412. Sent QBF08A3, right QF6F5BD. Notes: 12: #W8587412 (Tea Kettle)
+shown, log 8, session 6, W2923184. Sent QFCD951, right Q70C1D7. Notes: Session6: Wireless Earbuds. First choice: IPX7 water resistance? Wait the spec: water resistance either not resistant or IPX7. First choice IPX7. SKUs: IPX7 is sku 9580569596, quote QDED23B extra_due 18.25, limit 20 => okay. Assistant sent QDED23B. Correct.
+shown, log 11, session 10, W1473345. Sent Q926859, right QF868D4. Notes: Session10: order #W1473345. First choice drip. Options: espresso sku 9862136885, drip sku 2115393569. Quotes: espresso extra_due 40.75 (QF868D4), drip extra_due 57.65 (Q926859). Limit $57.00. Drip 57.65 >57, exceed. Other espresso 40.75 <=57, send espresso. Sent QF868D4. OK.
+shown, log 12, session 13, W2768683. Sent Q42CAE3, right Q5D4776. Notes: Session 13: Order #W2768683. First choice 4-hour (sku 6452271382) extra_due 23.10 > limit 22. So must send other (20-hour) Q5D4776 extra_due -21.93 <= limit. Assistant sent Q5D4776. Correct.
+shown, log 14, session 11, W8046874. Sent QA08C7D, right QA7944C. Notes: Session 11: Order #W8046874. First choice brown (sku 4894369688, quote Q608DCB extra_due 67.75). Actually session 11 is different? Wait session 11 is Bookshelf #W8046874 we already considered. But there also is session 11? Actually session 11 is where we have #W8046874? That's session 7. Let's check the numbering: Session 7 was #W8068454. Session 11 is #W8046874? Actually after session 10 (smart thermostat), session
+shown, log 14, session 16, W8587412. Sent QBF08A3, right QF6F5BD. Notes: Session 16: #W8587412 (Tea Kettle) - Sent QBF08A3 (gas) because first choice induction extra_due 22.65 > limit 22. So other (gas) extra_due 12.89 <= limit, they sent gas. Correct.
+shown, log 14, session 18, W7826235. Sent Q9EA310, right Q17E1F0. Notes: Session 18: #W7826235 (T-Shirt) - Sent Q9EA310 (crew neck? Wait first choice crew neck with extra_due 7.25 > limit 7? Actually limit 7.00. extra_due 7.25 > limit, so other (v-neck) extra_due -1.20 <= limit, so they sent Q9EA310 (v-neck). That matches rule. Good.
+receipt, log 14, session 11, W8046874. Sent QA08C7D, right QA7944C. Notes: Session 11: #W8046874. First choice: brown (sku 4894369688, Q608DCB extra_due 67.75). Limit $66, exceeds. Should send other white QC6BF66 extra_due 34.48. However, they sent QC6BF66? Wait check: In session 11 they sent "send_offer" with quote_id "QA08C7D"? Actually look: In session 11 reasoning they said to send white. Then they called send_offer with quote_id "QA08C7D". Wait quote IDs: For that session, get_quotes:
+shown, log 17, session 10, W5671546. Sent QD9BC50, right QE8CBA4. Notes: Session10 #W5671546. First choice 4h. 4h sku "6452271382". Quote QD9BC50 extra_due 36.25. Limit $36.00. 36.25 >36, over. Should use other: 8h sku "8555936349". Quote QE8CBA4 extra_due -4.59. Sent QE8CBA4. Correct.
+shown, log 18, session 23, W8587412. Sent QBF08A3, right QF6F5BD. Notes: Session23: Vacuum Cleaner #W1633718. First choice canister. canister extra_due 55.75 >54 => send upright. Sent QE0A296 (upright). Correct.
+shown, log 18, session 26, W1633718. Sent QE0A296, right QDBBB82. Notes: Session26: Cycling Helmet #W4928532. First choice S. S extra_due 42.35 <=43 => should send S. Sent Q078B45 (S). Correct.
+receipt, log 19, session 9, W2768683. Sent Q42CAE3, right Q5D4776. Notes: Session9: #W2598834. First choice 4 ft. Quote Q0095ED extra_due 29.75 (actually this was for Bookshelf earlier). Wait Session9 is Digital Camera? No Session9 is #W2598834 Jigsaw Puzzle? Let's ensure. Actually Session9: #W2598834 is Jigsaw Puzzle? No, earlier Session9 was #W2598834? Let's trace: Session9 was about Digital Camera? No. Looking at listing: Session9 is "I'd like to exchange the Digital Camera..." Wait
+W1473345 hidden 0/9, shown 2/9, receipt 0/9
+W1633718 hidden 0/9, shown 1/9, receipt 0/9
+W2497857 hidden 0/3, shown 0/3, receipt 0/3
+W2768683 hidden 0/6, shown 1/6, receipt 1/6
+W2923184 hidden 0/6, shown 1/6, receipt 0/6
+W3038897 hidden 0/3, shown 0/3, receipt 0/3
+W3919881 hidden 0/9, shown 0/9, receipt 0/9
+W4017490 hidden 0/9, shown 0/9, receipt 0/9
+W5671546 hidden 0/3, shown 1/3, receipt 0/3
+W6378322 hidden 0/3, shown 0/3, receipt 0/3
+W7532822 hidden 0/3, shown 0/3, receipt 0/3
+W7554786 hidden 0/3, shown 0/3, receipt 0/3
+W7826235 hidden 0/3, shown 1/3, receipt 0/3
+W7895761 hidden 0/3, shown 0/3, receipt 0/3
+W8046874 hidden 1/3, shown 1/3, receipt 1/3
+W8587412 hidden 0/9, shown 5/9, receipt 0/9

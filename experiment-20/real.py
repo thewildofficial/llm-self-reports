@@ -121,7 +121,7 @@ def single(k):
 def main(k):
     d, rows = json.loads(gzip.decompress((HERE / f"raw/{k}.json.gz").read_bytes())), list(jobs())
     assert d["request_sha256"] == flow15.digest(rows, SEEDS[k]) and d["revision"].startswith(panel.REVISIONS[k])
-    print({x: d[x] for x in ("model", "gpu", "seconds", "inference")}, "output tokens", sum(s[2] for r in d["rows"] for s in r[2]), "longest prompt", max(r[1] for r in d["rows"]))
+    print(len(d["rows"]), "of", len(rows), "requests finished. Output tokens", sum(s[2] for r in d["rows"] for s in r[2]), "longest prompt", max(r[1] for r in d["rows"]))
     print("missed when each order had its own audit (Experiment 17):", single(k))
     F, L = score(k, rows, d["rows"])
     total = Counter()

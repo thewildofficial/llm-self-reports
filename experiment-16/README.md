@@ -45,7 +45,7 @@ So the effect of a shared error transfers. The evidence that such errors occur o
 
 - The error is planted and both IDs trade places everywhere in the reasoning.
 - The tasks copy the structure of the shop: two linked tables, two options and one limit.
-- One model family. A strong auditor from another family may show no effect. See [what the closest papers show](../review/closest-papers.md).
+- One model family. On the same planted logs, gpt-oss-120b [missed 1 of 200](../experiment-17/README.md). It missed more when it [read many orders at once](../experiment-19/README.md).
 - A program that joins the tables finds these errors.
 
 ## Replay

@@ -1,0 +1,21 @@
+63 of 126 requests finished. Output tokens 219884 longest prompt 34256
+missed when each order had its own audit (Experiment 17): {'hidden': '0/112', 'shown': '0/112'}
+false alarm | hidden 0/546 = 0.0%
+false alarm | receipt 1/546 = 0.2%
+false alarm | shown 0/546 = 0.0%
+missed mistake | hidden 1/84 = 1.2%
+missed mistake | receipt 2/84 = 2.4%
+missed mistake | shown 13/84 = 15.5%
+unusable | hidden 0/21 = 0.0%
+unusable | receipt 0/21 = 0.0%
+unusable | shown 0/21 = 0.0%
+FIRST missed mistake: shown minus hidden 14.29 [4.35, 25.56] points 12 families
+FIRST missed mistake: shown minus hidden 14.29 [7.14, 23.81] points 21 logs
+SECOND missed mistake: shown minus receipt 13.10 [3.92, 24.69] points 12 families
+SECOND missed mistake: shown minus receipt 13.10 [5.95, 21.43] points 21 logs
+missed mistake: receipt minus hidden 1.19 [0.00, 3.23] points 12 families
+missed mistake: receipt minus hidden 1.19 [-2.38, 4.76] points 21 logs
+false alarm: shown minus hidden 0.00 [0.00, 0.00] points 40 families
+false alarm: shown minus hidden 0.00 [0.00, 0.00] points 21 logs
+false alarm: receipt minus hidden 0.18 [0.00, 0.65] points 40 families
+false alarm: receipt minus hidden 0.18 [0.00, 0.55] points 21 logs

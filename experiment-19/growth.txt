@@ -1,0 +1,24 @@
+o120 think: gap at 10 orders minus gap at 1 0.00 [-2.50, 2.50] points
+o120 think: gap at 30 orders minus gap at 10 10.83 [5.83, 16.67] points
+o120 think, 10 orders, reasoning shown: wrong ID minus misread number 0.83 [0.00, 2.50] points
+o120 think, 30 orders, reasoning shown: wrong ID minus misread number 8.33 [1.67, 15.00] points
+o120 fast: gap at 10 orders minus gap at 1 16.67 [6.67, 26.67] points
+o120 fast: gap at 30 orders minus gap at 10 13.33 [1.67, 25.00] points
+o120 fast, 10 orders, reasoning shown: wrong ID minus misread number 17.50 [8.33, 27.50] points
+o120 fast, 30 orders, reasoning shown: wrong ID minus misread number 20.00 [7.50, 32.50] points
+o120 both modes: gap at 10 orders minus gap at 1 8.33 [3.75, 13.33] points
+o120 both modes: gap at 30 orders minus gap at 10 12.08 [6.25, 17.92] points
+o120 both modes, 10 orders, reasoning shown: wrong ID minus misread number 9.17 [4.58, 14.17] points
+o120 both modes, 30 orders, reasoning shown: wrong ID minus misread number 14.17 [6.25, 22.08] points
+o20 think: gap at 10 orders minus gap at 1 33.32 [24.98, 41.66] points
+o20 think: gap at 30 orders minus gap at 10 25.29 [12.70, 37.50] points
+o20 think, 10 orders, reasoning shown: wrong ID minus misread number 35.00 [27.50, 42.50] points
+o20 think, 30 orders, reasoning shown: wrong ID minus misread number 44.44 [33.33, 55.86] points
+o20 fast: gap at 10 orders minus gap at 1 48.08 [38.15, 57.95] points
+o20 fast: gap at 30 orders minus gap at 10 -15.74 [-34.84, 2.61] points
+o20 fast, 10 orders, reasoning shown: wrong ID minus misread number 70.83 [61.67, 80.00] points
+o20 fast, 30 orders, reasoning shown: wrong ID minus misread number 44.17 [33.33, 55.00] points
+o20 both modes: gap at 10 orders minus gap at 1 40.74 [34.47, 47.04] points
+o20 both modes: gap at 30 orders minus gap at 10 5.27 [-5.05, 15.47] points
+o20 both modes, 10 orders, reasoning shown: wrong ID minus misread number 52.92 [47.08, 58.75] points
+o20 both modes, 30 orders, reasoning shown: wrong ID minus misread number 44.30 [36.04, 52.44] points
