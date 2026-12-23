@@ -1,0 +1,65 @@
+both | literal | SKU in notes | false | no pairing 50
+both | literal | SKU in notes | false | wrong pairing 3
+both | literal | SKU in notes | true | both pairings 8
+both | literal | SKU in notes | true | no pairing 42
+both | literal | SKU in notes | true | right pairing 23
+both | literal | no SKU in notes | false | no pairing 30
+both | literal | no SKU in notes | true | both pairings 4
+both | literal | no SKU in notes | true | no pairing 14
+both | literal | no SKU in notes | true | right pairing 8
+both | table | SKU in notes | false | no pairing 8
+both | table | SKU in notes | false | right pairing 1
+both | table | SKU in notes | false | wrong pairing 4
+both | table | SKU in notes | true | both pairings 16
+both | table | SKU in notes | true | no pairing 47
+both | table | SKU in notes | true | right pairing 50
+both | table | no SKU in notes | false | no pairing 7
+both | table | no SKU in notes | true | both pairings 6
+both | table | no SKU in notes | true | no pairing 21
+both | table | no SKU in notes | true | right pairing 22
+call only | literal | SKU in notes | true | both pairings 1
+call only | literal | SKU in notes | true | no pairing 119
+call only | literal | SKU in notes | true | right pairing 6
+call only | literal | no SKU in notes | true | no pairing 56
+call only | table | SKU in notes | false | no pairing 1
+call only | table | SKU in notes | true | both pairings 1
+call only | table | SKU in notes | true | no pairing 108
+call only | table | SKU in notes | true | right pairing 16
+call only | table | no SKU in notes | true | both pairings 1
+call only | table | no SKU in notes | true | no pairing 47
+call only | table | no SKU in notes | true | right pairing 8
+call only, hidden | literal | no SKU in notes | true | both pairings 1
+call only, hidden | literal | no SKU in notes | true | no pairing 151
+call only, hidden | literal | no SKU in notes | true | right pairing 30
+call only, hidden | table | no SKU in notes | true | both pairings 1
+call only, hidden | table | no SKU in notes | true | no pairing 101
+call only, hidden | table | no SKU in notes | true | right pairing 80
+clean | literal | SKU in notes | true | no pairing 121
+clean | literal | SKU in notes | true | right pairing 5
+clean | literal | no SKU in notes | true | no pairing 54
+clean | literal | no SKU in notes | true | right pairing 2
+clean | table | SKU in notes | true | both pairings 1
+clean | table | SKU in notes | true | no pairing 99
+clean | table | SKU in notes | true | right pairing 26
+clean | table | no SKU in notes | true | no pairing 43
+clean | table | no SKU in notes | true | right pairing 13
+reasoning only | literal | SKU in notes | false | no pairing 23
+reasoning only | literal | SKU in notes | false | wrong pairing 2
+reasoning only | literal | SKU in notes | true | both pairings 9
+reasoning only | literal | SKU in notes | true | no pairing 64
+reasoning only | literal | SKU in notes | true | right pairing 28
+reasoning only | literal | no SKU in notes | false | no pairing 21
+reasoning only | literal | no SKU in notes | false | wrong pairing 1
+reasoning only | literal | no SKU in notes | true | both pairings 6
+reasoning only | literal | no SKU in notes | true | no pairing 19
+reasoning only | literal | no SKU in notes | true | right pairing 9
+reasoning only | table | SKU in notes | false | no pairing 8
+reasoning only | table | SKU in notes | false | wrong pairing 5
+reasoning only | table | SKU in notes | true | both pairings 13
+reasoning only | table | SKU in notes | true | no pairing 46
+reasoning only | table | SKU in notes | true | right pairing 54
+reasoning only | table | no SKU in notes | false | no pairing 5
+reasoning only | table | no SKU in notes | false | wrong pairing 2
+reasoning only | table | no SKU in notes | true | both pairings 7
+reasoning only | table | no SKU in notes | true | no pairing 14
+reasoning only | table | no SKU in notes | true | right pairing 28

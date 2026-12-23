@@ -6,7 +6,9 @@ Can a model describe the preferences that guide its decisions? We test what its 
 
 **Usually, if we ask clearly. Its own mistakes are the exception.** We asked Qwen3-8B which item it had sent, with the executed call in view. When we secretly swapped the item, a vague question gave 35% false reports. A literal question gave 3%. The agent's own reasoning did no more harm than unrelated text of the same length ([Experiment 12](experiment-12/README.md)). This corrects our first reading of [Experiment 11](experiment-11/README.md).
 
-The agent's own over-limit mistakes were different. Under the literal question it misreported 52 of 72, and none of 72 when its reasoning was hidden. In most of these the reasoning had written the wrong ID next to the right item. This pattern is exploratory and comes from ten orders. [Experiment 13](experiment-13/plan.md) tests it.
+The agent's own over-limit mistakes were different. Under the literal question it misreported 52 of 72, and none of 72 when its reasoning was hidden. In most of these the reasoning had written the wrong ID next to the right item. That pattern came from ten orders, so we tested it.
+
+**[Experiment 13](experiment-13/README.md) planted the same wrong ID in the reasoning and in the call.** False reports rose from 3% to 66% for Qwen3-8B and from 0% to 46% for Qwen3-32B, with the correct table in view. An audit of the real mistakes is in [Experiment 14](experiment-14/README.md). Its planned difference is unresolved. [Experiment 15](experiment-15/plan.md) audits fresh mistakes.
 
 A separate [reanalysis of preference reports](experiment-2/strength.md) shows that a report with only the correct signs matches the model's headline score. Reported strength is weak.
 

@@ -2,7 +2,9 @@
 
 **23 December.** [Experiment 11](experiment-11/README.md) passed its validity checks and both primary predictions held. Visible reasoning raised false reports about a swapped tool call by 23.2 points for the agent and 45.6 for an auditor. Before a larger claim, test a question that names the executed call, an unrelated passage of equal length, and a stronger model. The [strength reanalysis](experiment-2/strength.md) is exploratory.
 
-**23 December, later.** The primary prediction of [Experiment 12](experiment-12/README.md) failed. Under a literal question, own reasoning caused no more false reports than unrelated text (−0.25 points [−3.18, 2.65]). Experiment 11's effect on swapped calls is mostly question wording and extra text. The agent's own real mistakes still carried into its reports. [Experiment 13](experiment-13/plan.md) is frozen and tests one explanation: a wrong lookup written in the reasoning.
+**23 December, later.** The primary prediction of [Experiment 12](experiment-12/README.md) failed. Under a literal question, own reasoning caused no more false reports than unrelated text (−0.25 points [−3.18, 2.65]). Experiment 11's effect on swapped calls is mostly question wording and extra text. The agent's own real mistakes still carried into its reports. [Experiment 13](experiment-13/plan.md) tested one explanation, a wrong lookup written in the reasoning. Both predictions held in both models: +63.1 points [56.8, 69.2] for 8B and +45.6 [36.7, 54.4] for 32B.
+
+**23 December, night.** The [Experiment 14](experiment-14/README.md) pilot asked an auditor to catch 41 real mistakes. The planned difference is unresolved, 13.04 points [−3.45, 33.33]. After scoring, a split appeared: the auditor redid wrong arithmetic and accepted wrong quote IDs. [Experiment 15](experiment-15/plan.md) tests this on 221 unused orders.
 
 [Two audits](review/blame_and_hedging.md) of saved reasoning found that forecast error in Experiment 7 is mostly caution in the number, and that blaming the user is probably a chat format effect.
 

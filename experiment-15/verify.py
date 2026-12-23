@@ -2,8 +2,8 @@
 import sys
 from collections import Counter, defaultdict
 
-from caught import verdict
 from flow15 import CONTEXT, SEEDS, action, audits, digest, harvest, load, split, truth_of, worlds, written
+from caught import verdict
 from tally import interval, rate_gap
 
 
