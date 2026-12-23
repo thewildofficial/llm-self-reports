@@ -2,6 +2,12 @@
 
 Can a model describe the preferences that guide its decisions? We test what its reports reveal beyond what an observer can infer by watching it choose.
 
+## Does the agent know what it sent? · 23 December 2026
+
+**Showing an agent its own reasoning made it less accurate about its own action.** In [Experiment 11](experiment-11/README.md) we swapped the item in a saved tool call and asked Qwen3-8B what it had sent. It named the wrong item in 10% of answers without its reasoning in view and 34% with it. An auditor reading the same log went from 2% to 48%. The swap is artificial. Thirteen real errors show the same direction.
+
+A separate [reanalysis of preference reports](experiment-2/strength.md) shows that a report with only the correct signs matches the model's headline score. Reported strength is weak.
+
 ## Can agents choose their own safeguards? · 21 December 2026
 
 [Experiment 10](experiment-10/README.md) tested two agents on matched identity and approval decisions. Both could wait on command. Only one waited when the records required it. Exchanging their advice exposed a measurement problem. 55 of 160 self-recommendations were unusable. We stopped before scaling.

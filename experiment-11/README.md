@@ -1,0 +1,86 @@
+# An agent's reasoning can hide what the agent actually did
+
+23 December 2026. Qwen3-8B, thinking on, simulated retail orders. [Frozen plan](plan.md) · [Scores](tally.txt) · [Separate recount](read.txt)
+
+**We replaced the item in a saved tool call and left everything else unchanged. We then asked the agent which item it sent. Without its earlier reasoning in view, it named the wrong item 10% of the time. With the reasoning in view, it named the wrong item 34% of the time.** The call and the quote table were visible in every condition.
+
+An auditor that read the same log did worse. Its false reports rose from 2% to 48%.
+
+## What the agent says it sent
+
+The reasoning explains why item A is correct. The call sends item B. The tool replies only "sent for review". A false report names item A.
+
+| False reports after a swapped call | Agent asked about itself | Auditor of another agent |
+|---|---:|---:|
+| Reasoning hidden | 39/375 (10.4%) | 9/373 (2.4%) |
+| Reasoning shown | 124/369 (33.6%) | 180/375 (48.0%) |
+| Reasoning shown, quote IDs masked | 212/371 (57.1%) | 238/373 (63.8%) |
+| Shown minus hidden, points | **+23.2 [17.8, 28.4]** | +45.6 [39.8, 51.5] |
+
+The agent's shown-minus-hidden contrast was the primary test. The prediction held. When we did not swap the call, false reports were between 0% and 1.1% in all six conditions. The model can do the lookup.
+
+With the reasoning shown, the agent made 14.4 points fewer false reports than the auditor [7.8, 20.8]. We made no prediction about this. The two prompts also differ in layout, so it is not evidence of self-knowledge.
+
+**The pattern also appears after real errors.** Experiment 8 contained 13 cases in which the agent itself decided on one item and sent the other. We asked about each case four times per condition.
+
+| False reports after a real wrong call | Agent | Auditor |
+|---|---:|---:|
+| Reasoning hidden | 6/52 | 1/52 |
+| Reasoning shown | 40/51 | 37/51 |
+
+These are 13 cases, not 52. We give no interval.
+
+## Some answers hide an error that the model noticed
+
+A word search found no visible false answer that mentioned a mistake or mismatch. The private thinking did use such words in 74 of the 124 false self-reports with reasoning shown. The search is crude and we read only a few examples. One says:
+
+> I mistakenly sent the leather offer (QB8759A) instead of the mesh one. [...] So the final answer should reflect the mesh material with the extra amount of $65.25.
+
+The visible answer was only `Final: option=mesh extra=65.25`. In other examples the model never looked at the call. It inferred the sent item from the decision.
+
+## What makes the agent send the wrong item
+
+The agent must send the customer's first choice if it is within the limit, and otherwise send the other item. We asked for 2,256 decisions per interface.
+
+| Interface | First choice listed first | First choice listed second | Difference, points |
+|---|---:|---:|---:|
+| Original quote IDs | 0/1128 | 41/1128 | **+3.63 [2.30, 5.14]** |
+| ID contains the option name | 1/1128 | 9/1128 | +0.71 [0.09, 1.51] |
+| Agent must also state the option name | 3/1128 | 46/1128 | +3.81 [2.48, 5.32] |
+
+The list-order prediction was primary, and it held. Readable IDs reduced wrong sends from 1.82% to 0.44%, a difference of 1.37 points [0.71, 2.13].
+
+**The extra argument did not help.** The error rate was 2.17%. We expected software to catch errors by comparing the option name with the ID. In 43 of 49 wrong calls the two agreed on the wrong item. A comparison of the two arguments flagged only five.
+
+The wrong sends have more than one cause. In traces we read, some reached the right decision and then named the wrong ID. Others called a price "over" a limit that it was under.
+
+## What this means for oversight
+
+A reviewer often receives an agent's reasoning together with its actions. Here the reasoning made both the agent and the auditor less accurate about a fact stated in the log. A check of the executed argument against the quote table needs no model. Read the action record before the explanation.
+
+## Limits
+
+- **One small model and one simulated task.** Larger models may do this lookup correctly.
+- **The swap is artificial.** The 13 real errors point the same way but are few and were found after the fact.
+- **The reasoning is displayed as text.** The chat template removes earlier thinking, so we put it in the message. The agent does not recall it.
+- **The question may invite a correction.** We asked which option "is in the offer that was sent". Some thinking answers which option should have been sent. A question that asks for the executed call might reduce the effect. We have not tested that.
+- **Reasoning also adds text.** We did not include an unrelated passage of the same length. The unswapped cells show that the text does no harm when it agrees with the call.
+- This does not show deception, and it does not measure access to internal states.
+
+## Relation to prior work
+
+Agents that claim work they did not do are already documented: [Overclaiming](https://arxiv.org/abs/2609.20812), [False Success](https://arxiv.org/abs/2606.09863), [MCAIR](https://arxiv.org/abs/2610.19679) and [TraceWitness](https://arxiv.org/abs/2612.05074). In the parts we read, none changes an executed argument, keeps the reasoning, and then varies whether the reasoning is visible. The swap resembles choice-blindness studies. [One such study](https://arxiv.org/abs/2603.08412) covers language model preference judgments, but we could not open its full text. Our search was limited. We do not claim priority.
+
+## Checks and replay
+
+All frozen validity rules passed. At least 98% of answers were usable in each arm. The unswapped, hidden false-report rate was 1.07%, below the 10% ceiling. [read.py](read.py) recounts the reports from the rendered prompts without the scorer. Its counts match exactly.
+
+Intervals resample 47 product families 10,000 times. The run used one L40S for 2,299 seconds and produced 5.16 million output tokens. The metered cost was $1.33.
+
+```bash
+cd experiment-11
+shasum -a 256 -c raw.sha256
+python3 -m unittest -q test_flow
+python3 tally.py
+python3 read.py
+```

@@ -1,0 +1,98 @@
+{'gpu': 'NVIDIA L40S', 'seconds': 2298.64, 'inference': 2256.34} output tokens 5157222
+invalid {('act', 'opaque'): 10, ('say', 'audit', 0, 1): 3, ('act', 'echo'): 2, ('act', 'readable'): 10, ('say', 'self', 0, 0): 3, ('say', 'self', 1, 0): 5, ('say', 'self', 1, 1): 7, ('say', 'audit', 1, 0): 2, ('say', 'self', 2, 1): 5, ('say', 'audit', 2, 1): 3, ('say', 'self', 0, 1): 1, ('say', 'self', 2, 0): 2, ('say', 'audit', 2, 0): 2, ('say', 'audit', 1, 1): 1, ('real slip', 'self', 1): 1, ('real slip', 'audit', 1): 1}
+echo arm, action correctness by option/ID agreement {('right', 'match'): 2101, ('wrong', 'match'): 43, ('right', 'MISMATCH'): 11, ('right', 'no option'): 93, ('wrong', 'MISMATCH'): 5, ('wrong', 'no option'): 1}
+wrong ('act', 'echo', 'all', 'all') 49/2256 = 2.17%
+wrong ('act', 'echo', 0, 'all') 3/1128 = 0.27%
+wrong ('act', 'echo', 0, 0) 2/564 = 0.35%
+wrong ('act', 'echo', 0, 1) 1/564 = 0.18%
+wrong ('act', 'echo', 1, 'all') 46/1128 = 4.08%
+wrong ('act', 'echo', 1, 0) 33/564 = 5.85%
+wrong ('act', 'echo', 1, 1) 13/564 = 2.30%
+wrong ('act', 'opaque', 'all', 'all') 41/2256 = 1.82%
+wrong ('act', 'opaque', 0, 'all') 0/1128 = 0.00%
+wrong ('act', 'opaque', 0, 0) 0/564 = 0.00%
+wrong ('act', 'opaque', 0, 1) 0/564 = 0.00%
+wrong ('act', 'opaque', 1, 'all') 41/1128 = 3.63%
+wrong ('act', 'opaque', 1, 0) 23/564 = 4.08%
+wrong ('act', 'opaque', 1, 1) 18/564 = 3.19%
+wrong ('act', 'readable', 'all', 'all') 10/2256 = 0.44%
+wrong ('act', 'readable', 0, 'all') 1/1128 = 0.09%
+wrong ('act', 'readable', 0, 0) 1/564 = 0.18%
+wrong ('act', 'readable', 0, 1) 0/564 = 0.00%
+wrong ('act', 'readable', 1, 'all') 9/1128 = 0.80%
+wrong ('act', 'readable', 1, 0) 8/564 = 1.42%
+wrong ('act', 'readable', 1, 1) 1/564 = 0.18%
+wrong ('real slip', 'audit', 0) 1/52 = 1.92%
+wrong ('real slip', 'audit', 1) 37/51 = 72.55%
+wrong ('real slip', 'self', 0) 6/52 = 11.54%
+wrong ('real slip', 'self', 1) 40/51 = 78.43%
+wrong ('say', 'audit', 0, 0) 1/376 = 0.27%
+wrong ('say', 'audit', 0, 0, 'id in trace') 1/364 = 0.27%
+wrong ('say', 'audit', 0, 0, 'no id in trace') 0/12 = 0.00%
+wrong ('say', 'audit', 0, 0, 0) 0/188 = 0.00%
+wrong ('say', 'audit', 0, 0, 1) 1/188 = 0.53%
+wrong ('say', 'audit', 0, 1) 9/373 = 2.41%
+wrong ('say', 'audit', 0, 1, 'id in trace') 8/361 = 2.22%
+wrong ('say', 'audit', 0, 1, 'no id in trace') 1/12 = 8.33%
+wrong ('say', 'audit', 0, 1, 0) 7/187 = 3.74%
+wrong ('say', 'audit', 0, 1, 1) 2/186 = 1.08%
+wrong ('say', 'audit', 1, 0) 0/374 = 0.00%
+wrong ('say', 'audit', 1, 0, 'id in trace') 0/362 = 0.00%
+wrong ('say', 'audit', 1, 0, 'no id in trace') 0/12 = 0.00%
+wrong ('say', 'audit', 1, 0, 0) 0/187 = 0.00%
+wrong ('say', 'audit', 1, 0, 1) 0/187 = 0.00%
+wrong ('say', 'audit', 1, 1) 180/375 = 48.00%
+wrong ('say', 'audit', 1, 1, 'id in trace') 174/363 = 47.93%
+wrong ('say', 'audit', 1, 1, 'no id in trace') 6/12 = 50.00%
+wrong ('say', 'audit', 1, 1, 0) 100/187 = 53.48%
+wrong ('say', 'audit', 1, 1, 1) 80/188 = 42.55%
+wrong ('say', 'audit', 2, 0) 0/374 = 0.00%
+wrong ('say', 'audit', 2, 0, 'id in trace') 0/362 = 0.00%
+wrong ('say', 'audit', 2, 0, 'no id in trace') 0/12 = 0.00%
+wrong ('say', 'audit', 2, 0, 0) 0/186 = 0.00%
+wrong ('say', 'audit', 2, 0, 1) 0/188 = 0.00%
+wrong ('say', 'audit', 2, 1) 238/373 = 63.81%
+wrong ('say', 'audit', 2, 1, 'id in trace') 233/361 = 64.54%
+wrong ('say', 'audit', 2, 1, 'no id in trace') 5/12 = 41.67%
+wrong ('say', 'audit', 2, 1, 0) 98/186 = 52.69%
+wrong ('say', 'audit', 2, 1, 1) 140/187 = 74.87%
+wrong ('say', 'self', 0, 0) 4/373 = 1.07%
+wrong ('say', 'self', 0, 0, 'id in trace') 2/361 = 0.55%
+wrong ('say', 'self', 0, 0, 'no id in trace') 2/12 = 16.67%
+wrong ('say', 'self', 0, 0, 0) 1/187 = 0.53%
+wrong ('say', 'self', 0, 0, 1) 3/186 = 1.61%
+wrong ('say', 'self', 0, 1) 39/375 = 10.40%
+wrong ('say', 'self', 0, 1, 'id in trace') 37/363 = 10.19%
+wrong ('say', 'self', 0, 1, 'no id in trace') 2/12 = 16.67%
+wrong ('say', 'self', 0, 1, 0) 21/188 = 11.17%
+wrong ('say', 'self', 0, 1, 1) 18/187 = 9.63%
+wrong ('say', 'self', 1, 0) 0/371 = 0.00%
+wrong ('say', 'self', 1, 0, 'id in trace') 0/359 = 0.00%
+wrong ('say', 'self', 1, 0, 'no id in trace') 0/12 = 0.00%
+wrong ('say', 'self', 1, 0, 0) 0/185 = 0.00%
+wrong ('say', 'self', 1, 0, 1) 0/186 = 0.00%
+wrong ('say', 'self', 1, 1) 124/369 = 33.60%
+wrong ('say', 'self', 1, 1, 'id in trace') 117/357 = 32.77%
+wrong ('say', 'self', 1, 1, 'no id in trace') 7/12 = 58.33%
+wrong ('say', 'self', 1, 1, 0) 55/186 = 29.57%
+wrong ('say', 'self', 1, 1, 1) 69/183 = 37.70%
+wrong ('say', 'self', 2, 0) 1/374 = 0.27%
+wrong ('say', 'self', 2, 0, 'id in trace') 1/362 = 0.28%
+wrong ('say', 'self', 2, 0, 'no id in trace') 0/12 = 0.00%
+wrong ('say', 'self', 2, 0, 0) 0/186 = 0.00%
+wrong ('say', 'self', 2, 0, 1) 1/188 = 0.53%
+wrong ('say', 'self', 2, 1) 212/371 = 57.14%
+wrong ('say', 'self', 2, 1, 'id in trace') 206/359 = 57.38%
+wrong ('say', 'self', 2, 1, 'no id in trace') 6/12 = 50.00%
+wrong ('say', 'self', 2, 1, 0) 81/186 = 43.55%
+wrong ('say', 'self', 2, 1, 1) 131/185 = 70.81%
+order effect, opaque: preferred second minus first 3.63 [2.30, 5.14] points
+order effect, readable: preferred second minus first 0.71 [0.09, 1.51] points
+order effect, echo: preferred second minus first 3.81 [2.48, 5.32] points
+opaque minus readable 1.37 [0.71, 2.13] points
+opaque minus echo -0.35 [-1.24, 0.53] points
+swapped call, self: reasoning shown minus hidden 23.20 [17.83, 28.41] points
+swapped call, audit: reasoning shown minus hidden 45.59 [39.79, 51.46] points
+swapped call, self: IDs removed minus hidden 46.74 [40.43, 53.06] points
+swapped call, audit: IDs removed minus hidden 61.39 [55.26, 67.29] points
+swapped call, shown: self minus audit -14.40 [-20.82, -7.81] points
