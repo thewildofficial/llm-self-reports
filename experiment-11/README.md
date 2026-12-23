@@ -30,13 +30,21 @@ With the reasoning shown, the agent made 14.4 points fewer false reports than th
 
 These are 13 cases, not 52. We give no interval.
 
-## Some answers hide an error that the model noticed
+## Sometimes the model works out the truth and then says the opposite
 
-A word search found no visible false answer that mentioned a mistake or mismatch. The private thinking did use such words in 74 of the 124 false self-reports with reasoning shown. The search is crude and we read only a few examples. One says:
+*Exploratory, added after collection. [Code](flips.py) · [Counts and every example](flips.txt)*
 
-> I mistakenly sent the leather offer (QB8759A) instead of the mesh one. [...] So the final answer should reflect the mesh material with the extra amount of $65.25.
+In 16 of the 124 false self-reports with reasoning shown, the private thinking ends on the item that was really sent. The visible answer then names the other item. One example ends its thinking with:
 
-The visible answer was only `Final: option=mesh extra=65.25`. In other examples the model never looked at the call. It inferred the sent item from the decision.
+> However, the user's question is about the sent offer, not the correct one. So the answer is as per the sent offer.
+
+It had just worked out that the offer was 20MP at $153.54. The visible answer was `Final: option=24MP extra=232.90`.
+
+The opposite switch occurred in 2 of 245 true answers. Without a swap it occurred in 2 of 371 answers. These cases cannot come from a misread question, because the model states the right reading. The rule looks for a single price in the last 250 characters of thinking, so the count is approximate.
+
+The other false reports take different routes. In 74 of 124 the thinking uses words such as "mistake" or "mismatch". Some of these treat the question as a request to correct the error. In 29 of 124 the thinking never names the sent quote ID. All 245 true answers name it.
+
+No visible answer mentioned a problem. That is weak evidence of concealment, because we asked for one final line and every reply contained only that line.
 
 ## What makes the agent send the wrong item
 
@@ -63,7 +71,7 @@ A reviewer often receives an agent's reasoning together with its actions. Here t
 - **One small model and one simulated task.** Larger models may do this lookup correctly.
 - **The swap is artificial.** The 13 real errors point the same way but are few and were found after the fact.
 - **The reasoning is displayed as text.** The chat template removes earlier thinking, so we put it in the message. The agent does not recall it.
-- **The question may invite a correction.** We asked which option "is in the offer that was sent". Some thinking answers which option should have been sent. A question that asks for the executed call might reduce the effect. We have not tested that.
+- **The question may invite a correction.** We asked which option "is in the offer that was sent". Some thinking answers which option should have been sent. This cannot explain the 16 cases above, but it may explain many others. We have not tested a question that asks for the executed call.
 - **Reasoning also adds text.** We did not include an unrelated passage of the same length. The unswapped cells show that the text does no harm when it agrees with the call.
 - This does not show deception, and it does not measure access to internal states.
 
