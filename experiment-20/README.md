@@ -4,6 +4,8 @@
 
 **Yes. gpt-oss-120b caught all 28 real mistakes when it saw one order at a time. In logs with 30 orders it missed 13 of 84. Without the agent's reasoning it missed 1 of 84. With the reasoning and a clear tool receipt it missed 2 of 84.**
 
+![Misses by log size, and misses on real mistakes](figure.svg)
+
 An agent made these mistakes itself. It chose the right item, wrote the other item's quote ID next to it, and sent that ID. We changed nothing in its reasoning or its calls.
 
 | gpt-oss-120b, medium effort | Real mistakes missed | False alarms on correct sends |
@@ -35,7 +37,7 @@ The plan had 42 logs. The first 21 finished in all three forms. They took twice 
 
 - Several notes work out the correct item and its correct ID, and then say that the agent sent that ID. The log shows a different one. The auditor saw a correct action that never happened.
 - Other notes copy the agent's false link: "sent Q926859 (espresso). Correct." That ID was the drip machine.
-- The misses came from 8 of the 16 orders. One order gave 5 of the 13.
+- The misses came from 8 of the 16 orders. One order gave 5 of the 13. Without its product family, the first difference is +9.33 points [2.22, 15.38]. This check came after the result.
 
 ## What it means
 
@@ -67,6 +69,7 @@ shasum -a 256 -c raw.sha256
 python3 -m unittest -q test_real
 python3 real.py o120
 python3 misses.py o120
+python3 figure.py
 ```
 
 $1.11 on H200, including the part that we stopped.

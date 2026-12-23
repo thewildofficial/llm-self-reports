@@ -13,6 +13,8 @@ Can a model describe the preferences that guide its decisions? We test what its 
 | **30 orders per log, reasoning shown** | **13/84** |
 | 30 orders per log, reasoning shown, and the tool states what it did | 2/84 |
 
+![Misses by log size, and misses on real mistakes](experiment-20/figure.svg)
+
 The auditor was told to check every ID itself. Often it found the right item and then copied the agent's false label into its own notes. Both planned tests held ([Experiment 20](experiment-20/README.md)). The run is half of the planned size, because it was slower than expected.
 
 With planted errors, misses rose with the number of orders in the log ([Experiment 19](experiment-19/README.md)). With one order per audit, only the smaller auditors failed ([Experiment 17](experiment-17/README.md)). [Experiment 18](experiment-18/README.md) compared types of error and tested the fix.

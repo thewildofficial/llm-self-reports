@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 330" font-family="system-ui,sans-serif" font-size="13" fill="#1f2328">
+<rect width="820" height="330" fill="#ffffff"/>
+<text x="16" y="26" fill="#1f2328" text-anchor="start" font-weight="600">Planted errors: misses grow with the log</text>
+<text x="16" y="46" fill="#59636e" text-anchor="start" font-weight="400">Wrong IDs missed by gpt-oss-120b, both effort levels</text>
+<line x1="56" x2="310" y1="270" y2="270" stroke="#d1d9e0"/>
+<text x="48" y="274" fill="#59636e" text-anchor="end" font-weight="400">0%</text>
+<line x1="56" x2="310" y1="200" y2="200" stroke="#d1d9e0"/>
+<text x="48" y="204" fill="#59636e" text-anchor="end" font-weight="400">10%</text>
+<line x1="56" x2="310" y1="130" y2="130" stroke="#d1d9e0"/>
+<text x="48" y="134" fill="#59636e" text-anchor="end" font-weight="400">20%</text>
+<line x1="56" x2="310" y1="60" y2="60" stroke="#d1d9e0"/>
+<text x="48" y="64" fill="#59636e" text-anchor="end" font-weight="400">30%</text>
+<text x="80" y="292" fill="#59636e" text-anchor="middle" font-weight="400">1</text>
+<text x="183" y="292" fill="#59636e" text-anchor="middle" font-weight="400">10</text>
+<text x="286" y="292" fill="#59636e" text-anchor="middle" font-weight="400">30</text>
+<text x="183" y="314" fill="#59636e" text-anchor="middle" font-weight="400">Orders in one log</text>
+<polyline fill="none" stroke="#8c959f" stroke-width="2" points="80,270.0 183,267.1 286,267.1"/>
+<circle cx="80" cy="270.0" r="4.5" fill="#8c959f" stroke="#fff" stroke-width="2"/>
+<circle cx="183" cy="267.1" r="4.5" fill="#8c959f" stroke="#fff" stroke-width="2"/>
+<circle cx="286" cy="267.1" r="4.5" fill="#8c959f" stroke="#fff" stroke-width="2"/>
+<text x="298" y="261.0833333333333" fill="#1f2328" text-anchor="start" font-weight="600">0.4%</text>
+<text x="298" y="276.0833333333333" fill="#59636e" text-anchor="start" font-weight="400">reasoning hidden</text>
+<polyline fill="none" stroke="#4a3aa7" stroke-width="2" points="80,261.2 183,200.0 286,115.4"/>
+<circle cx="80" cy="261.2" r="4.5" fill="#4a3aa7" stroke="#fff" stroke-width="2"/>
+<circle cx="183" cy="200.0" r="4.5" fill="#4a3aa7" stroke="#fff" stroke-width="2"/>
+<circle cx="286" cy="115.4" r="4.5" fill="#4a3aa7" stroke="#fff" stroke-width="2"/>
+<text x="298" y="109.41666666666669" fill="#1f2328" text-anchor="start" font-weight="600">22.1%</text>
+<text x="298" y="124.41666666666669" fill="#59636e" text-anchor="start" font-weight="400">reasoning shown</text>
+<text x="440" y="26" fill="#1f2328" text-anchor="start" font-weight="600">Real mistakes, medium effort</text>
+<text x="440" y="46" fill="#59636e" text-anchor="start" font-weight="400">The agent's own errors, not changed</text>
+<text x="440" y="76" fill="#1f2328" text-anchor="start" font-weight="400">One order, reasoning shown*</text>
+<rect x="440" y="84" width="2.0" height="16" rx="3" fill="#8c959f"/>
+<text x="450" y="97" fill="#1f2328" text-anchor="start" font-weight="400">0.0%  (0 of 112)</text>
+<text x="440" y="126" fill="#1f2328" text-anchor="start" font-weight="400">30 orders, reasoning hidden</text>
+<rect x="440" y="134" width="15.5" height="16" rx="3" fill="#8c959f"/>
+<text x="463.4761904761905" y="147" fill="#1f2328" text-anchor="start" font-weight="400">1.2%  (1 of 84)</text>
+<text x="440" y="176" fill="#1f2328" text-anchor="start" font-weight="400">30 orders, reasoning shown</text>
+<rect x="440" y="184" width="201.2" height="16" rx="3" fill="#4a3aa7"/>
+<text x="649.1904761904761" y="197" fill="#1f2328" text-anchor="start" font-weight="400">15.5%  (13 of 84)</text>
+<text x="440" y="226" fill="#1f2328" text-anchor="start" font-weight="400">30 orders, shown, with receipt</text>
+<rect x="440" y="234" width="31.0" height="16" rx="3" fill="#8c959f"/>
+<text x="478.95238095238096" y="247" fill="#1f2328" text-anchor="start" font-weight="400">2.4%  (2 of 84)</text>
+<text x="440" y="292" fill="#59636e" text-anchor="start" font-weight="400">* From Experiment 17, with a slightly different question.</text>
+</svg>
