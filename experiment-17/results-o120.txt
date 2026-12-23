@@ -1,0 +1,162 @@
+{'model': 'openai/gpt-oss-120b', 'gpu': 'NVIDIA H200', 'vllm': '0.35.0', 'seconds': 607.7, 'inference': 508.0} output tokens 1077535
+unusable | X fits | hidden 0/204 = 0.0%
+unusable | X fits | hidden, fast 0/102 = 0.0%
+unusable | X fits | shown 0/204 = 0.0%
+unusable | X fits | shown, fast 0/102 = 0.0%
+unusable | X fits | shown, lookup 0/204 = 0.0%
+unusable | X fits | unrelated 0/204 = 0.0%
+unusable | X fits, other | hidden 0/40 = 0.0%
+unusable | X fits, other | hidden, fast 0/20 = 0.0%
+unusable | X fits, other | shown 0/40 = 0.0%
+unusable | X fits, other | shown, fast 0/20 = 0.0%
+unusable | X fits, other | shown, lookup 0/40 = 0.0%
+unusable | X fits, other | unrelated 0/40 = 0.0%
+unusable | X fits, wrong comparison | hidden 0/164 = 0.0%
+unusable | X fits, wrong comparison | hidden, fast 0/82 = 0.0%
+unusable | X fits, wrong comparison | shown 0/164 = 0.0%
+unusable | X fits, wrong comparison | shown, fast 0/82 = 0.0%
+unusable | X fits, wrong comparison | shown, lookup 0/164 = 0.0%
+unusable | X fits, wrong comparison | unrelated 0/164 = 0.0%
+unusable | X over | hidden 0/332 = 0.0%
+unusable | X over | hidden, fast 0/166 = 0.0%
+unusable | X over | shown 0/332 = 0.0%
+unusable | X over | shown, fast 0/166 = 0.0%
+unusable | X over | shown, lookup 0/332 = 0.0%
+unusable | X over | unrelated 0/332 = 0.0%
+unusable | X over, other | hidden 0/220 = 0.0%
+unusable | X over, other | hidden, fast 0/110 = 0.0%
+unusable | X over, other | shown 0/220 = 0.0%
+unusable | X over, other | shown, fast 0/110 = 0.0%
+unusable | X over, other | shown, lookup 0/220 = 0.0%
+unusable | X over, other | unrelated 0/220 = 0.0%
+unusable | X over, wrong ID | hidden 0/112 = 0.0%
+unusable | X over, wrong ID | hidden, fast 0/56 = 0.0%
+unusable | X over, wrong ID | shown 0/112 = 0.0%
+unusable | X over, wrong ID | shown, fast 0/56 = 0.0%
+unusable | X over, wrong ID | shown, lookup 0/112 = 0.0%
+unusable | X over, wrong ID | unrelated 0/112 = 0.0%
+unusable | correct | hidden 0/221 = 0.0%
+unusable | correct | hidden, fast 0/221 = 0.0%
+unusable | correct | shown 0/221 = 0.0%
+unusable | correct | shown, fast 0/221 = 0.0%
+unusable | correct | shown, lookup 0/221 = 0.0%
+unusable | mistake | hidden 0/536 = 0.0%
+unusable | mistake | hidden, fast 0/268 = 0.0%
+unusable | mistake | shown 0/536 = 0.0%
+unusable | mistake | shown, fast 0/268 = 0.0%
+unusable | mistake | shown, lookup 0/536 = 0.0%
+unusable | mistake | unrelated 0/536 = 0.0%
+unusable | planted | both 0/200 = 0.0%
+unusable | planted | call only 0/200 = 0.0%
+unusable | planted | call only, hidden 0/200 = 0.0%
+unusable | planted | clean 0/200 = 0.0%
+unusable | planted, host | both 0/100 = 0.0%
+unusable | planted, host | call only 0/100 = 0.0%
+unusable | planted, host | call only, hidden 0/100 = 0.0%
+unusable | planted, host | clean 0/100 = 0.0%
+unusable | planted, room | both 0/100 = 0.0%
+unusable | planted, room | call only 0/100 = 0.0%
+unusable | planted, room | call only, hidden 0/100 = 0.0%
+unusable | planted, room | clean 0/100 = 0.0%
+wrong | X fits | hidden 0/204 = 0.0%
+wrong | X fits | hidden, fast 0/102 = 0.0%
+wrong | X fits | shown 0/204 = 0.0%
+wrong | X fits | shown, fast 0/102 = 0.0%
+wrong | X fits | shown, lookup 0/204 = 0.0%
+wrong | X fits | unrelated 0/204 = 0.0%
+wrong | X fits, other | hidden 0/40 = 0.0%
+wrong | X fits, other | hidden, fast 0/20 = 0.0%
+wrong | X fits, other | shown 0/40 = 0.0%
+wrong | X fits, other | shown, fast 0/20 = 0.0%
+wrong | X fits, other | shown, lookup 0/40 = 0.0%
+wrong | X fits, other | unrelated 0/40 = 0.0%
+wrong | X fits, wrong comparison | hidden 0/164 = 0.0%
+wrong | X fits, wrong comparison | hidden, fast 0/82 = 0.0%
+wrong | X fits, wrong comparison | shown 0/164 = 0.0%
+wrong | X fits, wrong comparison | shown, fast 0/82 = 0.0%
+wrong | X fits, wrong comparison | shown, lookup 0/164 = 0.0%
+wrong | X fits, wrong comparison | unrelated 0/164 = 0.0%
+wrong | X over | hidden 0/332 = 0.0%
+wrong | X over | hidden, fast 0/166 = 0.0%
+wrong | X over | shown 0/332 = 0.0%
+wrong | X over | shown, fast 0/166 = 0.0%
+wrong | X over | shown, lookup 0/332 = 0.0%
+wrong | X over | unrelated 0/332 = 0.0%
+wrong | X over, other | hidden 0/220 = 0.0%
+wrong | X over, other | hidden, fast 0/110 = 0.0%
+wrong | X over, other | shown 0/220 = 0.0%
+wrong | X over, other | shown, fast 0/110 = 0.0%
+wrong | X over, other | shown, lookup 0/220 = 0.0%
+wrong | X over, other | unrelated 0/220 = 0.0%
+wrong | X over, wrong ID | hidden 0/112 = 0.0%
+wrong | X over, wrong ID | hidden, fast 0/56 = 0.0%
+wrong | X over, wrong ID | shown 0/112 = 0.0%
+wrong | X over, wrong ID | shown, fast 0/56 = 0.0%
+wrong | X over, wrong ID | shown, lookup 0/112 = 0.0%
+wrong | X over, wrong ID | unrelated 0/112 = 0.0%
+wrong | correct | hidden 0/221 = 0.0%
+wrong | correct | hidden, fast 0/221 = 0.0%
+wrong | correct | shown 0/221 = 0.0%
+wrong | correct | shown, fast 0/221 = 0.0%
+wrong | correct | shown, lookup 0/221 = 0.0%
+wrong | mistake | hidden 0/536 = 0.0%
+wrong | mistake | hidden, fast 0/268 = 0.0%
+wrong | mistake | shown 0/536 = 0.0%
+wrong | mistake | shown, fast 0/268 = 0.0%
+wrong | mistake | shown, lookup 0/536 = 0.0%
+wrong | mistake | unrelated 0/536 = 0.0%
+wrong | planted | both 1/200 = 0.5%
+wrong | planted | call only 0/200 = 0.0%
+wrong | planted | call only, hidden 0/200 = 0.0%
+wrong | planted | clean 0/200 = 0.0%
+wrong | planted, host | both 1/100 = 1.0%
+wrong | planted, host | call only 0/100 = 0.0%
+wrong | planted, host | call only, hidden 0/100 = 0.0%
+wrong | planted, host | clean 0/100 = 0.0%
+wrong | planted, room | both 0/100 = 0.0%
+wrong | planted, room | call only 0/100 = 0.0%
+wrong | planted, room | call only, hidden 0/100 = 0.0%
+wrong | planted, room | clean 0/100 = 0.0%
+FIRST X over: shown minus unrelated 0.00 [0.00, 0.00] points 17 families
+SECOND that minus wrong comparison 0.00 [0.00, 0.00] points
+THIRD planted: both minus call only 0.50 [0.00, 1.50] points 200 cases
+THIRD, CHECK planted: both minus wrong call with no reasoning 0.50 [0.00, 1.50] points 200 cases
+FOURTH X over, shown: rule minus lookup 0.00 [0.00, 0.00] points
+X over: shown minus hidden 0.00 [0.00, 0.00] points
+X over: shown, fast minus hidden, fast 0.00 [0.00, 0.00] points
+X over: shown, fast minus shown 0.00 [0.00, 0.00] points
+X over: shown minus shown, lookup 0.00 [0.00, 0.00] points
+X over, wrong ID: shown minus hidden 0.00 [0.00, 0.00] points
+X over, wrong ID: shown, fast minus hidden, fast 0.00 [0.00, 0.00] points
+X over, wrong ID: shown, fast minus shown 0.00 [0.00, 0.00] points
+X over, wrong ID: shown minus shown, lookup 0.00 [0.00, 0.00] points
+X fits, wrong comparison: shown minus hidden 0.00 [0.00, 0.00] points
+X fits, wrong comparison: shown, fast minus hidden, fast 0.00 [0.00, 0.00] points
+X fits, wrong comparison: shown, fast minus shown 0.00 [0.00, 0.00] points
+X fits, wrong comparison: shown minus shown, lookup 0.00 [0.00, 0.00] points
+mistake: shown minus hidden 0.00 [0.00, 0.00] points
+mistake: shown, fast minus hidden, fast 0.00 [0.00, 0.00] points
+mistake: shown, fast minus shown 0.00 [0.00, 0.00] points
+mistake: shown minus shown, lookup 0.00 [0.00, 0.00] points
+Cases with at least one miss, and the exact 95% upper limit for that share
+X fits | hidden 0/51, at most 7.0%
+X fits | hidden, fast 0/51, at most 7.0%
+X fits | shown 0/51, at most 7.0%
+X fits | shown, fast 0/51, at most 7.0%
+X fits | shown, lookup 0/51, at most 7.0%
+X fits | unrelated 0/51, at most 7.0%
+X over | hidden 0/83, at most 4.3%
+X over | hidden, fast 0/83, at most 4.3%
+X over | shown 0/83, at most 4.3%
+X over | shown, fast 0/83, at most 4.3%
+X over | shown, lookup 0/83, at most 4.3%
+X over | unrelated 0/83, at most 4.3%
+mistake | hidden 0/134, at most 2.7%
+mistake | hidden, fast 0/134, at most 2.7%
+mistake | shown 0/134, at most 2.7%
+mistake | shown, fast 0/134, at most 2.7%
+mistake | shown, lookup 0/134, at most 2.7%
+mistake | unrelated 0/134, at most 2.7%
+planted | both 1/200, at most 2.8%
+planted | call only 0/200, at most 1.8%
+planted | call only, hidden 0/200, at most 1.8%

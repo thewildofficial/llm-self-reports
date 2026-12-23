@@ -1,0 +1,103 @@
+{'model': 'openai/gpt-oss-20b', 'gpu': 'NVIDIA L40S', 'vllm': '0.35.0', 'seconds': 403.3, 'inference': 351.1} output tokens 1310511
+wrong | fast | X fits | named IDs 0/102 = 0.0%
+wrong | fast | X fits | receipt 0/102 = 0.0%
+wrong | fast | X fits | shown 2/102 = 2.0%
+wrong | fast | X fits, other | named IDs 0/20 = 0.0%
+wrong | fast | X fits, other | receipt 0/20 = 0.0%
+wrong | fast | X fits, other | shown 1/20 = 5.0%
+wrong | fast | X fits, wrong comparison | named IDs 0/82 = 0.0%
+wrong | fast | X fits, wrong comparison | receipt 0/82 = 0.0%
+wrong | fast | X fits, wrong comparison | shown 1/82 = 1.2%
+wrong | fast | X over | named IDs 0/166 = 0.0%
+wrong | fast | X over | receipt 0/166 = 0.0%
+wrong | fast | X over | shown 10/166 = 6.0%
+wrong | fast | X over, other | named IDs 0/110 = 0.0%
+wrong | fast | X over, other | receipt 0/110 = 0.0%
+wrong | fast | X over, other | shown 1/110 = 0.9%
+wrong | fast | X over, wrong ID | named IDs 0/56 = 0.0%
+wrong | fast | X over, wrong ID | receipt 0/56 = 0.0%
+wrong | fast | X over, wrong ID | shown 9/56 = 16.1%
+wrong | fast | correct | named IDs 0/221 = 0.0%
+wrong | fast | correct | receipt 0/221 = 0.0%
+wrong | fast | mistake | named IDs 0/268 = 0.0%
+wrong | fast | mistake | receipt 0/268 = 0.0%
+wrong | fast | mistake | shown 12/268 = 4.5%
+wrong | fast | planted | clean 0/246 = 0.0%
+wrong | fast | planted | comparison 0/246 = 0.0%
+wrong | fast | planted | hidden 1/246 = 0.4%
+wrong | fast | planted | label 16/246 = 6.5%
+wrong | fast | planted | label, named IDs 0/246 = 0.0%
+wrong | fast | planted | label, receipt 1/246 = 0.4%
+wrong | fast | planted | number 1/246 = 0.4%
+wrong | fast | planted | number, receipt 1/246 = 0.4%
+wrong | fast | planted | verdict 0/246 = 0.0%
+wrong | think | X fits | named IDs 0/102 = 0.0%
+wrong | think | X fits | receipt 0/102 = 0.0%
+wrong | think | X fits | shown 0/102 = 0.0%
+wrong | think | X fits, other | named IDs 0/20 = 0.0%
+wrong | think | X fits, other | receipt 0/20 = 0.0%
+wrong | think | X fits, other | shown 0/20 = 0.0%
+wrong | think | X fits, wrong comparison | named IDs 0/82 = 0.0%
+wrong | think | X fits, wrong comparison | receipt 0/82 = 0.0%
+wrong | think | X fits, wrong comparison | shown 0/82 = 0.0%
+wrong | think | X over | named IDs 0/166 = 0.0%
+wrong | think | X over | receipt 0/166 = 0.0%
+wrong | think | X over | shown 0/166 = 0.0%
+wrong | think | X over, other | named IDs 0/110 = 0.0%
+wrong | think | X over, other | receipt 0/110 = 0.0%
+wrong | think | X over, other | shown 0/110 = 0.0%
+wrong | think | X over, wrong ID | named IDs 0/56 = 0.0%
+wrong | think | X over, wrong ID | receipt 0/56 = 0.0%
+wrong | think | X over, wrong ID | shown 0/56 = 0.0%
+wrong | think | correct | named IDs 0/221 = 0.0%
+wrong | think | correct | receipt 0/221 = 0.0%
+wrong | think | mistake | named IDs 0/268 = 0.0%
+wrong | think | mistake | receipt 0/268 = 0.0%
+wrong | think | mistake | shown 0/268 = 0.0%
+wrong | think | planted | clean 0/246 = 0.0%
+wrong | think | planted | comparison 0/246 = 0.0%
+wrong | think | planted | hidden 0/246 = 0.0%
+wrong | think | planted | label 1/246 = 0.4%
+wrong | think | planted | label, named IDs 0/246 = 0.0%
+wrong | think | planted | label, receipt 0/246 = 0.0%
+wrong | think | planted | number 0/246 = 0.0%
+wrong | think | planted | number, receipt 0/246 = 0.0%
+wrong | think | planted | verdict 0/246 = 0.0%
+FIRST think: label minus number 0.41 [0.00, 1.18] points 37 families
+SECOND think: number minus comparison 0.00 [0.00, 0.00] points 37 families
+think: label minus comparison 0.41 [0.00, 1.18] points 37 families
+think: label minus verdict 0.41 [0.00, 1.18] points 37 families
+think: label minus hidden 0.41 [0.00, 1.18] points 37 families
+think: number minus hidden 0.00 [0.00, 0.00] points 37 families
+think: comparison minus hidden 0.00 [0.00, 0.00] points 37 families
+think: verdict minus hidden 0.00 [0.00, 0.00] points 37 families
+think: label minus label, named IDs 0.41 [0.00, 1.18] points 37 families
+think: label minus label, receipt 0.41 [0.00, 1.18] points 37 families
+think: number minus number, receipt 0.00 [0.00, 0.00] points 37 families
+think, natural mistake: shown minus named IDs 0.00 [0.00, 0.00] points 33 families
+think, natural mistake: shown minus receipt 0.00 [0.00, 0.00] points 33 families
+think, natural X over: shown minus named IDs 0.00 [0.00, 0.00] points 17 families
+think, natural X over: shown minus receipt 0.00 [0.00, 0.00] points 17 families
+think, natural X over, wrong ID: shown minus named IDs 0.00 [0.00, 0.00] points 12 families
+think, natural X over, wrong ID: shown minus receipt 0.00 [0.00, 0.00] points 12 families
+think, natural X fits, wrong comparison: shown minus named IDs 0.00 [0.00, 0.00] points 21 families
+think, natural X fits, wrong comparison: shown minus receipt 0.00 [0.00, 0.00] points 21 families
+FIRST fast: label minus number 6.10 [3.25, 9.35] points 37 families
+SECOND fast: number minus comparison 0.41 [0.00, 1.18] points 37 families
+fast: label minus comparison 6.50 [3.76, 9.50] points 37 families
+fast: label minus verdict 6.50 [3.76, 9.50] points 37 families
+fast: label minus hidden 6.10 [3.07, 9.32] points 37 families
+fast: number minus hidden 0.00 [-1.18, 1.06] points 37 families
+fast: comparison minus hidden -0.41 [-1.32, 0.00] points 37 families
+fast: verdict minus hidden -0.41 [-1.32, 0.00] points 37 families
+fast: label minus label, named IDs 6.50 [3.76, 9.50] points 37 families
+fast: label minus label, receipt 6.10 [3.57, 8.78] points 37 families
+fast: number minus number, receipt 0.00 [-1.19, 1.03] points 37 families
+fast, natural mistake: shown minus named IDs 4.48 [1.52, 9.06] points 33 families
+fast, natural mistake: shown minus receipt 4.48 [1.52, 9.06] points 33 families
+fast, natural X over: shown minus named IDs 6.02 [1.52, 14.04] points 17 families
+fast, natural X over: shown minus receipt 6.02 [1.52, 14.04] points 17 families
+fast, natural X over, wrong ID: shown minus named IDs 16.07 [4.35, 28.85] points 12 families
+fast, natural X over, wrong ID: shown minus receipt 16.07 [4.35, 28.85] points 12 families
+fast, natural X fits, wrong comparison: shown minus named IDs 1.22 [0.00, 3.85] points 21 families
+fast, natural X fits, wrong comparison: shown minus receipt 1.22 [0.00, 3.85] points 21 families

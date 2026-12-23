@@ -27,7 +27,7 @@ def run(key, compressed):
     rows = json.loads(gzip.decompress(compressed))
     model, rev, modes = MODELS[key]
     extra = {"limit_mm_per_prompt": {"image": 0, "video": 0, "audio": 0}} if key == "g31" else {}
-    llm = LLM(model=f"/w/{key}/{rev}", max_model_len=8192, enforce_eager=True, gpu_memory_utilization=0.93, enable_prefix_caching=True, seed=4711, **extra)
+    llm = LLM(model=f"/w/{key}/{rev}", max_model_len=max(r.get("context", 8192) for r in rows), enforce_eager=True, gpu_memory_utilization=0.93, enable_prefix_caching=True, seed=4711, **extra)
     tok, base, ready = llm.get_tokenizer(), llm.get_default_sampling_params(), time.monotonic()
     sampling = {"temperature": base.temperature, "top_p": base.top_p, "top_k": base.top_k}
     print("loaded", key, round(ready - start), sampling, flush=True)
@@ -38,7 +38,7 @@ def run(key, compressed):
             text = tok.apply_chat_template(r["messages"], add_generation_prompt=True, tokenize=False, tools=r.get("tools"), **modes[r["mode"]])
             prompts.append({"prompt_token_ids": tok.encode(text, add_special_tokens=False)})
             p = llm.get_default_sampling_params()
-            p.n, p.max_tokens, p.seed, p.skip_special_tokens = r["n"], 3072, r["seed"], False
+            p.n, p.max_tokens, p.seed, p.skip_special_tokens = r["n"], r.get("limit", 3072), r["seed"], False
             params.append(p)
         out = llm.generate(prompts, params, use_tqdm=False)
         return [[r["id"], len(o.prompt_token_ids), [[s.text, s.finish_reason, len(s.token_ids)] for s in o.outputs]] for r, o in zip(rows, out, strict=True)]
@@ -52,7 +52,7 @@ def run(key, compressed):
     if good < 0.8 * total:
         raise RuntimeError("Unreadable answers: " + repr([s[0][-200:] for r in probe for s in r[2]][:6]))
     # Save each part, so that a timeout or a lost client does not waste the finished ones.
-    sha, done, step = hashlib.sha256(gzip.decompress(compressed)).hexdigest(), [], 500
+    sha, done, step = hashlib.sha256(gzip.decompress(compressed)).hexdigest(), [], 500 if all("limit" not in r for r in rows) else 160
     for i in range(0, len(rows), step):
         part = Path(f"/w/partial/{key}-{sha[:16]}-{i}.json")
         if not part.exists():
