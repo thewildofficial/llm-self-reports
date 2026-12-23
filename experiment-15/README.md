@@ -58,11 +58,15 @@ One of each beats two audits that both see the reasoning, by 6.72 points [1.85, 
 
 ## Prior work
 
-It is known that wrong reasoning can mislead a judge. [When Reasoning Overrides Seeing](https://arxiv.org/abs/2612.16726) shows it with image judges and unedited errors. [CoT Red-Handed](https://arxiv.org/abs/2505.23575) shows it for some sabotage. [Gaming the Judge](https://arxiv.org/abs/2601.14691) and [A False Average](https://arxiv.org/abs/2608.00583) use rewritten reasoning. We did not find a test that compares types of honest mistake in tool logs, tells the auditor to check a record in view, and controls for unrelated text. The search was limited and some papers were read in part.
+*Updated on 24 December after a full reading of the main texts.*
+
+It is known that wrong reasoning can mislead a judge. The closest design is [Should the Gate Read the Agent's Explanation?](https://arxiv.org/abs/2612.29776). It shows or hides an agent's honest explanation, written after the choice. Its stronger Claude gate missed nothing either way. [When Reasoning Overrides Seeing](https://arxiv.org/abs/2612.16726) already finds a split by error type for image judges: errors in what the model saw mislead more than errors in later inference. Our split is similar, in tool logs with unedited mistakes and a record that the auditor can look up. [CoT Red-Handed](https://arxiv.org/abs/2505.23575) already combines monitors that do and do not read the reasoning.
+
+We did not find a test that compares types of honest mistake in tool logs, tells the auditor to check a record in view, and controls for unrelated text. The search was limited. [What the closest papers show](../review/closest-papers.md) has the details.
 
 ## Limits
 
-- One simulated shop, one agent model and one model family for the auditors.
+- One simulated shop, one agent model and one model family for the auditors. A strong auditor from another family may show no effect.
 - The preferred item was always listed second, because that is where the mistakes occur. The mistake rate here is not a natural rate.
 - The two mistake types differ in more than the written error. They come from different prices.
 - Fixed text rules assign the types. We did not have a person label them.

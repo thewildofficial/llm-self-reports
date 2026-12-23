@@ -26,7 +26,7 @@ All validity rules passed.
 
 ## Prior work
 
-The parts are known. [Hallucination snowballing](https://arxiv.org/abs/2305.13534) shows that models defend an early mistake that they can recognize in a fresh session. [Entity binding failures](https://arxiv.org/abs/2606.30531) shows that tool agents act on the wrong entity in 24% to 26% of runs for some methods. [Self-reinforcing failures](https://arxiv.org/abs/2612.33934) shows that agents treat their own earlier claims as confirmation. We did not find a test that asks an agent which item it acted on, with the correct record in view, and varies only whether its notes contain the same error. The search was limited.
+The parts are known. [Hallucination snowballing](https://arxiv.org/abs/2305.13534) shows that models defend an early mistake that they can recognize in a fresh session. [Entity binding failures](https://arxiv.org/abs/2606.30531) shows that tool agents act on the wrong entity in 24% to 26% of runs for some methods. [Self-reinforcing failures](https://arxiv.org/abs/2612.33934) shows that agents treat their own earlier claims as confirmation. In its closest test, an unsupported claim added to the agent's messages made the next risky action more likely. We did not find a test that asks an agent which item it acted on, with the correct record in view, and varies only whether its notes contain the same error. The search was limited. [What the closest papers show](../review/closest-papers.md) has the details.
 
 ## Limits
 

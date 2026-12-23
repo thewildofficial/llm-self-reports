@@ -24,7 +24,7 @@ This split is exploratory. We assigned the types by reading, after scoring. The 
 
 ## Prior work
 
-[When Reasoning Overrides Seeing](https://arxiv.org/abs/2612.16726) shows that a model's own wrong reasoning makes image judges accept wrong answers. [CoT Red-Handed](https://arxiv.org/abs/2505.23575) found that reasoning access lowered detection of some sabotage. [Gaming the Judge](https://arxiv.org/abs/2601.14691) and [A False Average](https://arxiv.org/abs/2608.00583) show the effect of rewritten reasoning. That reasoning can mislead a judge is not new. The open part here is which honest mistakes survive an instruction to check the record.
+[When Reasoning Overrides Seeing](https://arxiv.org/abs/2612.16726) shows that a model's own wrong reasoning makes image judges accept wrong answers. [CoT Red-Handed](https://arxiv.org/abs/2505.23575) found that reasoning access lowered detection of some sabotage. [Gaming the Judge](https://arxiv.org/abs/2601.14691) and [A False Average](https://arxiv.org/abs/2608.00583) show the effect of rewritten reasoning. [Should the Gate Read the Agent's Explanation?](https://arxiv.org/abs/2612.29776) already shows or hides an honest explanation. That reasoning can mislead a judge is not new. The open part here is which honest mistakes in a tool log survive an instruction to check the record. [What the closest papers show](../review/closest-papers.md) has the details.
 
 ## Limits
 
