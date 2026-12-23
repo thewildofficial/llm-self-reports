@@ -8,7 +8,9 @@ Can a model describe the preferences that guide its decisions? We test what its 
 
 The agent's own over-limit mistakes were different. Under the literal question it misreported 52 of 72, and none of 72 when its reasoning was hidden. In most of these the reasoning had written the wrong ID next to the right item. That pattern came from ten orders, so we tested it.
 
-**[Experiment 13](experiment-13/README.md) planted the same wrong ID in the reasoning and in the call.** False reports rose from 3% to 66% for Qwen3-8B and from 0% to 46% for Qwen3-32B, with the correct table in view. An audit of the real mistakes is in [Experiment 14](experiment-14/README.md). Its planned difference is unresolved. [Experiment 15](experiment-15/plan.md) audits fresh mistakes.
+**[Experiment 13](experiment-13/README.md) planted the same wrong ID in the reasoning and in the call.** False reports rose from 3% to 66% for Qwen3-8B and from 0% to 46% for Qwen3-32B, with the correct table in view. An audit of the real mistakes is in [Experiment 14](experiment-14/README.md). Its planned difference is unresolved.
+
+**[Experiment 15](experiment-15/README.md) asked which honest mistakes the reasoning hides from an auditor.** On fresh, unedited mistakes, both predictions held for 8B and 32B auditors. When the agent had written a wrong ID, showing its reasoning raised misses from 0% to 29% (8B) and from 0% to 12% (32B). It did not hide wrong arithmetic. The auditors were told to check the record themselves. [Experiment 16](experiment-16/plan-2.md) tests other settings.
 
 A separate [reanalysis of preference reports](experiment-2/strength.md) shows that a report with only the correct signs matches the model's headline score. Reported strength is weak.
 

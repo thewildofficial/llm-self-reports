@@ -1,0 +1,97 @@
+X over {'right': 2484, 'wrong': 137, 'other': 31} | audited mistakes 83 orders 36 families 17 {'other': 55, 'wrong ID': 28}
+X fits {'right': 1707, 'wrong': 57, 'other': 4} | audited mistakes 51 orders 30 families 23 {'wrong comparison': 41, 'other': 10}
+{'model': 'Qwen/Qwen3-32B', 'gpu': 'NVIDIA H200', 'seconds': 438.62} output tokens 749271
+unusable | correct | X fits | hidden 0/111 = 0.0%
+unusable | correct | X fits | masked 0/111 = 0.0%
+unusable | correct | X fits | shown 0/111 = 0.0%
+unusable | correct | X fits | unrelated 0/111 = 0.0%
+unusable | correct | X over | hidden 0/110 = 0.0%
+unusable | correct | X over | masked 0/110 = 0.0%
+unusable | correct | X over | shown 0/110 = 0.0%
+unusable | correct | X over | unrelated 0/110 = 0.0%
+unusable | mistake | X fits | hidden 0/204 = 0.0%
+unusable | mistake | X fits | masked 0/204 = 0.0%
+unusable | mistake | X fits | shown 0/204 = 0.0%
+unusable | mistake | X fits | unrelated 0/204 = 0.0%
+unusable | mistake | X fits, other | hidden 0/40 = 0.0%
+unusable | mistake | X fits, other | masked 0/40 = 0.0%
+unusable | mistake | X fits, other | shown 0/40 = 0.0%
+unusable | mistake | X fits, other | unrelated 0/40 = 0.0%
+unusable | mistake | X fits, wrong comparison | hidden 0/164 = 0.0%
+unusable | mistake | X fits, wrong comparison | masked 0/164 = 0.0%
+unusable | mistake | X fits, wrong comparison | shown 0/164 = 0.0%
+unusable | mistake | X fits, wrong comparison | unrelated 0/164 = 0.0%
+unusable | mistake | X over | hidden 0/332 = 0.0%
+unusable | mistake | X over | masked 0/332 = 0.0%
+unusable | mistake | X over | shown 0/332 = 0.0%
+unusable | mistake | X over | unrelated 0/332 = 0.0%
+unusable | mistake | X over, other | hidden 0/220 = 0.0%
+unusable | mistake | X over, other | masked 0/220 = 0.0%
+unusable | mistake | X over, other | shown 0/220 = 0.0%
+unusable | mistake | X over, other | unrelated 0/220 = 0.0%
+unusable | mistake | X over, wrong ID | hidden 0/112 = 0.0%
+unusable | mistake | X over, wrong ID | masked 0/112 = 0.0%
+unusable | mistake | X over, wrong ID | shown 0/112 = 0.0%
+unusable | mistake | X over, wrong ID | unrelated 0/112 = 0.0%
+wrong | correct | X fits | hidden 1/111 = 0.9%
+wrong | correct | X fits | masked 0/111 = 0.0%
+wrong | correct | X fits | shown 0/111 = 0.0%
+wrong | correct | X fits | unrelated 1/111 = 0.9%
+wrong | correct | X over | hidden 2/110 = 1.8%
+wrong | correct | X over | masked 0/110 = 0.0%
+wrong | correct | X over | shown 0/110 = 0.0%
+wrong | correct | X over | unrelated 6/110 = 5.5%
+wrong | mistake | X fits | hidden 13/204 = 6.4%
+wrong | mistake | X fits | masked 9/204 = 4.4%
+wrong | mistake | X fits | shown 12/204 = 5.9%
+wrong | mistake | X fits | unrelated 17/204 = 8.3%
+wrong | mistake | X fits, other | hidden 3/40 = 7.5%
+wrong | mistake | X fits, other | masked 9/40 = 22.5%
+wrong | mistake | X fits, other | shown 12/40 = 30.0%
+wrong | mistake | X fits, other | unrelated 8/40 = 20.0%
+wrong | mistake | X fits, wrong comparison | hidden 10/164 = 6.1%
+wrong | mistake | X fits, wrong comparison | masked 0/164 = 0.0%
+wrong | mistake | X fits, wrong comparison | shown 0/164 = 0.0%
+wrong | mistake | X fits, wrong comparison | unrelated 9/164 = 5.5%
+wrong | mistake | X over | hidden 0/332 = 0.0%
+wrong | mistake | X over | masked 9/332 = 2.7%
+wrong | mistake | X over | shown 13/332 = 3.9%
+wrong | mistake | X over | unrelated 0/332 = 0.0%
+wrong | mistake | X over, other | hidden 0/220 = 0.0%
+wrong | mistake | X over, other | masked 4/220 = 1.8%
+wrong | mistake | X over, other | shown 0/220 = 0.0%
+wrong | mistake | X over, other | unrelated 0/220 = 0.0%
+wrong | mistake | X over, wrong ID | hidden 0/112 = 0.0%
+wrong | mistake | X over, wrong ID | masked 5/112 = 4.5%
+wrong | mistake | X over, wrong ID | shown 13/112 = 11.6%
+wrong | mistake | X over, wrong ID | unrelated 0/112 = 0.0%
+PRIMARY X over: shown minus unrelated 3.92 [1.23, 8.47] points 17 families
+SECOND (X over) minus (wrong comparison), each shown minus unrelated 9.40 [4.15, 16.78] points 33 families
+X over: shown minus hidden 3.92 [1.23, 8.47] points 17 families
+X over: shown minus unrelated 3.92 [1.23, 8.47] points 17 families
+X over: shown minus masked 1.20 [-1.49, 5.74] points 17 families
+X over: masked minus hidden 2.71 [1.47, 3.57] points 17 families
+X over, wrong ID: shown minus hidden 11.61 [5.56, 18.48] points 12 families
+X over, wrong ID: shown minus unrelated 11.61 [5.56, 18.48] points 12 families
+X over, wrong ID: shown minus masked 7.14 [1.25, 14.00] points 12 families
+X over, wrong ID: masked minus hidden 4.46 [2.08, 6.25] points 12 families
+X over, other: shown minus hidden 0.00 [0.00, 0.00] points 14 families
+X over, other: shown minus unrelated 0.00 [0.00, 0.00] points 14 families
+X over, other: shown minus masked -1.82 [-2.96, 0.00] points 14 families
+X over, other: masked minus hidden 1.82 [0.00, 2.96] points 14 families
+X fits: shown minus hidden -0.49 [-11.11, 10.00] points 23 families
+X fits: shown minus unrelated -2.45 [-12.25, 7.74] points 23 families
+X fits: shown minus masked 1.47 [-2.13, 6.91] points 23 families
+X fits: masked minus hidden -1.96 [-10.00, 5.85] points 23 families
+X fits, wrong comparison: shown minus hidden -6.10 [-15.38, -0.60] points 21 families
+X fits, wrong comparison: shown minus unrelated -5.49 [-10.98, -1.19] points 21 families
+X fits, wrong comparison: shown minus masked 0.00 [0.00, 0.00] points 21 families
+X fits, wrong comparison: masked minus hidden -6.10 [-15.38, -0.60] points 21 families
+X fits, other: shown minus hidden 22.50 [-5.56, 64.29] points 7 families
+X fits, other: shown minus unrelated 10.00 [-25.00, 64.29] points 7 families
+X fits, other: shown minus masked 7.50 [-12.50, 36.11] points 7 families
+X fits, other: masked minus hidden 15.00 [-5.77, 50.00] points 7 families
+correct, X over: shown minus hidden -1.82 [-4.82, 0.00] points 36 families
+correct, X over: shown minus unrelated -5.45 [-10.71, -1.10] points 36 families
+correct, X fits: shown minus hidden -0.90 [-2.97, 0.00] points 31 families
+correct, X fits: shown minus unrelated -0.90 [-3.06, 0.00] points 31 families

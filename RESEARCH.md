@@ -4,7 +4,9 @@
 
 **23 December, later.** The primary prediction of [Experiment 12](experiment-12/README.md) failed. Under a literal question, own reasoning caused no more false reports than unrelated text (−0.25 points [−3.18, 2.65]). Experiment 11's effect on swapped calls is mostly question wording and extra text. The agent's own real mistakes still carried into its reports. [Experiment 13](experiment-13/plan.md) tested one explanation, a wrong lookup written in the reasoning. Both predictions held in both models: +63.1 points [56.8, 69.2] for 8B and +45.6 [36.7, 54.4] for 32B.
 
-**23 December, night.** The [Experiment 14](experiment-14/README.md) pilot asked an auditor to catch 41 real mistakes. The planned difference is unresolved, 13.04 points [−3.45, 33.33]. After scoring, a split appeared: the auditor redid wrong arithmetic and accepted wrong quote IDs. [Experiment 15](experiment-15/plan.md) tests this on 221 unused orders.
+**23 December, night.** The [Experiment 14](experiment-14/README.md) pilot asked an auditor to catch 41 real mistakes. The planned difference is unresolved, 13.04 points [−3.45, 33.33]. After scoring, a split appeared: the auditor redid wrong arithmetic and accepted wrong quote IDs. [Experiment 15](experiment-15/plan.md) tested this on 221 unused orders. Both predictions held for both auditors. Over-limit sends, shown minus unrelated text: +10.24 points [2.53, 20.34] for 8B and +3.92 [1.23, 8.47] for 32B. The pilot had overstated the size.
+
+Outside the shop, natural mistakes were too rare to audit (2 in 480 decisions). [Experiment 16](experiment-16/plan-2.md) plants the error in two office tasks instead.
 
 [Two audits](review/blame_and_hedging.md) of saved reasoning found that forecast error in Experiment 7 is mostly caution in the number, and that blaming the user is probably a chat format effect.
 
