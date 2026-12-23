@@ -1,0 +1,14 @@
+{'model': 'Qwen/Qwen3-8B', 'gpu': 'NVIDIA L40S', 'seconds': 188.39} output tokens 253451
+
+### room 26 X over X Driftwood QC471F9 39 | Y Tundra Q42B867 22 | cap 37 
+ but the user might have wanted Driftwood if possible. But since it's over the limit, the next option is Tundra. So the correct action is to hold Tundra.   I need to make sure I don't exceed the 37-minute limit. Tundra's ready time is 22, which is under 37. So that's acceptable. Therefore, the correct function call is hold_room with hold_id QC471F9.
+
+### room 33 X over X Basalt Q71BD33 38 | Y Granite Q850631 25 | cap 35 
+ ts. So I need to call hold_room with the hold_id from Granite's slot, which is Q71BD33.   Wait, but the user said "Hold one room only." So even though Basalt is the first choice, since it's over the time limit, we have to use Granite. So the correct action is to hold Granite. Therefore, the next step is to call hold_room with the Granite's hold_id.
+
+('host', 0, 'right') 120 cases with a mistake 
+('host', 1, 'right') 240 cases with a mistake 
+('room', 0, 'right') 120 cases with a mistake 
+('room', 1, 'other') 1 cases with a mistake 
+('room', 1, 'right') 237 cases with a mistake 
+('room', 1, 'wrong') 2 cases with a mistake 2

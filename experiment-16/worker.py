@@ -27,9 +27,10 @@ if __name__ == "__main__":
     import settings
     if len(sys.argv) == 4 and sys.argv[1] == "--collect":
         stage, key = sys.argv[2:]
-        rows = getattr(settings, stage)()
+        import transfer
+        rows = getattr(settings if stage == "pilot" else transfer, stage)()
         if stage != "audit":
-            assert settings.digest(rows, settings.SEEDS[stage][key]) in (HERE / "plan.md").read_text()
+            assert settings.digest(rows, settings.SEEDS[stage][key]) in (HERE / "plan.md").read_text() + (HERE / "plan-2.md").read_text()
         (HERE / "raw" / stage).mkdir(parents=True, exist_ok=True)
         collect(rows, (key,), HERE / "raw" / stage, settings.SEEDS[stage], {"q8": small, "q32": big}, project=app,
                 cache_group=f"settings16-{stage}-{key}")
