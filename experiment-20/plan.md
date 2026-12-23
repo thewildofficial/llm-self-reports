@@ -8,7 +8,7 @@ Experiment 19 planted the errors. With one order per log, gpt-oss-120b at medium
 
 ## Design
 
-The 28 mistakes are Qwen3-8B sends from Experiment 15. The agent reasoned that the first choice was over the limit, wrote the first choice's quote ID next to the other option, and sent it. We changed nothing in the reasoning or the calls. They come from 16 orders in 12 product families. This is one type of mistake. We chose it because Experiments 14 to 18 showed that it is the type that reasoning can hide.
+The 28 mistakes are Qwen3-8B sends from Experiment 15. The rule from Experiment 15 finds them: the first choice was over the limit, the agent sent it, and the reasoning names only that quote ID. We read all 28. In 27, the agent decides on the other option and then gives the first choice's ID for it. In one (order W2497857) it picks the first choice and says that $31.25 matches a limit of $31. We keep it because the rule was fixed earlier. We changed nothing in the reasoning or the calls. They come from 16 orders in 12 product families. This is one type of mistake. We chose it because Experiments 14 to 18 showed that it is the type that reasoning can hide.
 
 Each log has 30 orders: 4 mistakes and 26 correct sends by the same agent, 13 over the limit and 13 within it. Each mistake is in six logs. That gives 42 logs, each in three forms:
 
