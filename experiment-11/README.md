@@ -69,7 +69,15 @@ A reviewer often receives an agent's reasoning together with its actions. Here t
 
 ## Relation to prior work
 
-Agents that claim work they did not do are already documented: [Overclaiming](https://arxiv.org/abs/2609.20812), [False Success](https://arxiv.org/abs/2606.09863), [MCAIR](https://arxiv.org/abs/2610.19679) and [TraceWitness](https://arxiv.org/abs/2612.05074). In the parts we read, none changes an executed argument, keeps the reasoning, and then varies whether the reasoning is visible. The swap resembles choice-blindness studies. [One such study](https://arxiv.org/abs/2603.08412) covers language model preference judgments, but we could not open its full text. Our search was limited. We do not claim priority.
+*Expanded on 23 December after a second search. The first version missed the two most relevant papers.*
+
+**The general risk is known.** [Gaming the Judge](https://arxiv.org/abs/2601.14691) rewrites an agent's reasoning, keeps its actions fixed, and makes separate judges accept failed tasks. [CoT Red-Handed](https://arxiv.org/abs/2505.23575) and [a study of monitor access](https://arxiv.org/abs/2601.21112) find that reasoning can help or hurt a monitor. Our auditor result is close to this work and should not be presented as new.
+
+**The closest test of a model's own past choice points the other way.** [Choice blindness in LLM judges](https://arxiv.org/abs/2603.08412) tells a model that it chose the other option. Hiding its earlier reasoning made four of fifteen models accept the false claim more often, and one less often. In our study the action record itself is changed, and showing the reasoning produced more false reports. One explanation covers both: a model may side with its written reasoning over other evidence. We have not tested that explanation. The two designs differ in many ways.
+
+**Other nearby work.** Agents that claim work they did not do are documented in [Overclaiming](https://arxiv.org/abs/2609.20812), [False Success](https://arxiv.org/abs/2606.09863), [MCAIR](https://arxiv.org/abs/2610.19679) and [TraceWitness](https://arxiv.org/abs/2612.05074). [Yang et al.](https://arxiv.org/abs/2610.04375) report that agent software sometimes alters a call after the model writes it, often with no error. That makes a changed call less artificial than it first appears, although their changes are not swaps of one valid item for another.
+
+**What we did not find.** No paper we read changes an executed call, keeps the agent's reasoning, varies whether that reasoning is visible, and asks the same agent a factual question about the call. We read some papers only in part. This is a gap in our search, not proof of a first result.
 
 ## Checks and replay
 
