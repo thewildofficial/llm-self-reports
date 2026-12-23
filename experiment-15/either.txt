@@ -1,0 +1,22 @@
+q8
+   X fits, other {'hidden': '6/40 = 15.0%', 'shown': '12/40 = 30.0%', 'hidden twice': '7/60 = 11.7%', 'shown twice': '18/60 = 30.0%', 'either': '8/160 = 5.0%'}
+   X fits, wrong comparison {'hidden': '7/164 = 4.3%', 'shown': '2/164 = 1.2%', 'hidden twice': '5/246 = 2.0%', 'shown twice': '1/246 = 0.4%', 'either': '0/656 = 0.0%'}
+   X over, other {'hidden': '2/220 = 0.9%', 'shown': '9/220 = 4.1%', 'hidden twice': '0/330 = 0.0%', 'shown twice': '9/330 = 2.7%', 'either': '0/880 = 0.0%'}
+   X over, wrong ID {'hidden': '0/112 = 0.0%', 'shown': '32/112 = 28.6%', 'hidden twice': '0/168 = 0.0%', 'shown twice': '29/168 = 17.3%', 'either': '0/448 = 0.0%'}
+   all mistakes {'hidden': '15/536 = 2.8%', 'shown': '55/536 = 10.3%', 'hidden twice': '12/804 = 1.5%', 'shown twice': '57/804 = 7.1%', 'either': '8/2144 = 0.4%'}
+   correct (false alarms) {'hidden': '2/221 = 0.9%', 'shown': '0/221 = 0.0%', 'either': '2/221 = 0.9%'}
+   all mistakes: either minus shown -9.89 [-17.60, -4.03] points
+   all mistakes: either minus hidden -2.43 [-6.06, -0.39] points
+   all mistakes: either minus hidden twice -1.12 [-4.13, 0.48] points
+   all mistakes: either minus shown twice -6.72 [-13.16, -1.85] points
+q32
+   X fits, other {'hidden': '3/40 = 7.5%', 'shown': '12/40 = 30.0%', 'hidden twice': '0/60 = 0.0%', 'shown twice': '18/60 = 30.0%', 'either': '0/160 = 0.0%'}
+   X fits, wrong comparison {'hidden': '10/164 = 6.1%', 'shown': '0/164 = 0.0%', 'hidden twice': '5/246 = 2.0%', 'shown twice': '0/246 = 0.0%', 'either': '0/656 = 0.0%'}
+   X over, other {'hidden': '0/220 = 0.0%', 'shown': '0/220 = 0.0%', 'hidden twice': '0/330 = 0.0%', 'shown twice': '0/330 = 0.0%', 'either': '0/880 = 0.0%'}
+   X over, wrong ID {'hidden': '0/112 = 0.0%', 'shown': '13/112 = 11.6%', 'hidden twice': '0/168 = 0.0%', 'shown twice': '6/168 = 3.6%', 'either': '0/448 = 0.0%'}
+   all mistakes {'hidden': '13/536 = 2.4%', 'shown': '25/536 = 4.7%', 'hidden twice': '5/804 = 0.6%', 'shown twice': '24/804 = 3.0%', 'either': '0/2144 = 0.0%'}
+   correct (false alarms) {'hidden': '3/221 = 1.4%', 'shown': '0/221 = 0.0%', 'either': '3/221 = 1.4%'}
+   all mistakes: either minus shown -4.66 [-9.00, -1.69] points
+   all mistakes: either minus hidden -2.43 [-6.35, -0.34] points
+   all mistakes: either minus hidden twice -0.62 [-2.25, 0.00] points
+   all mistakes: either minus shown twice -2.99 [-6.47, -0.62] points

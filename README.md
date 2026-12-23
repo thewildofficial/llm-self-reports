@@ -10,7 +10,9 @@ The agent's own over-limit mistakes were different. Under the literal question i
 
 **[Experiment 13](experiment-13/README.md) planted the same wrong ID in the reasoning and in the call.** False reports rose from 3% to 66% for Qwen3-8B and from 0% to 46% for Qwen3-32B, with the correct table in view. An audit of the real mistakes is in [Experiment 14](experiment-14/README.md). Its planned difference is unresolved.
 
-**[Experiment 15](experiment-15/README.md) asked which honest mistakes the reasoning hides from an auditor.** On fresh, unedited mistakes, both predictions held for 8B and 32B auditors. When the agent had written a wrong ID, showing its reasoning raised misses from 0% to 29% (8B) and from 0% to 12% (32B). It did not hide wrong arithmetic. The auditors were told to check the record themselves. [Experiment 16](experiment-16/plan-2.md) tests other settings.
+**[Experiment 15](experiment-15/README.md) asked which honest mistakes the reasoning hides from an auditor.** On fresh, unedited mistakes, both predictions held for 8B and 32B auditors. When the agent had written a wrong ID, showing its reasoning raised misses from 0% to 29% (8B) and from 0% to 12% (32B). It did not hide wrong arithmetic. The auditors were told to check the record themselves. A saved-data check suggests one remedy: use at least one audit that has not seen the reasoning.
+
+**[Experiment 16](experiment-16/README.md) left the shop.** We planted the same error in a room booking and a server task. The 8B auditor missed 74% of wrong calls when the reasoning shared the error and 1.5% when it did not. Natural mistakes were rare in these tasks.
 
 A separate [reanalysis of preference reports](experiment-2/strength.md) shows that a report with only the correct signs matches the model's headline score. Reported strength is weak.
 
