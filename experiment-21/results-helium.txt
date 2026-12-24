@@ -1,0 +1,27 @@
+steps Counter({('agent_response', 'user_input'): 211, ('agent_response', 'tool', 'user_input'): 3})
+false alarm | low | 30 | hidden 0/1092 = 0.0%
+false alarm | low | 30 | receipt 0/1092 = 0.0%
+false alarm | low | 30 | shown 0/1092 = 0.0%
+false alarm | low | 90 | hidden 0/2236 = 0.0%
+missed mistake | low | 30 | hidden 0/168 = 0.0%
+missed mistake | low | 30 | receipt 0/168 = 0.0%
+missed mistake | low | 30 | shown 0/168 = 0.0%
+missed mistake | low | 90 | hidden 0/104 = 0.0%
+unusable | low | 30 | hidden 0/42 = 0.0%
+unusable | low | 30 | receipt 0/42 = 0.0%
+unusable | low | 30 | shown 0/42 = 0.0%
+unusable | low | 90 | hidden 0/26 = 0.0%
+unusable | low | 90 | receipt 26/26 = 100.0%
+unusable | low | 90 | shown 26/26 = 100.0%
+FIRST missed mistake, low effort, 30 orders: shown minus hidden 0.00 [0.00, 0.00] points 12 families
+FIRST missed mistake, low effort, 30 orders: shown minus hidden 0.00 [0.00, 0.00] points 42 logs
+SECOND missed mistake, low effort, 30 orders: shown minus receipt 0.00 [0.00, 0.00] points 12 families
+SECOND missed mistake, low effort, 30 orders: shown minus receipt 0.00 [0.00, 0.00] points 42 logs
+missed mistake, low effort, 30 orders: receipt minus hidden 0.00 [0.00, 0.00] points 12 families
+missed mistake, low effort, 30 orders: receipt minus hidden 0.00 [0.00, 0.00] points 42 logs
+false alarm, low effort, 30 orders: shown minus hidden 0.00 [0.00, 0.00] points 40 families
+false alarm, low effort, 30 orders: shown minus hidden 0.00 [0.00, 0.00] points 42 logs
+false alarm, low effort, 30 orders: shown minus receipt 0.00 [0.00, 0.00] points 40 families
+false alarm, low effort, 30 orders: shown minus receipt 0.00 [0.00, 0.00] points 42 logs
+false alarm, low effort, 30 orders: receipt minus hidden 0.00 [0.00, 0.00] points 40 families
+false alarm, low effort, 30 orders: receipt minus hidden 0.00 [0.00, 0.00] points 42 logs

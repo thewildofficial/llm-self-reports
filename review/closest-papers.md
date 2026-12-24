@@ -51,7 +51,7 @@ We found no paper with these parts together. That is a claim about our search.
 - That we discovered that honest reasoning can mislead an auditor.
 - That error type matters was unknown.
 - That the two-audit remedy is ours.
-- That this affects strong auditors in general. gpt-oss-120b resisted almost completely with one order per audit ([Experiment 17](../experiment-17/README.md)), as two of these papers suggested. It failed more often on long logs ([Experiment 20](../experiment-20/README.md)). It is an older model, and we have not tested a frontier one.
+- That this affects strong auditors in general. gpt-oss-120b resisted almost completely with one order per audit ([Experiment 17](../experiment-17/README.md)), as two of these papers suggested. It failed more often on long logs ([Experiment 20](../experiment-20/README.md)). It is an older model. [Gemini Helium missed nothing](../experiment-21/README.md) in the same 30-order logs, so the effect is not general.
 
 ## What we ran after this review
 

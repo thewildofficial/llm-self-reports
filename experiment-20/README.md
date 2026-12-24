@@ -1,5 +1,7 @@
 # Do real mistakes get past an auditor in a long log?
 
+> **Later result.** [Gemini Helium missed none of these mistakes](../experiment-21/README.md) with the same text. Read this page as a result about gpt-oss-120b only.
+
 24 December 2026. [Frozen plan](plan.md) · [Results](results-o120.txt) · [Every miss](notes-o120.txt)
 
 **Yes. gpt-oss-120b caught all 28 real mistakes when it saw one order at a time. In logs with 30 orders it missed 13 of 84. Without the agent's reasoning it missed 1 of 84. With the reasoning and a clear tool receipt it missed 2 of 84.**
