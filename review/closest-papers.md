@@ -51,11 +51,11 @@ We found no paper with these parts together. That is a claim about our search.
 - That we discovered that honest reasoning can mislead an auditor.
 - That error type matters was unknown.
 - That the two-audit remedy is ours.
-- That this affects strong auditors in general. gpt-oss-120b resisted almost completely with one order per audit ([Experiment 17](../experiment-17/README.md)), as two of these papers suggested. It failed more often on long logs ([Experiment 20](../experiment-20/README.md)). We have not tested the strongest closed models.
+- That this affects strong auditors in general. gpt-oss-120b resisted almost completely with one order per audit ([Experiment 17](../experiment-17/README.md)), as two of these papers suggested. It failed more often on long logs ([Experiment 20](../experiment-20/README.md)). It is an older model, and we have not tested a frontier one.
 
 ## What we ran after this review
 
-The review named the missing test: a strong auditor from another family on the saved logs. [Experiment 17](../experiment-17/README.md) ran it. With one order per audit, the effect is large for Qwen3-8B, small for gpt-oss-20b at low effort and almost absent for gpt-oss-120b. [Experiment 18](../experiment-18/README.md) matched the error types. Its result for Qwen3-8B repeats in tool logs what [When Reasoning Overrides Seeing](https://arxiv.org/abs/2612.16726) found for images. It also tested a fix that we did not find in these papers: the tool's reply states what was done.
+The review named the missing test: a strong auditor from another family on the saved logs. [Experiment 17](../experiment-17/README.md) used another family. Its largest auditor, gpt-oss-120b, was stronger than ours but is not a strong model in December 2026. With one order per audit, the effect is large for Qwen3-8B, small for gpt-oss-20b at low effort and almost absent for gpt-oss-120b. [Experiment 18](../experiment-18/README.md) matched the error types. Its result for Qwen3-8B repeats in tool logs what [When Reasoning Overrides Seeing](https://arxiv.org/abs/2612.16726) found for images. It also tested a fix that we did not find in these papers: the tool's reply states what was done.
 
 [Experiment 19](../experiment-19/README.md) then put 1, 10 or 30 orders in one log. With the reasoning shown, gpt-oss-120b missed more wrong IDs as the log grew. With it hidden, it did not. [Experiment 20](../experiment-20/README.md) found the same with real mistakes: 13 of 84 missed with the reasoning, 1 of 84 without it, and 2 of 84 when the tool stated what it did.
 

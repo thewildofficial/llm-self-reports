@@ -66,7 +66,7 @@ We did not find a test that compares types of honest mistake in tool logs, tells
 
 ## Limits
 
-- One simulated shop, one agent model and one model family for the auditors. A strong auditor from another family [showed almost no effect](../experiment-17/README.md) with one order per audit, and [a clear one](../experiment-20/README.md) with 30.
+- One simulated shop, one agent model and one model family for the auditors. A larger auditor from another family [showed almost no effect](../experiment-17/README.md) with one order per audit, and [a clear one](../experiment-20/README.md) with 30.
 - The preferred item was always listed second, because that is where the mistakes occur. The mistake rate here is not a natural rate.
 - The two mistake types differ in more than the written error. They come from different prices.
 - Fixed text rules assign the types. We did not have a person label them.

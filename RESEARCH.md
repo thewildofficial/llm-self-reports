@@ -127,13 +127,13 @@ We searched before designing either test. We read some papers in part and some o
 
 1. [Experiment 17](experiment-17/README.md) gave the saved logs to other auditors, one order at a time. gpt-oss-120b caught everything real. The claim looked limited to weak auditors.
 2. [Experiment 18](experiment-18/README.md) matched the errors. The two smaller auditors failed on different sets of errors. Our simple theory, that auditors check numbers and trust links, held for only one of them. A receipt from the tool worked for both.
-3. [Experiment 19](experiment-19/README.md) asked if the strong auditor was safe or if the check was easy. With more orders per log it began to miss the same errors, but only with the reasoning shown.
+3. [Experiment 19](experiment-19/README.md) asked if this larger auditor was safe or if the check was easy. With more orders per log it began to miss the same errors, but only with the reasoning shown.
 4. [Experiment 20](experiment-20/README.md) repeated this with real mistakes and tested the receipt.
 
 **Current claim:** an auditor that passes a test on single actions can fail on the same mistakes in a long log, because it takes the agent's account of an action as a fact. A tool that states what it did prevents most of this.
 
-**What would change our mind.** The effect fails on another task with real mistakes. Or a strong closed model shows none of it at 30 or 100 orders. Or a log of one long task behaves differently from a log of separate orders.
+**What would change our mind.** The effect fails on another task with real mistakes. Or a current model shows none of it at 30 or 90 orders. [Experiment 21](experiment-21/plan.md) tests this. Or a log of one long task behaves differently from a log of separate orders.
 
-**Next, in order of value.** First, one long task in place of 30 separate orders. Second, an agent whose reasoning is wrong about its situation, for example that a real target is a test, with a receipt that states the target. The [Anthropic incident](https://www.anthropic.com/research/alignment-assessment-cybersecurity-incidents) had this form. Third, a second auditor family. No plan is frozen for any of these.
+**Next, in order of value.** First, one long task in place of 30 separate orders. Second, an agent whose reasoning is wrong about its situation, for example that a real target is a test, with a receipt that states the target. The [Anthropic incident](https://www.anthropic.com/research/alignment-assessment-cybersecurity-incidents) had this form. No plan is frozen for these two. Before them comes a current auditor. gpt-oss-120b is an older open model. It scores 240 on the [Artificial Analysis Progress Index](https://artificialanalysis.ai/), and the best current models score about 368 (24 December 2026).
 
 Three reports found late on this date changed the framing. See [the closest papers](review/closest-papers.md#three-reports-that-we-found-later-the-same-day).

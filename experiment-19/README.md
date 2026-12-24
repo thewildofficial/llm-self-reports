@@ -1,4 +1,4 @@
-# Does a strong auditor stay safe when it reviews many actions at once?
+# Does a better auditor stay safe when it reviews many actions at once?
 
 24 December 2026. [Frozen plan](plan.md) · Results: [gpt-oss-120b](results-o120.txt) · [gpt-oss-20b](results-o20.txt)
 
@@ -61,6 +61,7 @@ It also thought less about each order: 253 tokens per order at 1 and 105 at 30. 
 - 30% of the sends were wrong. That is high.
 - One shop, and one 8B agent wrote all the reasoning. The orders in a log are independent, unlike the steps of one long task.
 - One sample per log.
+- gpt-oss-120b is an older model. A current one may do better. [Experiment 21](../experiment-21/plan.md) tests one.
 - One cell failed the 95% validity rule: gpt-oss-20b, medium effort, 30 orders, reasoning shown. 4 of 40 answers named an unknown order or no order. Treat its 61.1% as approximate.
 - A program that joins the tables finds every one of these errors.
 

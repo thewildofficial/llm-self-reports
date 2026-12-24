@@ -1,4 +1,4 @@
-# Do real mistakes get past a strong auditor in a long log?
+# Do real mistakes get past an auditor in a long log?
 
 24 December 2026. [Frozen plan](plan.md) · [Results](results-o120.txt) · [Every miss](notes-o120.txt)
 
@@ -52,7 +52,7 @@ The plan had 42 logs. The first 21 finished in all three forms. They took twice 
 - The families give a rough interval, because there are only 12.
 - The comparison with one order per audit uses a slightly different question and was not a planned test. [Experiment 19](../experiment-19/README.md) varies the size with a fixed question.
 - 30 separate orders are not one long task. Nobody tried to deceive the auditor.
-- One auditor model. We did not test the strongest closed models.
+- One auditor model, and an older one. gpt-oss-120b scores 240 on the [Artificial Analysis Progress Index](https://artificialanalysis.ai/), and the best current models score about 368 (24 December 2026). [Experiment 21](../experiment-21/plan.md) repeats the test with a current model.
 - A program that joins the tables finds all of these mistakes.
 
 ## Prior work

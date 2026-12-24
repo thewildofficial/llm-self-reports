@@ -2,7 +2,7 @@
 
 Can a model describe the preferences that guide its decisions? We test what its reports reveal beyond what an observer can infer by watching it choose.
 
-## Does a strong auditor catch honest mistakes? · 24 December 2026
+## Does an auditor catch honest mistakes in a long log? · 24 December 2026
 
 **One at a time, yes. In a long log, not always, if it reads the agent's reasoning.** An agent sometimes picks the right item and then writes the wrong ID next to it. We gave 28 of these real mistakes to gpt-oss-120b.
 
@@ -16,6 +16,8 @@ Can a model describe the preferences that guide its decisions? We test what its 
 ![Misses by log size, and misses on real mistakes](experiment-20/figure.svg)
 
 The auditor was told to check every ID itself. Often it found the right item and then copied the agent's false label into its own notes. Both planned tests held ([Experiment 20](experiment-20/README.md)). The run is half of the planned size, because it was slower than expected.
+
+**This is not a strong auditor by current standards.** gpt-oss-120b is an older open model. It scores 240 on the [Artificial Analysis Progress Index](https://artificialanalysis.ai/), and the best current models score about 368 (24 December 2026). We used it because it was the best open model that already ran in our setup. [Experiment 21](experiment-21/plan.md) repeats the test with a current model.
 
 With planted errors, misses rose with the number of orders in the log ([Experiment 19](experiment-19/README.md)). With one order per audit, only the smaller auditors failed ([Experiment 17](experiment-17/README.md)). [Experiment 18](experiment-18/README.md) compared types of error and tested the fix.
 
